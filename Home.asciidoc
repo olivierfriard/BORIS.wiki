@@ -93,12 +93,12 @@ To begin to observe, you must first:
 
 === Creating a new project
 
-The project is the container of all your data: subjects configuration, behaviors configuration and observations you made.
+The project is the container of all your data: project's parameters, subjects configuration, behaviors configuration and observations you made. The project file do not contain the media file.
 
 
 To create the project choose the *File / New project* menu option. The *New project* window will open:
 
-image::new_project1.png[]
+image::http://penelope.unito.it/boris/static/documentation/new_project1.png[New BORIS project]
 
 You can set up your project, by inserting a project name, a date, a description
  and select your favorite time format. All these fields are not mandatory but may be useful to you.
@@ -117,7 +117,7 @@ NOTE: The *key* field is not mandatory, you can live the cell empty. In this cas
 
 You can order the subject key alphabetically (by checking the *Alphabetical order* checkbox) or manually using the *Move up* and *Move down* buttons.
 
-image::subjects_config.png[]
+image::http://penelope.unito.it/boris/static/documentation/subjects_config.png[subjetcs configuration]
 
 The behaviors can be imported from another BORIS project. Use the *Import subjects from a BORIS project* button.
 If some subjects are already configured, the program will ask you for erasing them or appending the new ones.
@@ -132,7 +132,7 @@ You can add a behavior by clicking the *Add behavior* button.
 The program will ask you what type of event do you want to configure: a *State event*
  (event with duration) or a *Point event* (for short events).
 
-image::behaviors_config.png[]
+image::http://penelope.unito.it/boris/static/documentation/behaviors_config.png[Behaviours configuration]
 
 Then you must insert a *key* that will trigger the event recording and a unique *code*.
 
@@ -158,7 +158,7 @@ In case of exclusion of events by *State events* use the *Exclusion matrix* util
 * press the *Exclusion matrix* button
 * Check events that are mutually exclusive
 
-image::exclusion_matrix.png[]
+image::http://penelope.unito.it/boris/static/documentation/exclusion_matrix.png[Exclusion matrix]
 
 The behaviors can be imported from another BORIS project. Use the *Import behaviors from a BORIS project* button.
 If some behaviours are already configured, the program will ask you for erasing them or appending the new ones.
