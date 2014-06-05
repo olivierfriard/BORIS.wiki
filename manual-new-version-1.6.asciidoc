@@ -305,7 +305,9 @@ IMPORTANT: If your *Events* window is undocked and if you want to use the keyboa
 
 If modifiers are defined in the behaviours configuration, the program will pause the media and ask you for the modifier.
 
-image::http://penelope.unito.it/boris/static/documentation/select_modifiers.png[Select a modifier]
+Example of multi modifiers:
+
+image::http://penelope.unito.it/boris/static/documentation/select_multimodifiers.png[Select a modifiers]
 
 
 If the pressed key corresponds to more events the program will ask you to choose the correct event.
