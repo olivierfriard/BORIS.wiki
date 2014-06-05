@@ -41,10 +41,11 @@ See instructions on the http://penelope.unito.it/boris/?page=download[download p
 
 === Mac OS X
 
-
-==== Auto-install version
+==== Bundle version
 
 An Apple Disk Image (DMG package) is available for a quick install of BORIS and all its dependencies.
+
+==== Run from sources
 
 You can also run BORIS from sources. In this case you must first install the *Qt application framework* and *PySide - Python binding for Qt*.
 See instructions on the http://penelope.unito.it/boris/?page=download[download page].
