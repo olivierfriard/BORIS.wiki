@@ -317,8 +317,6 @@ The focal subject can be selected in two ways:
 
 The selected subject will be displayed above the video player and in the status bar:
 
-image::statusbar.png[]
-
 The focal subject is deselected with the same operation.
 
 == Events
@@ -330,7 +328,7 @@ Event can be edited manually:
 * Select the event to edit in the *Events* window
 * select the *Observations / Edit event* menu option or right-click and select *Edit event* option
 
-image::edit_event.png[]
+image::http://penelope.unito.it/boris/static/documentation/edit_event.png[Edit an event]
 
 You can edit all event parameters.
 
@@ -384,13 +382,12 @@ Events can also be imported from a previous observation ( *Observations / Import
 
 == Manage observations
 
-=== Open an observation
+Click the *Observations / Observations list* menu option to access the observations.
 
-open
+image::http://penelope.unito.it/boris/static/documentation/observations_list.png[Observations list]
 
-=== Edit an observation
+Use the *Open* or *Edit* button
 
-edit
 
 == Analysis
 
