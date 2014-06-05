@@ -4,6 +4,7 @@ BORIS User Manual
 :Email:     olivier.friard@unito.it
 :v1.6, 2012-2014:
 
+[[TOC]]
 
 == Introduction
 
