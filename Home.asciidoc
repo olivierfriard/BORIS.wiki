@@ -278,8 +278,7 @@ See link:index.html#_time_offset_for_media_reposition[See parameters for setting
 
 Press the *Start live observation* button to begin to code.
 
-image::live_coding.png[]
-
+image::http://penelope.unito.it/boris/static/documentation/live_coding.png[Live coding]
 
 
 ==== Recording an event
@@ -291,7 +290,7 @@ An event can be recorded in two ways:
 
 The current behavior will be displayed above the video player, in the status bar and in the *Subjects* window.
 
-image::config_behaviors_shadowed.png[]
+image::http://penelope.unito.it/boris/static/documentation/double_click_behaviour.png[Double click behaviour]
 
 IMPORTANT: If your *Events* window is undocked and if you want to use the keyboard for recording event remember that the *main window must be focused* (active).
 
@@ -301,15 +300,12 @@ IMPORTANT: If your *Events* window is undocked and if you want to use the keyboa
 
 If modifiers are defined in the behaviours configuration, the program will pause the media and ask you for the modifier.
 
-image::modifiers_shadowed.png[]
-
+image::http://penelope.unito.it/boris/static/documentation/select_modifiers.png[Select a modifier]
 
 
 If the pressed key corresponds to more events the program will ask you to choose the correct event.
 
-
-image::various_events_shadowed.png[]
-
+image::http://penelope.unito.it/boris/static/documentation/various_events_shadowed.png[A key codes more behaviours]
 
 
 ===== Selecting the focal subject
