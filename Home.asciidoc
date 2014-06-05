@@ -175,7 +175,7 @@ You can add independent variables that will be asked to the user during the obse
 
 Variables can be of 2 types: *numeric* or *text* and can have a *Predefined value*.
 
-image::independent_variables.png[]
+image::http://penelope.unito.it/boris/static/documentation/independent_variables.png[Independent variables]
 
 The independent variables can be imported from another BORIS project. Use the *Import from project* button.
 
@@ -190,7 +190,7 @@ Once the project set up is done, press the *OK* button to create your project
 
 The following window will appear, giving you access to the behaviors and subjects you configured before.
 
-image::open_project.png[]
+image::http://penelope.unito.it/boris/static/documentation/open_project.png[Open project]
 
 You can now save your project (*File / Save project* menu option)
 
@@ -202,12 +202,12 @@ All parameters are saved into a unique file in http://en.wikipedia.org/wiki/JSON
 
 Create an observation by selecting the *Observations / New observation* menu option
 
-image::new_observation.png[]
+image::http://penelope.unito.it/boris/static/documentation/new_observation.png[New observation]
 
 You can set up your observation, by inserting an *Observation id* that must be unique (mandatory), the date of observation, a description and the independent variables
  (if you defined them in the project).
 
-You can indicate a time offset that will be added to the video/audio position for the event insertion (negative value is allowed)
+You can indicate a time offset to add or substract to the media time.
 
 
 === Media coding 
@@ -234,7 +234,7 @@ You can add a second media file in the window #2. This media will be played sync
 
 If you want to code from living situation choose the second tab (*Live*).
 
-image::live_observation.png[]
+image::http://penelope.unito.it/boris/static/documentation/live_observation.png[Live observation]
 
 
 === Start the observation
@@ -247,7 +247,7 @@ When your observation set up is done, click the *OK* button to proceed with the 
 
 The media will be played for one second and will be paused at the beginning.
 
-image::open_observation_mw.png[height=700]
+image::http://penelope.unito.it/boris/static/documentation/open_observation_mw.png[Start observation][height=700]
 
 The various windows (*Configuration of behaviors*, *Subjects* and *Events*) can be undocked from the main window and repositioned on a convenient place on your desktop.
 
