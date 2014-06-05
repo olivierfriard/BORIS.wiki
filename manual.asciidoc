@@ -7,8 +7,7 @@ BORIS User Manual
 
 == Introduction
 
-This program is intended to log and analyze behaviours and events observed from a media file (audio / video) or in real-time.
-
+BORIS is an easy-to-use event logging software for video/audio coding or living observation.
 
 
 
