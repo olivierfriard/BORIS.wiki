@@ -247,7 +247,7 @@ When your observation set up is done, click the *OK* button to proceed with the 
 
 The media will be played for one second and will be paused at the beginning.
 
-image::http://penelope.unito.it/boris/static/documentation/open_observation_mw.png[Start observation, height=700]
+image::http://penelope.unito.it/boris/static/documentation/open_observation_mw.png[Start observation]
 
 The various windows (*Configuration of behaviors*, *Subjects* and *Events*) can be undocked from the main window and repositioned on a convenient place on your desktop.
 
@@ -256,14 +256,14 @@ The various windows (*Configuration of behaviors*, *Subjects* and *Events*) can 
 
 The media can be controlled with the toolbar at the top of the main window.
 
-image::toolbar.png[]
+image::http://penelope.unito.it/boris/static/documentation/toolbar.png[Toolbar]
 
 
 * Use *Space bar* to pause or play the video
 
 * Use the *slider* below the media player to move into the media
 
-* Use the image:playback_speed.png[] buttons to change the speed of video playback
+* Use the buttons image:http://penelope.unito.it/boris/static/documentation/playback_speed.png[playback speed] to change the speed of video playback
 
 * *Double-click on an event* in the *Events* window will seek the media X seconds before the event position.
 
