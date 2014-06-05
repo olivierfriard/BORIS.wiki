@@ -73,13 +73,13 @@ Choose this version if you do not want to install BORIS but just use it.
 
 To begin to observe, you must first:
 
-1) Create a new project
+. Create a new project
 
-2) Configure the subjects (if any)
+. Configure the subjects (if any)
 
-3) Configure the behaviours
+. Configure the behaviours
 
-4) Configure the independent variables (if any)
+. Configure the independent variables (if any)
 
 
 
