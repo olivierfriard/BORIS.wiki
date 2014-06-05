@@ -1,7 +1,7 @@
 BORIS User Manual
 =================
 :Author: Olivier_Friard_(Università_degli_Studi_di_Torino)
-:Email:     olivier.friard@unito.it
+:Email:     olivier.friard@unito.itm
 :v1.0, 2012-2014:
 
 
