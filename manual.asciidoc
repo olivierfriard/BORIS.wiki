@@ -111,7 +111,7 @@ NOTE: The *key* field is not mandatory, you can live the cell empty. In this cas
 
 You can order the subject key alphabetically (by checking the *Alphabetical order* checkbox) or manually using the *Move up* and *Move down* buttons.
 
-image::http://penelope.unito.it/boris/static/documentation/subjects_config.png[subjetcs configuration]
+image::http://penelope.unito.it/boris/static/documentation/subjects_config.png[subjects configuration]
 
 The behaviors can be imported from another BORIS project. Use the *Import subjects from a BORIS project* button.
 If some subjects are already configured, the program will ask you for erasing them or appending the new ones.
