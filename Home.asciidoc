@@ -386,7 +386,11 @@ Click the *Observations / Observations list* menu option to access the observati
 
 image::http://penelope.unito.it/boris/static/documentation/observations_list.png[Observations list]
 
-Use the *Open* or *Edit* button
+The observations can be filtered: select the field (#1) and input a value (#2). 
+
+Use the *Open* button to reopen an observation and adding new events.
+
+Use the *Edit* button to modifiy the observation parameters.
 
 
 == Analysis
@@ -397,7 +401,7 @@ A raw time budget can be obtained from one or more observations (*Analysis / Tim
 * Select the subjects you want to analyze in the checkboxes list
 
 
-image::time_budget_shadowed.png[]
+image::http://penelope.unito.it/boris/static/documentation/time_budget.png[Time budget analysis]
 
 The time budget data can be exported to a plain text file (in tab separated values format) in order to be further analyzed.
 
@@ -407,7 +411,7 @@ The time budget data can be exported to a plain text file (in tab separated valu
 
 An observation time diagram can be produced using the *Analysis / Visualize data* menu option.
 
-image::diagram_shadowed.png[]
+image::http://penelope.unito.it/boris/static/documentation/diagram.png[time diagram]
 
 The diagram can be saved in SVG format.
 
