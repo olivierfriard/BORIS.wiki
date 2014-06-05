@@ -247,7 +247,7 @@ When your observation set up is done, click the *OK* button to proceed with the 
 
 The media will be played for one second and will be paused at the beginning.
 
-image::http://penelope.unito.it/boris/static/documentation/open_observation_mw.png[Start observation][height=700]
+image::http://penelope.unito.it/boris/static/documentation/open_observation_mw.png[Start observation, height=700]
 
 The various windows (*Configuration of behaviors*, *Subjects* and *Events*) can be undocked from the main window and repositioned on a convenient place on your desktop.
 
