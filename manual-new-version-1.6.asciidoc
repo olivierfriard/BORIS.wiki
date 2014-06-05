@@ -312,7 +312,7 @@ image::http://penelope.unito.it/boris/static/documentation/select_multimodifiers
 
 If the pressed key corresponds to more events the program will ask you to choose the correct event.
 
-image::http://penelope.unito.it/boris/static/documentation/various_events_shadowed.png[A key codes more behaviours]
+image::http://penelope.unito.it/boris/static/documentation/various_events.png[A key codes more behaviours]
 
 
 ===== Selecting the focal subject
@@ -335,7 +335,7 @@ Event can be edited manually:
 * Select the event to edit in the *Events* window
 * select the *Observations / Edit event* menu option or right-click and select *Edit event* option
 
-image::http://penelope.unito.it/boris/static/documentation/edit_event.png[Edit an event]
+image::http://penelope.unito.it/boris/static/documentation/edit_event_multimodifiers.png[Edit an event]
 
 You can edit all event parameters.
 
