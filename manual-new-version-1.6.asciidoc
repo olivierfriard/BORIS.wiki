@@ -132,24 +132,17 @@ image::http://penelope.unito.it/boris/static/documentation/behaviors_config.png[
 
 Then you must insert a *key* that will trigger the event recording and a unique *code*.
 
-NOTE: If the *Key* field is repeated in more behaviors, the program
- will ask you during the observation to select the correct event to insert.
+NOTE: If the *Key* field is repeated in more behaviors, the program will pause the media and ask you to select the correct event to insert.
 
 You can also input a *description* that will help you to remember the details of the behaviour.
 
-You can define *modifiers* for the behaviour. In this case you must separate them by a comma.
+You can add *modifiers* for a behaviour. Double-click on the modifiers cell will open the modifiers window.
 
-Example:
-----
-self,others
-----
+image::http://penelope.unito.it/boris/static/documentation/modifiers_window.png[Modifiers window]
 
-It is also possible to define more sets of modifiers. In this case you must separate the various sets with the pipe character (|).
 
-Example:
-----
-A1,A2,A3|B1,B2
-----
+It is also possible to define more sets of modifiers. Click the *Add set of modifiers* button and add modifiers like above.
+
 
 Every time this event will be recorded, the program will ask you for the modifier.
 
