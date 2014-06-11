@@ -26,6 +26,9 @@ Switching to the *Ethogram* tab, you can alternatively:
 ==== Set your ethogram from scratch
 Clicking on the *Add behavior* button you can add a new row in the *Ethogram* table and behavior type will be automatically set to *Point event*. You can switch between *State event* and *Point event* at your convenience from the *Behavior type* column. You can also add a *Coding map* to either a *State event* (*State event with coding map*) or a *Point event* (*Point event with coding map*; see the "Coding map" section for details). 
 
+An existing behavior can be duplicated using the *Clone behavior* button. Its code have then to be changed. On a selected behavior, click on the *Remove behavior* button to remove. The *Remove all behaviors* button will clear the *Ethogram* table. Both the above-mentioned operations must be confirmed when prompted.
+
+Behavioral codes (*Code* column) can be sorted alphabetically by checking the *Alphabetical order* checkbox. Alternatively they can be sorted manually by using the *Move up* and *Move down* buttons.
 
 ===== Set keys and codes
 
@@ -50,6 +53,8 @@ The occurrence of a *State event* can exclude the occurrence of another state ev
 
 
 ==== Import a coding scheme from an existing project
+
+
 === Define the subjects
 === Define the dependent variables
 
