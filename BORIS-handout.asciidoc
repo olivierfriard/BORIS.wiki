@@ -54,16 +54,30 @@ The occurrence of a *State event* can exclude the occurrence of another state ev
 
 ==== Import a coding scheme from an existing project
 
+Behaviors within an ethogram can be imported from an existing BORIS project (.boris) using the *Import behaviours from a BORIS project* button. BORIS will ask to select a BORIS project file and whether imported behaviors should replace or be appended to the *Ethogram* table. Imported behaviors will retain all the previously defined behavior parameters (namely Behavior type, Key, Code, Description, Modifiers and Exclusion information).
+
+==== Import an ethogram from a JWatcher global definition file (.gdf).
+
+Behaviors can also be imported from a JWatcher global definition file (.gdf) using the *Import behaviours from JWatcher* button. BORIS will ask to select a JWatcher file (.gdf) and whether imported behaviors should replace or be appended to the *Ethogram* table. Behavior type and exclusion information for the behaviours imported from JWatcher have to be redefined.
 
 === Define the subjects
-=== Define the dependent variables
+
+BORIS allow coding behaviors for different subjects within a single observation. The *Subject* table allows specifying subjects using a *Key* (e.g. the "K" on your keyboard), *Subject name* (e.g. "Kanzi"), *Description* (e.g. male, born October 28 - 1980). In this case, pressing "K" will set "Kanzi" as the focal subject of the behavioural coding. Pressing "K" again will deselect "Kanzi" and set to "no focal subject". The definition of one or more subjects is not mandatory. Addition, removal and sorting of the subjects follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The subjects can also be imported from an existing BORIS project using the *Import Subjects from a BORIS project*. 
+
+=== Define the Independent variables
+
+BORIS allows adding information about the observation using *Independent variables*. This can be used to specify factors that may influence the behaviors (e.g. group composition, temperature, weather conditions) but will not change during a single observation within a project. Each *Independent variable* can be defined by *Label* (e.g. weather), *Description* (e.g. weather conditions), *Type* (e.g. *text* for weather condition "sunny", *numeric* for temperatures). A value for each *Independent variable* will be requested when creating a new observation. Addition, removal and sorting of the independent variables follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The independent variables can also be imported from an existing BORIS project using the *Import Variables from a BORIS project*. 
+
+
+Define the variables that are important for your study (for example, the location or the social group size).1From the Setup menu, select Independent Variables. The Independent Variables List window appears.2Click Add Variable at the top-left of the component tool bar.3Specify Label, Description (optional), Type, Format, Predefined Values(optional), Scope and Value Update for the new variable. Repeat steps 2-3 to add more variables (see Figure 5 for an example).You can also add system variables, that is, variables automatically provided by the program, like the start time of an observation. Click Show Independent Variablesand select the system variables you require. 
+
 
 == Observations
 === Observation ID and info
 === Observation type
 === Select media file(s)
 ==== Display options
-=== Dependent variables
+=== Independent variables
 === Docking
 
 == Behavioural coding
