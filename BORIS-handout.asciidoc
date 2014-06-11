@@ -28,9 +28,11 @@ When launching BORIS for the first time it may take some time to show up. Please
 
 NOTE: On Mac OS X 10.9, launching can be stopped according to the *Security & Privacy* settings of your computer. They can be changed opening *System Preferences...* > *Security & Privacy* > *General* and selecting the option *Anywhere* in the frame *Allow apps downloaded from*. Alternatively you can repeat the operation right-clicking on the BORIS icon and then clicking *Open* in the following two dialog boxes.
 
-A BORIS project is a package containing all information related to a set of observations as the ethogram, the independent variables, and the subjects. BORIS allows creating an unlimited number of projects but only one project can be opened at a time.
-
 == Create a new project with BORIS
+
+A BORIS project file is a container for all information related to a set of observations as the ethogram, the independent variables, and the subjects. BORIS allows creating an unlimited number of projects but only one project can be opened at a time.
+
+
 
 To create a new project, under the menu *File* , select *New project*.
 You can determine your project name by writing in the *Project name* field in the *Information* tab. Once the project will be saved, the *Project file path* will show the full path to your project file.
