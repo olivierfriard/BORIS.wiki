@@ -15,9 +15,14 @@ Under the menu *File* , select *New project*.
 You can determine your project name by writing in the *Project name* field in the *Information* tab. Once the project will be saved, the *Project file path* will show the full path to your project file.
 *Date* will automatically set on the current date and time, but you can alternatively set this info on your media date and time, or whatever you prefer. *Description* can host all the relevant information about your project, can be also left empty. *Time format* can be alternatively set to *seconds* or to *hh:mm:ss.mss*. This choice can be changed at anytime under *File* > *Preferences* (for MAC users, *BORIS* > *Preferences*) > *Default project time format*. 
 
-Switching to the *Ethogram* tab 
-
 === Set an ethogram
+Switching to the *Ethogram* tab, you can alternatively:
+
+* set your ethogram from scratch;
+* import an existing ethogram from another BORIS project;
+* import an ethogram from a JWatcher global definition file (.gdf).
+
+
 ==== Set the behaviour types
 ==== Set keys and codes
 ==== Set the modifiers
@@ -35,4 +40,3 @@ Switching to the *Ethogram* tab
 === Docking
 
 == Behavioural coding
-
