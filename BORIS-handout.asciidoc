@@ -9,11 +9,13 @@ Start BORIS clicking on the BORIS icon in WINDOWS and MAC OsX. Linux...
 When launching BORIS for the first time it may take some time to show up. Please be patient!
 
 On Mac OSX 10.9, launching can be stopped according to the *Security & Privacy* setting of your computer. They can be changed opening *System Preferences...* > *Security & Privacy* > *General* and selecting the option *Anywhere* in the frame *Allow apps downloaded from*. Alternatively you can repeat the operation right-clicking on the BORIS icon and then clicking *Open* in the following two dialog boxes.
+-
 
 == Create a new project with BORIS
 Under the menu *File* , select *New project*.
 You can determine your project name by writing in the *Project name* field in the *Information* tab. Once the project will be saved, the *Project file path* will show the full path to your project file.
 *Date* will automatically set on the current date and time, but you can alternatively set this info on your media date and time, or whatever you prefer. *Description* can host all the relevant information about your project, can be also left empty. *Time format* can be alternatively set to *seconds* or to *hh:mm:ss.mss*. This choice can be changed at anytime under *File* > *Preferences* (for MAC users, *BORIS* > *Preferences*) > *Default project time format*. 
+-
 
 === Set an ethogram
 Switching to the *Ethogram* tab, you can alternatively:
@@ -21,9 +23,11 @@ Switching to the *Ethogram* tab, you can alternatively:
 * set your ethogram from scratch;
 * import an existing ethogram from another BORIS project;
 * import an ethogram from a JWatcher global definition file (.gdf).
+-
 
 ==== Set your ethogram from scratch
 Clicking on the *Add behavior* button you can add a new row in the *Ethogram* table and behavior type will be automatically set to *Point event*. You can switch between *State event* and *Point event* at your convenience from the *Behavior type* column. You can also add a *Coding map* to either a *State event* (*State event with coding map*) or a *Point event* (*Point event with coding map*; see the "Coding map" section for details). 
+-
 
 ===== Set keys and codes
 
@@ -34,6 +38,7 @@ In the *Code* column, you have to add a unique code for each behavior. Duplicate
 The *Description* of your behavior is optional. The *Description* column can be useful to add information about a specific behavior, its characteristics (e.g. to standardise observation between different users) or to refer to external information (e.g. reference to a previous ethogram).
 
 The following three columns (*Modifiers*, *Exclusion*, *Coding map*) cannot be edited from the *Ethogram* table. 
+-
 
 ===== Set the modifiers
 
