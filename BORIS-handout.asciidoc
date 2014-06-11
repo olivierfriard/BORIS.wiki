@@ -1,8 +1,25 @@
 BORIS handout
 =============
 
+== Legal
+
+*BORIS* is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2, or any later version.
+
+*BORIS* is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+http://www.gnu.org/copyleft/gpl.html[GNU General Public License] for more details.
+
+
 == Install BORIS 
-BORIS can be installed following instructions on the BORIS site at http://penelope.unito.it/boris?page=download
+BORIS can be installed following instructions on the BORIS site at http://penelope.unito.it/boris?page=download[download page]
+
+BORIS requires a recent version (>=2) of the http://www.videolan.org/vlc/[VLC Media Player] from the VideoLAN Organization.
+_VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVD, Audio CD, VCD, and various streaming protocols._
+
+
 
 == Launch BORIS
 
@@ -19,6 +36,8 @@ To create a new project, under the menu *File* , select *New project*.
 You can determine your project name by writing in the *Project name* field in the *Information* tab. Once the project will be saved, the *Project file path* will show the full path to your project file.
 *Date* will automatically set on the current date and time, but you can alternatively set this info on your media date and time, or whatever you prefer. *Description* can host all the relevant information about your project, can be also left empty. *Time format* can be alternatively set to *seconds* or to *hh:mm:ss.mss*. This choice can be changed at anytime under *File* > *Preferences* (for MAC users, *BORIS* > *Preferences*) > *Default project time format*.
 
+image::http://penelope.unito.it/boris/static/documentation/new_project1.png[New BORIS project]
+
 === Set an ethogram
 
 Switching to the *Ethogram* tab, you can alternatively:
@@ -27,6 +46,7 @@ Switching to the *Ethogram* tab, you can alternatively:
 * import an existing ethogram from another BORIS project;
 * import an ethogram from a JWatcher global definition file (.gdf).
 
+image::http://penelope.unito.it/boris/static/documentation/behaviors_config.png[Ethogram configuration]
 
 ==== Set your ethogram from scratch
 
