@@ -22,11 +22,15 @@ Switching to the *Ethogram* tab, you can alternatively:
 * import an existing ethogram from another BORIS project;
 * import an ethogram from a JWatcher global definition file (.gdf).
 
+==== Set your ethogram from scratch
+Clicking on the *Add behavior* button you can define single behaviors and choose behavior types (*State event* vs *Point event*). You can also add a *Coding map* (see the "Coding map" section for details).
 
-==== Set the behaviour types
-==== Set keys and codes
-==== Set the modifiers
-==== Set the exclusion matrix
+
+===== Set the behaviour types
+===== Set keys and codes
+===== Set the modifiers
+===== Set the exclusion matrix
+
 ==== Import a coding scheme from an existing project
 === Define the subjects
 === Define the dependent variables
