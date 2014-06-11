@@ -66,18 +66,25 @@ BORIS allow coding behaviors for different subjects within a single observation.
 
 === Define the Independent variables
 
-BORIS allows adding information about the observation using *Independent variables*. This can be used to specify factors that may influence the behaviors (e.g. group composition, temperature, weather conditions) but will not change during a single observation within a project. Each *Independent variable* can be defined by *Label* (e.g. weather), *Description* (e.g. weather conditions), *Type* (e.g. *text* for weather condition "sunny", *numeric* for temperatures). A value for each *Independent variable* will be requested when creating a new observation. Addition, removal and sorting of the independent variables follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The independent variables can also be imported from an existing BORIS project using the *Import Variables from a BORIS project*. 
+BORIS allows adding information about the observation using *Independent variables*. This can be used to specify factors that may influence the behaviors (e.g. group composition, temperature, weather conditions) but will not change during a single observation within a project. Each *Independent variable* can be defined by *Label* (e.g. weather), *Description* (e.g. weather conditions), *Type* (e.g. *text* for weather condition "sunny", *numeric* for temperatures). A value for each *Independent variable* will be requested when creating a new observation. Addition, removal and sorting of the independent variables follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The independent variables can also be imported from an existing BORIS project using the *Import Variables from a BORIS project*.
 
+=== Observations' list
 
-Define the variables that are important for your study (for example, the location or the social group size).1From the Setup menu, select Independent Variables. The Independent Variables List window appears.2Click Add Variable at the top-left of the component tool bar.3Specify Label, Description (optional), Type, Format, Predefined Values(optional), Scope and Value Update for the new variable. Repeat steps 2-3 to add more variables (see Figure 5 for an example).You can also add system variables, that is, variables automatically provided by the program, like the start time of an observation. Click Show Independent Variablesand select the system variables you require. 
+The *Observations* table in BORIS shows information about all the previous observations within a project. A selected "Observation" can be removed using the "Remove observation" button (you will be prompted for confirmation). This operation cannot be undone and deleted observations cannot be recovered once the project is saved. The *Observations* table shows four columns *id* *Date* *Description* *Media*.
 
 
 == Observations
+
 === Observation ID and info
+
 === Observation type
+
 === Select media file(s)
+
 ==== Display options
+
 === Independent variables
+
 === Docking
 
 == Behavioural coding
