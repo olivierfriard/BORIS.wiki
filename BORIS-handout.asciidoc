@@ -72,6 +72,9 @@ BORIS allows adding information about the observation using *Independent variabl
 
 The *Observations* table in BORIS shows information about all the previous observations within a project. A selected "Observation" can be removed using the "Remove observation" button (you will be prompted for confirmation). This operation cannot be undone and deleted observations cannot be recovered once the project is saved. The *Observations* table shows four columns *id* *Date* *Description* *Media*.
 
+== Create a Coding map
+
+
 
 == Observations
 
