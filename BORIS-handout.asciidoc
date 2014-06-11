@@ -74,7 +74,7 @@ The *Observations* table in BORIS shows information about all the previous obser
 
 == Create a Coding map
 
-
+BORIS can 
 
 == Observations
 
