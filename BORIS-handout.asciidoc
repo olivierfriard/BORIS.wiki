@@ -27,7 +27,13 @@ Clicking on the *Add behavior* button you can add a new row in the *Ethogram* ta
 
 For each behavior you have to set a keyboard key (*Key* column) that will be then used to code the behavioral events. You can choose whether you want to set a unique key for each behavior or use the same key for more than one behavior. In the case you set the same key for more than a behavior, BORIS will pause your coding and ask which of the behavior you want to record. The keys are case-insensitive.
 
-In the *Code* column, you have to add a unique code for each behavior. Duplicated codes are not accepted and BORIS will warn in red about duplicates on the bottom left of the *Ethogram* tab.
+In the *Code* column, you have to add a unique code for each behavior. Duplicated codes are not accepted and BORIS will warn in red about duplicates on the bottom left of the *Ethogram* tab. The code can be an alphanumeric string (which must not include the pipe character *|* ). 
+
+The *Description* of your behavior is optional. The *Description* column can be useful to add information about a specific behavior, its characteristics (e.g. to standardise observation between different users) or to refer to external information (e.g. reference to a previous ethogram).
+
+The following three columns (*Modifiers*, *Exclusion*, *Coding map*) cannot be edited from the *Ethogram* table. 
+
+
 
 
 
