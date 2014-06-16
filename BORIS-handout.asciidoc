@@ -49,7 +49,7 @@ Switching to the *Ethogram* tab, you can alternatively:
 * import an existing ethogram from another BORIS project;
 * import an ethogram from a JWatcher global definition file (.gdf).
 
-image::ethogram.png[Ethogram configuration,width=400]
+image::ethogram.png[Ethogram configuration,width=600]
 
 ==== Set your ethogram from scratch
 
