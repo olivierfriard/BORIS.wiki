@@ -216,6 +216,4 @@ In the case your behavior type is a *Point event with coding map* or a *State ev
 
 A recorded event can be edited (once selected) using the *Observations* > *Edit event* menu option. The resulting *Edit event parameters* allows modifying every parameter (e.g. time, subject, code, modifiers, and comment).
 
-The *Observations* > *Add event* menu option allows adding a new event by specifying its time and the other parameters. 
-
-
+The *Observations* > *Add event* menu option allows adding a new event by specifying its time and the other parameters.
