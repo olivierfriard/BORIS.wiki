@@ -140,8 +140,22 @@ Creating a Coding map is not automatically adding the map to your project. The C
 To open an existing BORIS project, under the menu *File* , select *Open project*. A BORIS project file is a container for all information related to a set of observations as the ethogram, the independent variables, and the subjects. BORIS allows creating an unlimited number of projects but only one project can be opened at a time.
 
 == Observations
+Clicking on *Observations* > *New observation* will show the *New observation* window. This window allow adding various observation data:
 
-=== Observation ID and info
+* a mandatory *Observation id* (must be unique across all observations);
+* *Date*, which will be automatically set on the current date and time, but you can alternatively set this info on your media date and time, or whatever you prefer. 
+* *Description*, which can host all the relevant information about your observation(s), but can be also left empty. * *Independent variables* (e.g. to specify factors that may influence the behaviors but will not change during the observation within a project). See the *Independent variables* section for details.
+* *Time offset*. BORIS allow specifying a time offset that can be added or subtracted from the media timecode.
+
+You can then choose between the *Media tab* and the *Live tab*.
+Use the *Media tab* to code pre-recorded media (videos or audios) and the *Live tab* to code live observations.
+
+=== Media tab
+
+In the *Media tab* there are two playlists. In the *Media file paths* playlist you can add one or more media files using the *Add media* button. The *Remove media* button can be used to remove the selected media files.
+All the media types reported at http://www.videolan.org/vlc/features.html can be played in BORIS.
+The media queued in the *Media file paths* will be played sequentially. This means that an event occurring at time _t~x~_ in the media file queued as second in the playlist will be scored as happening at time _t~1~_+_t~x~_ (where t1 is the duration of the first media file).
+
 
 === Observation type
 
