@@ -1,8 +1,6 @@
-= Document Title
+= BORIS handout
 :toc:
 
-BORIS handout
-=============
 
 == Legal
 
