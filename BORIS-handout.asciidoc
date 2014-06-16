@@ -214,4 +214,8 @@ In the case you have specified the same key for two (or more) events, BORIS will
 In the case you have specified modifiers, BORIS will prompt you for the desired modifier(s; if any).
 In the case your behavior type is a *Point event with coding map* or a *State event with coding map*, BORIS will show the *Coding map* window and will allow selecting the desired area(s). In case you click a part of the map in which two (or more) areas overlap, the corresponding codes will be recorded.
 
-A recorded event can be edited using the 
+A recorded event can be edited (once selected) using the *Observations* > *Edit event* menu option. The resulting *Edit event parameters* allows modifying every parameter (e.g. time, subject, code, modifiers, and comment).
+
+The *Observations* > *Add event* menu option allows adding a new event by specifying its time and the other parameters. 
+
+
