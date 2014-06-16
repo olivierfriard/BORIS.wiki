@@ -41,7 +41,7 @@ You can determine your project name by writing in the *Project name* field in th
 
 image::http://penelope.unito.it/boris/static/documentation/new_project.png[New BORIS project]
 
-image::new_project.png[new]
+image::new_project.png[new,width=800]
 
 === Set an ethogram
 
