@@ -200,10 +200,18 @@ The *Events* widget shows all the recorded behaviors with the following paramete
 * *modifier*, indicates the modifier(s) that was(ere) selected (if any);
 * *comment*, is an open field where the user can add notes.
 
-
-
-=== Independent variables
-
 === Docking
 
-== Behavioural coding
+All widgets, including the media player can be undocked from the main window and positioned where you prefer (e.g. they can be on the same desktop over one or two screens).
+
+
+== Coding an observation
+
+Once ready to start coding you can start the media player using the *Play* button (or the Space bar). The behaviors can be recorded using the keyboard with the predefined keys (or by double-clicking the correspond rows in the *Ethogram* widget). 
+
+If the pressed key defines a single event, the corresponding event will be recorded in the *Events* widget.
+In the case you have specified the same key for two (or more) events, BORIS will prompt you for the desired behavior.
+In the case you have specified modifiers, BORIS will prompt you for the desired modifier(s; if any).
+In the case your behavior type is a *Point event with coding map* or a *State event with coding map*, BORIS will show the *Coding map* window and will allow selecting the desired area(s). In case you click a part of the map in which two (or more) areas overlap, the corresponding codes will be recorded.
+
+A recorded event can be edited using the 
