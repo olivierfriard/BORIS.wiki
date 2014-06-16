@@ -48,7 +48,7 @@ Switching to the *Ethogram* tab, you can alternatively:
 * import an existing ethogram from another BORIS project;
 * import an ethogram from a JWatcher global definition file (.gdf).
 
-image::http://penelope.unito.it/boris/static/documentation/behaviors_config.png[Ethogram configuration]
+image::http://penelope.unito.it/boris/static/documentation/ethogram.png[Ethogram configuration]
 
 ==== Set your ethogram from scratch
 
