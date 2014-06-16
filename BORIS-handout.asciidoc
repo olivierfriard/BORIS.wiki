@@ -128,12 +128,16 @@ image::http://penelope.unito.it/boris/static/documentation/coding_map.png[Coding
 ==== Adding areas to a coding map
 
 To create clickable areas on a coding map, you have to click on the *New area* button and enter an *Area code* in the edit box. The new area can now be defined by clicking on the image. The drawing tool allows defining a irregular polygon (a plane shape with straight sides, which does not have all sides equal and all angles equal) by clicking to determine subsequent vertices. It can be convex or concave. Straight sides must not cross each other. Once selected an area can be deleted using the *Delete area* button. When an area is closed and its name has been defined in the *Area code* field, it can be saved by using the *Save area* button.
+The areas can partially overlap each other. See the *Using a Coding map* section for more details.
 Once all areas are added the entire map can be saved using the *Save map* option menu (*Map creator* > *Save map*). The map is now saved in its own file (.boris_map) which is not part of the BORIS project. A map can be edited at anytime by opening the map file from the *Open map* menu option (*Map creator* > *Open map*).
 
+==== Adding a coding map to your project
+
+Creating a Coding map is not automatically adding the map to your project. The Coding map have to be added to your project by selecting the corresponding *Behavior type* (*Point event with coding map*, *State event with coding map*). Once included in the project the Coding map name will appear in the *Coding map* column.
 
 == Open an existing project with BORIS
 
-To open an existing BORIS project, under the menu *File* , select *Open project*.
+To open an existing BORIS project, under the menu *File* , select *Open project*. A BORIS project file is a container for all information related to a set of observations as the ethogram, the independent variables, and the subjects. BORIS allows creating an unlimited number of projects but only one project can be opened at a time.
 
 == Observations
 
