@@ -78,9 +78,13 @@ image::http://penelope.unito.it/boris/static/documentation/modifiers-1.6.png[mod
 
 To add a modifier, you need to double-click the *Modifiers* cell corresponding to the behavior you want to add the modifiers to. When the *Modifiers* window is open you can add and remove sets using the buttons *Add set of modifiers* and *Remove set of modifiers*. Within a set of modifiers, you can add and remove modifiers using the *Modifier* field and clicking on the "right-arrow" button (to add) and the *Remove modifier* button (to remove). The selected modifier can be edited using the left-arrow button. The *Keyboard code* box can be used to set a key for the modifier. Click *OK* to save modifiers in the *Ethogram* table.
 
+
+
 ===== Set the exclusion matrix
 
 The occurrence of a *State event* can exclude the occurrence of another state event. This can be set using the *Behaviors exclusion matrix* window, which can be opened clicking on the *Exclusion matrix* button. Mutually exclusive behavior may be selected by checking on the corresponding cell in the automatically-generated matrix. We suggest to work on the *Exclusion matrix* when all the behaviors have been added to your ethogram.
+
+image::http://penelope.unito.it/boris/static/documentation/exclusion_matrix.png[exclusion matrix]
 
 
 ==== Import a coding scheme from an existing project
@@ -92,6 +96,8 @@ Behaviors within an ethogram can be imported from an existing BORIS project (.bo
 Behaviors can also be imported from a JWatcher global definition file (.gdf) using the *Import behaviours from JWatcher* button. BORIS will ask to select a JWatcher file (.gdf) and whether imported behaviors should replace or be appended to the *Ethogram* table. Behavior type and exclusion information for the behaviours imported from JWatcher have to be redefined.
 
 === Define the subjects
+
+image::http://penelope.unito.it/boris/static/documentation/subjects-1.6.png[Subjects definition]
 
 BORIS allow coding behaviors for different subjects within a single observation. The *Subject* table allows specifying subjects using a *Key* (e.g. the "K" on your keyboard), *Subject name* (e.g. "Kanzi"), *Description* (e.g. male, born October 28 - 1980). In this case, pressing "K" will set "Kanzi" as the focal subject of the behavioural coding. Pressing "K" again will deselect "Kanzi" and set to "no focal subject". The definition of one or more subjects is not mandatory. Addition, removal and sorting of the subjects follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The subjects can also be imported from an existing BORIS project using the *Import Subjects from a BORIS project*. 
 
