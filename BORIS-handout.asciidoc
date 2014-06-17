@@ -1,4 +1,5 @@
 = BORIS handout
+Copyright 2012-2014 Olivier Friard - Marco Gamba
 :toc:
 
 
