@@ -108,7 +108,7 @@ image::http://penelope.unito.it/boris/static/documentation/independent_variables
 
 BORIS allows adding information about the observation using *Independent variables*. This can be used to specify factors that may influence the behaviors (e.g. group composition, temperature, weather conditions) but will not change during a single observation within a project. Each *Independent variable* can be defined by *Label* (e.g. weather), *Description* (e.g. weather conditions), *Type* (e.g. *text* for weather condition "sunny", *numeric* for temperatures). A value for each *Independent variable* will be requested when creating a new observation. Addition, removal and sorting of the independent variables follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The independent variables can also be imported from an existing BORIS project using the *Import Variables from a BORIS project*.
 
-=== Observations' list
+=== Observations' tab
 
 The *Observations* table in BORIS shows information about all the previous observations within a project. A selected "Observation" can be removed using the "Remove observation" button (you will be prompted for confirmation). This operation cannot be undone and deleted observations cannot be recovered once the project is saved. The *Observations* table shows four columns *id* *Date* *Description* *Media*.
 
@@ -133,7 +133,7 @@ Once all areas are added the entire map can be saved using the *Save map* option
 
 ==== Adding a coding map to your project
 
-Creating a Coding map is not automatically adding the map to your project. The Coding map have to be added to your project by selecting the corresponding *Behavior type* (*Point event with coding map*, *State event with coding map*). Once included in the project the Coding map name will appear in the *Coding map* column.
+Creating a Coding map is not automatically adding the map to your project. The Coding map have to be added to your project by selecting the corresponding *Behavior type* (*Point event with coding map*, *State event with coding map*). Once included in the project the Coding map name will appear in the *Coding map* column and will be saved in the BORIS project file.
 
 == Open an existing project with BORIS
 
@@ -161,6 +161,7 @@ BORIS also allows simultaneous playback of two media recorded independently (e.g
 Click OK to start coding. The *Observation* window will be closed and you'll be transferred to the main *BORIS* window. 
 
 == Coding your media
+
 When looking at the BORIS main window, the window title bar shows the *Observation id* - *Project name* - *BORIS*. The media (the first in the queue) will be loaded in the media player and paused. 
 
 
