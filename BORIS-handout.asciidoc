@@ -159,7 +159,7 @@ Use the *Media tab* to code pre-recorded media (videos or audios) and the *Live 
 
 In the *Media tab* there are two playlists. In the *Media file paths* playlist you can add one or more media files using the *Add media* button. The *Remove media* button can be used to remove the selected media files.
 All the media types reported at http://www.videolan.org/vlc/features.html can be played in BORIS.
-The media queued in the *Media file paths* will be played sequentially. This means that an event occurring at time _t~x~_ in the media file queued as second (e.g. secondvideo.mp4) in the playlist will be scored as happening at time _t~1~_+_t~x~_ (where t1 is the duration of the first media file, e.g. firstvideo.mp4).
+The media queued in the *Media file paths* will be played sequentially. This means that an event occurring at time _t~x~_ in the media file queued as second (e.g. second_video.mp4) in the playlist will be scored as happening at time _t~1~_+_t~x~_ (where t1 is the duration of the first media file, e.g. first_video.mp4).
 
 BORIS also allows simultaneous playback of two media recorded independently (e.g. videos filmed from different points in a room; or a video and an audio recording of the same observation). The videos to be played simultaneously can be loaded in the *Media file paths for second player* playlist. In this case only one video per playlist is accepted. 
 
