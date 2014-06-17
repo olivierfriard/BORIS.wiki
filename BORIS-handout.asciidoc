@@ -157,6 +157,8 @@ Use the *Media tab* to code pre-recorded media (videos or audios) and the *Live 
 
 === Media tab
 
+image::new_observation_playlist.png[Playlist,width=600]
+
 In the *Media tab* there are two playlists. In the *Media file paths* playlist you can add one or more media files using the *Add media* button. The *Remove media* button can be used to remove the selected media files.
 All the media types reported at http://www.videolan.org/vlc/features.html can be played in BORIS.
 The media queued in the *Media file paths* will be played sequentially. This means that an event occurring at time _t~x~_ in the media file queued as second (e.g. second_video.mp4) in the playlist will be scored as happening at time _t~1~_+_t~x~_ (where t1 is the duration of the first media file, e.g. first_video.mp4).
@@ -192,7 +194,8 @@ The *Ethogram* widget provide the user with the list of behaviors defined in the
 === *Subjects* widget in the main window 
 The *Subjects* widget provide the user with the list of subjects defined in the *Subject* tab in the *Project* window. It can be used to add information about the focal subject on the recorded behaviors by double clicking on the corresponding row. When a subject is selected his/her name appears above the media player. The *Key* column indicates the keyboard key assigned to each subject (if any).
 
-=== *Media player* widget in the main window 
+=== *Media player* widget in the main window
+
 The *Media player* widget has two controls: the media position (horizontal slide bar) and the audio volume (vertical slide bar) provide the user with the list of subjects defined in the *Subject* tab in the *Project* window. The horizontal slide bar can be used to navigate the media file.
 
 === *Events* widget in the main window 
