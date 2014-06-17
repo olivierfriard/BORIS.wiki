@@ -140,7 +140,12 @@ Creating a Coding map is not automatically adding the map to your project. The C
 To open an existing BORIS project, under the menu *File* , select *Open project*. A BORIS project file is a container for all information related to a set of observations as the ethogram, the independent variables, and the subjects. BORIS allows creating an unlimited number of projects but only one project can be opened at a time.
 
 == Observations
-Clicking on *Observations* > *New observation* will show the *New observation* window. This window allow adding various observation data:
+
+Clicking on *Observations* > *New observation* will show the *New observation* window.
+
+image::new_observation.png[New observation window,width=600][New observation window]
+
+This window allow adding various observation data:
 
 * a mandatory *Observation id* (must be unique across all observations);
 * *Date*, which will be automatically set on the current date and time, but you can alternatively set this info on your media date and time, or whatever you prefer. 
