@@ -143,7 +143,7 @@ To open an existing BORIS project, under the menu *File* , select *Open project*
 
 Clicking on *Observations* > *New observation* will show the *New observation* window.
 
-image::new_observation.png[New observation window,width=600][New observation window]
+image::new_observation.png[New observation window,width=600]
 
 This window allow adding various observation data:
 
