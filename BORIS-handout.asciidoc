@@ -146,7 +146,7 @@ Coding maps are a bitmap images with user-defined clickable areas. BORIS allows 
 
 To create a new coding map, launch the *Map creator* tool (*Tools* > *Map creator*). The BORIS main window will be replaced by the *Map creator* window. Click on *Map creator* > *New Map* and enter a name for the new map in the edit box. You have to load a bitmap image (JPEG or PNG) using the *Load bitmap* button. The loaded image will be displayed. 
 
-image::http://penelope.unito.it/boris/static/documentation/coding_map.png[Coding map]
+image::coding_map.png[Coding map]
 
 ==== Adding areas to a coding map
 
