@@ -121,13 +121,13 @@ Behaviors can also be imported from a JWatcher global definition file (.gdf) usi
 
 === Define the subjects
 
-image::http://penelope.unito.it/boris/static/documentation/subjects-1.6.png[Subjects definition]
+image::subjects.png[Subjects definition]
 
 BORIS allow coding behaviors for different subjects within a single observation. The *Subject* table allows specifying subjects using a *Key* (e.g. the "K" on your keyboard), *Subject name* (e.g. "Kanzi"), *Description* (e.g. male, born October 28 - 1980). In this case, pressing "K" will set "Kanzi" as the focal subject of the behavioural coding. Pressing "K" again will deselect "Kanzi" and set to "no focal subject". The definition of one or more subjects is not mandatory. Addition, removal and sorting of the subjects follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The subjects can also be imported from an existing BORIS project using the *Import Subjects from a BORIS project*. 
 
 === Define the Independent variables
 
-image::http://penelope.unito.it/boris/static/documentation/independent_variables.png[Independent variables]
+image::independent_variables.png[Independent variables]
 
 BORIS allows adding information about the observation using *Independent variables*. This can be used to specify factors that may influence the behaviors (e.g. group composition, temperature, weather conditions) but will not change during a single observation within a project. Each *Independent variable* can be defined by *Label* (e.g. weather), *Description* (e.g. weather conditions), *Type* (e.g. *text* for weather condition "sunny", *numeric* for temperatures). A value for each *Independent variable* will be requested when creating a new observation. Addition, removal and sorting of the independent variables follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The independent variables can also be imported from an existing BORIS project using the *Import Variables from a BORIS project*.
 
