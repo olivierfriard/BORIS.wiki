@@ -272,6 +272,8 @@ The *Subjects* widget provide the user with the list of subjects defined in the 
 
 === *Media player* widget in the main window
 
+image::main_window_videoplayer.png[Media player in main window, width=520]
+
 The *Media player* widget has two controls: the media position (horizontal slide bar) and the audio volume (vertical slide bar) provide the user with the list of subjects defined in the *Subject* tab in the *Project* window. The horizontal slide bar can be used to navigate the media file.
 
 
