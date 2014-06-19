@@ -263,7 +263,7 @@ The *Ethogram* widget provide the user with the list of behaviors defined in the
  
 === *Subjects* widget in the main window
 
-image::main_window_subjects.png[Subjects list widget in main window, width=450]
+image::main_window_subjects.png[Subjects list widget in main window,width=450]
 
 The *Subjects* widget provide the user with the list of subjects defined in the *Subject* tab in the *Project* window. It can be used to add information about the focal subject on the recorded behaviors by double clicking on the corresponding row. When a subject is selected his/her name appears above the media player. The *Key* column indicates the keyboard key assigned to each subject (if any).
 
@@ -272,7 +272,7 @@ The *Subjects* widget provide the user with the list of subjects defined in the 
 
 === *Media player* widget in the main window
 
-image::main_window_videoplayer.png[Media player in main window, width=520]
+image::main_window_videoplayer.png[Media player in main window,width=520]
 
 The *Media player* widget has two controls: the media position (horizontal slide bar) and the audio volume (vertical slide bar) provide the user with the list of subjects defined in the *Subject* tab in the *Project* window. The horizontal slide bar can be used to navigate the media file.
 
@@ -282,7 +282,7 @@ The *Media player* widget has two controls: the media position (horizontal slide
 === *Events* widget in the main window 
 
 
-image::main_window_events.png[Events list in main window, width=520]
+image::main_window_events.png[Events list in main window,width=520]
 
 
 
