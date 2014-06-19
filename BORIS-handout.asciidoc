@@ -304,6 +304,10 @@ The *Events* widget shows all the recorded behaviors with the following paramete
 
 All widgets, including the media player can be undocked from the main window and positioned where you prefer (e.g. they can be on the same desktop over one or two screens).
 
+image::open_observation_dw.png[Undocked widgets,width=520]
+
+
+
 
 == Coding an observation
 
