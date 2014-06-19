@@ -108,7 +108,7 @@ To add a modifier, you need to double-click the *Modifiers* cell corresponding t
 
 The occurrence of a *State event* can exclude the occurrence of another state event. This can be set using the *Behaviors exclusion matrix* window, which can be opened clicking on the *Exclusion matrix* button. Mutually exclusive behavior may be selected by checking on the corresponding cell in the automatically-generated matrix. We suggest to work on the *Exclusion matrix* when all the behaviors have been added to your ethogram.
 
-image::http://penelope.unito.it/boris/static/documentation/exclusion_matrix.png[exclusion matrix]
+image::exclusion_matrix.png[Exclusion matrix window]
 
 
 ==== Import a coding scheme from an existing project
