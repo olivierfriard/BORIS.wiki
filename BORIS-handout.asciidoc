@@ -254,7 +254,7 @@ Key to the symbols:
 === *Ethogram* widget in the main window 
 
 
-image::main_window_ethogram.png[Ethogram widget in main window]
+image::main_window_ethogram.png[Ethogram widget in main window, width=450]
 
 The *Ethogram* widget provide the user with the list of behaviors defined in the *Ethogram*. It can be used to record an event by double clicking on the corresponding row. The *Key* column indicates the keyboard key assigned to each behavior (if any). Pressing a key will record the corresponding behavior (that will appear in the *Events* widget). 
 
@@ -262,6 +262,8 @@ The *Ethogram* widget provide the user with the list of behaviors defined in the
 
  
 === *Subjects* widget in the main window
+
+image::main_window_subjects.png[Subjects list widget in main window, width=450]
 
 The *Subjects* widget provide the user with the list of subjects defined in the *Subject* tab in the *Project* window. It can be used to add information about the focal subject on the recorded behaviors by double clicking on the corresponding row. When a subject is selected his/her name appears above the media player. The *Key* column indicates the keyboard key assigned to each subject (if any).
 
