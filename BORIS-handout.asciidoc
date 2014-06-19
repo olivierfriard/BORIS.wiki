@@ -23,12 +23,20 @@ _VLC is a free and open source cross-platform multimedia player and framework th
 
 
 
+
+
+
 == Launch BORIS
 
 Start BORIS clicking on the BORIS icon in Microsoft(tm)-Windowx(R) and Mac OS X. Linux...
 When launching BORIS for the first time it may take some time to show up. Please be patient!
 
 NOTE: On Mac OS X 10.9, launching can be stopped according to the *Security & Privacy* settings of your computer. They can be changed opening *System Preferences...* > *Security & Privacy* > *General* and selecting the option *Anywhere* in the frame *Allow apps downloaded from*. Alternatively you can repeat the operation right-clicking on the BORIS icon and then clicking *Open* in the following two dialog boxes.
+
+
+
+
+
 
 == Create a new project with BORIS
 
@@ -42,6 +50,9 @@ You can determine your project name by writing in the *Project name* field in th
 
 image::new_project.png[new,width=600]
 
+
+
+
 === Set an ethogram
 
 Switching to the *Ethogram* tab, you can alternatively:
@@ -52,6 +63,8 @@ Switching to the *Ethogram* tab, you can alternatively:
 
 image::ethogram.png[Ethogram configuration,width=600]
 
+
+
 ==== Set your ethogram from scratch
 
 Clicking on the *Add behavior* button you can add a new row in the *Ethogram* table and behavior type will be automatically set to *Point event*. You can switch between *State event* and *Point event* at your convenience from the *Behavior type* column. You can also add a *Coding map* to either a *State event* (*State event with coding map*) or a *Point event* (*Point event with coding map*; see the "Coding map" section for details). 
@@ -59,6 +72,11 @@ Clicking on the *Add behavior* button you can add a new row in the *Ethogram* ta
 An existing behavior can be duplicated using the *Clone behavior* button. Its code have then to be changed. On a selected behavior, click on the *Remove behavior* button to remove. The *Remove all behaviors* button will clear the *Ethogram* table. Both the above-mentioned operations must be confirmed when prompted.
 
 Behavioral codes (*Code* column) can be sorted alphabetically by checking the *Alphabetical order* checkbox. Alternatively they can be sorted manually by using the *Move up* and *Move down* buttons.
+
+
+
+
+
 
 ===== Set keys and codes
 
@@ -69,6 +87,10 @@ In the *Code* column, you have to add a unique code for each behavior. Duplicate
 The *Description* of your behavior is optional. The *Description* column can be useful to add information about a specific behavior, its characteristics (e.g. to standardise observation between different users) or to refer to external information (e.g. reference to a previous ethogram).
 
 The following three columns (*Modifiers*, *Exclusion*, *Coding map*) cannot be edited from the *Ethogram* table. 
+
+
+
+
 
 
 ===== Set the modifiers
