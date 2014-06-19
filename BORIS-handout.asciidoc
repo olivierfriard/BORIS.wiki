@@ -281,6 +281,11 @@ The *Media player* widget has two controls: the media position (horizontal slide
 
 === *Events* widget in the main window 
 
+
+image::main_window_events.png[Events list in main window, width=520]
+
+
+
 The *Events* widget shows all the recorded behaviors with the following parameters (columns): 
 
 * *time*, the time at which the event occurred;
@@ -289,6 +294,11 @@ The *Events* widget shows all the recorded behaviors with the following paramete
 * *type*, in case of a state event indicates whether the time corresponds to the start or to the stop.
 * *modifier*, indicates the modifier(s) that was(ere) selected (if any);
 * *comment*, is an open field where the user can add notes.
+
+
+
+
+
 
 === Docking
 
