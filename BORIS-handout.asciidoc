@@ -48,7 +48,7 @@ To create a new project, under the menu *File* , select *New project*.
 You can determine your project name by writing in the *Project name* field in the *Information* tab. Once the project will be saved, the *Project file path* will show the full path to your project file.
 *Date* will automatically set on the current date and time, but you can alternatively set this info on your media date and time, or whatever you prefer. *Description* can host all the relevant information about your project, can be also left empty. *Time format* can be alternatively set to *seconds* or to *hh:mm:ss.mss*. This choice can be changed at anytime under *File* > *Preferences* (for MAC users, *BORIS* > *Preferences*) > *Default project time format*.
 
-image::new_project.png[new,width=600]
+image::new_project.png[new,width=520]
 
 
 
@@ -61,7 +61,7 @@ Switching to the *Ethogram* tab, you can alternatively:
 * import an existing ethogram from another BORIS project;
 * import an ethogram from a JWatcher global definition file (.gdf).
 
-image::ethogram.png[Ethogram configuration,width=600]
+image::ethogram.png[Ethogram configuration,width=520]
 
 
 
@@ -108,7 +108,7 @@ To add a modifier, you need to double-click the *Modifiers* cell corresponding t
 
 The occurrence of a *State event* can exclude the occurrence of another state event. This can be set using the *Behaviors exclusion matrix* window, which can be opened clicking on the *Exclusion matrix* button. Mutually exclusive behavior may be selected by checking on the corresponding cell in the automatically-generated matrix. We suggest to work on the *Exclusion matrix* when all the behaviors have been added to your ethogram.
 
-image::exclusion_matrix.png[Exclusion matrix window]
+image::exclusion_matrix.png[Exclusion matrix window,width=520]
 
 
 ==== Import a coding scheme from an existing project
@@ -119,21 +119,33 @@ Behaviors within an ethogram can be imported from an existing BORIS project (.bo
 
 Behaviors can also be imported from a JWatcher global definition file (.gdf) using the *Import behaviours from JWatcher* button. BORIS will ask to select a JWatcher file (.gdf) and whether imported behaviors should replace or be appended to the *Ethogram* table. Behavior type and exclusion information for the behaviours imported from JWatcher have to be redefined.
 
+
+
+
 === Define the subjects
 
 image::subjects.png[Subjects definition]
 
 BORIS allow coding behaviors for different subjects within a single observation. The *Subject* table allows specifying subjects using a *Key* (e.g. the "K" on your keyboard), *Subject name* (e.g. "Kanzi"), *Description* (e.g. male, born October 28 - 1980). In this case, pressing "K" will set "Kanzi" as the focal subject of the behavioural coding. Pressing "K" again will deselect "Kanzi" and set to "no focal subject". The definition of one or more subjects is not mandatory. Addition, removal and sorting of the subjects follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The subjects can also be imported from an existing BORIS project using the *Import Subjects from a BORIS project*. 
 
+
+
+
 === Define the Independent variables
 
-image::independent_variables.png[Independent variables]
+image::independent_variables.png[Independent variables,width=520]
 
 BORIS allows adding information about the observation using *Independent variables*. This can be used to specify factors that may influence the behaviors (e.g. group composition, temperature, weather conditions) but will not change during a single observation within a project. Each *Independent variable* can be defined by *Label* (e.g. weather), *Description* (e.g. weather conditions), *Type* (e.g. *text* for weather condition "sunny", *numeric* for temperatures). A value for each *Independent variable* will be requested when creating a new observation. Addition, removal and sorting of the independent variables follows the same logic of the *Ethogram* table (see *Set your ethogram from scratch* for info). The independent variables can also be imported from an existing BORIS project using the *Import Variables from a BORIS project*.
+
+
+
 
 === Observations' tab
 
 The *Observations* table in BORIS shows information about all the previous observations within a project. A selected "Observation" can be removed using the "Remove observation" button (you will be prompted for confirmation). This operation cannot be undone and deleted observations cannot be recovered once the project is saved. The *Observations* table shows four columns *id* *Date* *Description* *Media*.
+
+
+
 
 == Coding maps
 
@@ -149,7 +161,7 @@ Coding maps are a bitmap images with user-defined clickable areas. BORIS allows 
 
 To create a new coding map, launch the *Map creator* tool (*Tools* > *Map creator*). The BORIS main window will be replaced by the *Map creator* window. Click on *Map creator* > *New Map* and enter a name for the new map in the edit box. You have to load a bitmap image (JPEG or PNG) using the *Load bitmap* button. The loaded image will be displayed. 
 
-image::coding_map.png[Coding map]
+image::coding_map.png[Coding map,width=400]
 
 
 
@@ -184,7 +196,7 @@ To open an existing BORIS project, under the menu *File* , select *Open project*
 
 Clicking on *Observations* > *New observation* will show the *New observation* window.
 
-image::new_observation.png[New observation window,width=600]
+image::new_observation.png[New observation window,width=450]
 
 This window allow adding various observation data:
 
@@ -196,9 +208,12 @@ This window allow adding various observation data:
 You can then choose between the *Media tab* and the *Live tab*.
 Use the *Media tab* to code pre-recorded media (videos or audios) and the *Live tab* to code live observations.
 
+
+
+
 === Media tab
 
-image::new_observation_playlist.png[Playlist,width=600]
+image::new_observation_playlist.png[Playlist,width=400]
 
 In the *Media tab* there are two playlists. In the *Media file paths* playlist you can add one or more media files using the *Add media* button. The *Remove media* button can be used to remove the selected media files.
 All the media types reported at http://www.videolan.org/vlc/features.html can be played in BORIS.
@@ -207,6 +222,9 @@ The media queued in the *Media file paths* will be played sequentially. This mea
 BORIS also allows simultaneous playback of two media recorded independently (e.g. videos filmed from different points in a room; or a video and an audio recording of the same observation). The videos to be played simultaneously can be loaded in the *Media file paths for second player* playlist. In this case only one video per playlist is accepted. 
 
 Click OK to start coding. The *Observation* window will be closed and you'll be transferred to the main *BORIS* window. 
+
+
+
 
 == Coding your media
 
