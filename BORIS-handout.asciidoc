@@ -184,7 +184,7 @@ Once all areas are added the entire map can be saved using the *Save map* option
 
 Creating a Coding map is not automatically adding the map to your project. The Coding map have to be added to your project by selecting the corresponding *Behavior type* (*Point event with coding map*, *State event with coding map*). BORIS will ask to select the file name containing the coding map (.boris_map) and load the coding map in the project.  The coding map name will appear in the *Coding map* column and will be saved in the BORIS project file.
 
-
+NOTE: If you later modify your coding map you must reload the new version in your BORIS project.
 
 
 
