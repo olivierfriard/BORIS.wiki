@@ -323,13 +323,13 @@ image::ethogram_subjects_widgets.png[Ethogram and subjects widgets,width=520]
 If the pressed key defines a single event, the corresponding event will be recorded in the *Events* widget.
 In the case you have specified the same key for two (or more) events (e.g. key A in the figure below), BORIS will prompt you for the desired behavior.
 
-image::ask_for_code.png[Ask for modifiers,width=520]
+image::ask_for_code.png[Ask for modifiers,width=300]
 
 
 
 In the case you have specified modifiers, BORIS will prompt you for the desired modifier(s) if any (e.g. key H in the figure below).
 
-image::ask_for_modifiers.png[Ask for modifiers,width=520]
+image::ask_for_modifiers.png[Ask for modifiers,width=300]
 
 
 
