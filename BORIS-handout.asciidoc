@@ -315,13 +315,16 @@ image::open_observation_dw.png[Undocked widgets,width=520]
 
 == Coding an observation
 
-Once ready to start coding you can start the media player using the *Play* button (or the Space bar). The behaviors can be recorded using the keyboard with the predefined keys (or by double-clicking the correspond rows in the *Ethogram* widget). 
+Once ready to begin your coding, you can start the media player using the *Play* button (or the Space bar). The behaviors can be recorded using the keyboard with the predefined keys (or by double-clicking the correspond rows in the *Ethogram* widget). 
 
 If the pressed key defines a single event, the corresponding event will be recorded in the *Events* widget.
-In the case you have specified the same key for two (or more) events, BORIS will prompt you for the desired behavior.
-In the case you have specified modifiers, BORIS will prompt you for the desired modifier(s; if any).
+In the case you have specified the same key for two (or more) events (e.g. key A in the figure below), BORIS will prompt you for the desired behavior.
+
+In the case you have specified modifiers, BORIS will prompt you for the desired modifier(s) if any (e.g. key H in the figure below).
+
 In the case your behavior type is a *Point event with coding map* or a *State event with coding map*, BORIS will show the *Coding map* window and will allow selecting the desired area(s). In case you click a part of the map in which two (or more) areas overlap, the corresponding codes will be recorded.
 
 A recorded event can be edited (once selected) using the *Observations* > *Edit event* menu option. The resulting *Edit event parameters* allows modifying every parameter (e.g. time, subject, code, modifiers, and comment).
 
 The *Observations* > *Add event* menu option allows adding a new event by specifying its time and the other parameters.
+
