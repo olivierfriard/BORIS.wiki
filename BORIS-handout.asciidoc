@@ -343,8 +343,12 @@ The *Observations* > *Add event* menu option allows adding a new event by specif
 
 === Time budget
 
+The *Analyze* > *Time budget* menu option shows the time budget for the events of one or more observations. The time budget results can be exported to a plain text file (in tab separated values format) in order to be further analyzed.
+
+image::time_budget.png[Time bidget,width=520]
+
 === Time diagram
 
-The *Analyze* > *Visualize data* menu option plots the events by subject, behaviours along a time line.
+The *Analyze* > *Visualize data* menu option shows the events from one or more observations plotted by subject and behaviours along a time line. The diagram can be exported in SVG format (to be edited with Inkscape for example).
 
-image::diagram.png[Diagram,width=400]
+image::diagram.png[Diagram,width=520]
