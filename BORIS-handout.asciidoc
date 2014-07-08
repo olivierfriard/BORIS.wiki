@@ -347,4 +347,4 @@ The *Observations* > *Add event* menu option allows adding a new event by specif
 
 The *Analyze* > *Visualize data* menu option plots the events by subject, behaviours along a time line.
 
-image::ask_for_modifiers.png[Ask for modifiers,width=300]
+image::diagram.png[Diagram,width=400]
