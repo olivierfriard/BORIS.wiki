@@ -12,7 +12,7 @@ v. 1.7 RC1
 
 2014-09-03:
 v. 1.7 RC1
-* revert migration to python due to PyInstaller incompatibility
+* revert migration to python 2.7 due to PyInstaller incompatibility
 
 2014-07-24
 v. 1.7 RC1
