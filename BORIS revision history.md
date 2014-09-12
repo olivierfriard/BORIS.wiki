@@ -14,27 +14,27 @@ v. 1.7 RC1
 v. 1.7 RC1
 * revert migration to python 2.7 due to PyInstaller incompatibility
 
-2014-07-24
+2014-07-24:
 v. 1.7 RC1
 * migration to python3
 * modified subtitles function for creating subtitles for selected observations
 
-2014-07-18
+2014-07-18:
 v. 1.7 RC1
 * add function for creating subtitles for the current observation
 
 
-2014-07-17
+2014-07-17:
 v. 1.61
 * map creator: .boris_map extension is added to coding map file (if not present)
 * map creator: added function to edit map name
 * added alert when no focal subject is defined ( if option checked in Preferences window )
 
-2014-07-11
+2014-07-11:
 v. 1.6
 
 
-2014-06-28
+2014-06-28:
 v 1.6 RC7
 * fixed bug in state event with coding map
 * added possibility to remove modifier from coding map
@@ -43,24 +43,24 @@ v 1.6 RC7
 * changed project format version (now 1.6)
 * modified license GPL2->GPL3
 
-2014-06-26
+2014-06-26:
 v 1.6 RC6
 * fixed bug in setting modifier function
 * fixed bug in Subject description (Empty description avoid closing project window)
 
-2014-06-20
+2014-06-20:
 v 1.6 RC5
 * fixed bug in Map creator close function (BORIS was closed)
 * fixed bug in save map function in Map creator tool
 
-v. 2014-06-19
+v. 2014-06-19:
 v 1.6 RC4
 * added dialog box when observation double clicked in observations list (Open or Edit)
 * added function for importing behaviors configuration from JWatcher (Global Definition File)
 * fixed old bug in media_file_information function
 * fixed event interval selection (various time formats allowed)
 
-2014-06-09
+2014-06-09:
 v. 1.6 RC3
 * added modifiers editing window: modifiers are not more manually modifiable and can contain a quick key access
 * fixed bug when key code various event and event with coding map is selected
