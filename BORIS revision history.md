@@ -5,6 +5,7 @@ BORIS revision history
 v. 1.62
 * fixed a bug after edit event trigger (events are no more editable in events table)
 
+2014-09-12:
 v. 1.7 RC2
 * fixed a bug after edit event trigger (events are no more editable in events table)
 
