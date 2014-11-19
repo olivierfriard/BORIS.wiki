@@ -1,5 +1,5 @@
 
 
-https://github.com/olivierfriard/BORIS/wiki/BORIS-2.0-user-guide#legal
+https://github.com/olivierfriard/BORIS/wiki/BORIS-2.0-user-guide#legal[Legal]
 
 ciao
