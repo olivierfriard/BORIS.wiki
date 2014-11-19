@@ -82,6 +82,8 @@ Behavioral codes (*Code* column) can be sorted alphabetically by checking the *A
 
 For each behavior you have to set a keyboard key (*Key* column) that will be then used to code the behavioral events. You can choose whether you want to set a unique key for each behavior or use the same key for more than one behavior. In the case you set the same key for more than a behavior, BORIS will pause your coding and ask which of the behavior you want to record. The keys are case-insensitive.
 
+NOTE: Do not use the / and * keys! They are reserved for the frame-by-frame mode.
+
 In the *Code* column, you have to add a unique code for each behavior. Duplicated codes are not accepted and BORIS will warn in red about duplicates on the bottom left of the *Ethogram* tab. The code can be an alphanumeric string (which must not include the pipe character *|* ). 
 
 The *Description* of your behavior is optional. The *Description* column can be useful to add information about a specific behavior, its characteristics (e.g. to standardise observation between different users) or to refer to external information (e.g. reference to a previous ethogram).
@@ -311,15 +313,17 @@ image::open_observation_dw.png[Undocked widgets,width=520]
 
 
 
-== Coding an observation
+=== Record an event
 
-Once ready to begin your coding, you can start the media player using the *Play* button (or the Space bar). The behaviors can be recorded using the keyboard with the predefined keys (or by double-clicking the correspond rows in the *Ethogram* widget). 
+Once ready to begin your coding, you can start the media player using the *Play* button (or the Space bar).
+The behaviors can be recorded using the keyboard with the predefined keys (or by double-clicking the correspond rows in the *Ethogram* widget). 
 
 image::ethogram_subjects_widgets.png[Ethogram and subjects widgets,width=520]
 
 
 If the pressed key defines a single event, the corresponding event will be recorded in the *Events* widget.
-In the case you have specified the same key for two (or more) events (e.g. key A in the figure below), BORIS will prompt you for the desired behavior.
+In the case you have specified the same key for two (or more) events (e.g. key A in the figure below),
+ BORIS will prompt you for the desired behavior.
 
 image::ask_for_code.png[Ask for modifiers,width=300]
 
