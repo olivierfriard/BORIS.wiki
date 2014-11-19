@@ -346,7 +346,7 @@ The *Observations* > *Add event* menu option allows adding a new event by specif
 
 === Frame-by-frame mode
 
-NOTE: The frame-by-frame mode must be turned on in the Preferences window (*File* > *Preferences* > *Frame-by-frame mode*)
+NOTE: The frame-by-frame mode must be turned on in the Preferences window (*File* > *Preferences* > *Frame-by-frame mode*).
 See https://github.com/olivierfriard/BORIS/wiki/BORIS-2.0-user-guide#frame-by-frame-mode-1[Frame-by-frame mode preferences] for details.
 
 
@@ -385,6 +385,11 @@ You can customize BORIS using the Preferences window (*File* > *Preferences*)
 === General preferences
 
 image::preferences1.png[Preferences first tab,width=520]
+
+You can turn on the frame-by-frame mode by selecting the *Allow the frame-by-frame mode* checkbox.
+
+In this case you must indicate where the ffmpeg (ffmpeg.exe for Microsoft-Windows) program can be found.
+If ffmpeg is in your path you can indicate *ffmpeg* otherwise you must indicate the complete path to launch it.
 
 
 === Frame-by-frame mode
