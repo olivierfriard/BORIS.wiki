@@ -346,6 +346,7 @@ The *Observations* > *Add event* menu option allows adding a new event by specif
 
 === Frame-by-frame mode
 
+NOTE: The frame-byframe mode must be turned on in the Preferences window ()
 
 
 You can switch to frame-by-frame mode using the button in the toolbar:
@@ -380,9 +381,11 @@ image::diagram.png[Diagram,width=520]
 
 You can customize BORIS using the Preferences window (*File* > *Preferences*)
 
+=== General preferences
+
 image::preferences1.png[Preferences first tab,width=520]
 
 
-Frame-by-frame mode:
+=== Frame-by-frame mode
 
 image::preferences2.png[Preferences frame-by-frame tab,width=520]
