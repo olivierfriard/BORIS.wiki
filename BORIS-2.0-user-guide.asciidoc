@@ -337,11 +337,14 @@ A recorded event can be edited (once selected) using the *Observations* > *Edit 
 
 The *Observations* > *Add event* menu option allows adding a new event by specifying its time and the other parameters.
 
+
+
+
 === Frame-by-frame mode
 
 
 
-You can switch to frame-by-frame mode using the button in the toolbar.
+You can switch to frame-by-frame mode using the button in the toolbar:
 
 image::frame-by-frame_button.png[frame-by-frame_button.png]
 
