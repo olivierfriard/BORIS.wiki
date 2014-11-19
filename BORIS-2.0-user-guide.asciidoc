@@ -242,7 +242,7 @@ image::toolbar.png[Media control toolbar]
 Key to the symbols: 
 
 * *Play*
-* *Pause*
+* *Pause* (the SPACE bar can be used)
 * *Rewind*
 * *Fast backward*
 * *Fast forward*
@@ -251,7 +251,8 @@ Key to the symbols:
 * *Decrease playback speed*
 * *Jump to the previous media file*
 * *Jump to the next media file*
-
+* *Take a snapshot* of the video
+* *Switch between VLC and frame-by-frame modes*
 
 
 
@@ -299,6 +300,9 @@ The *Events* widget shows all the recorded behaviors with the following paramete
 * *modifier*, indicates the modifier(s) that was(ere) selected (if any);
 * *comment*, is an open field where the user can add notes.
 
+
+
+=== Frame-by-frame mode
 
 
 
