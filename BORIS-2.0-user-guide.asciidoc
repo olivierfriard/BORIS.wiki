@@ -377,3 +377,7 @@ image::diagram.png[Diagram,width=520]
 
 
 == Preferences
+
+You can customize BORIS using the Preferences window (*File* > *Preferences*)
+
+image::preferences1.png[Diagram,width=520]
