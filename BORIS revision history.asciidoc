@@ -18,7 +18,7 @@ v. 1.7 RC2
 v. 1.7 RC1
 
 * added "Normal speed" button to toolbar (set play rate to 1)
-* added a playback speed step value option to allow user to custom the play rate changing
+* added a playback speed step value option to customize the play rate changing
 * added "Snapshot" button to toolbar. The snapshot is saved on the media file path in PNG format.
 
 2014-09-03:
