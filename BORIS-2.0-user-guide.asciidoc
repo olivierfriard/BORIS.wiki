@@ -18,11 +18,11 @@ http://www.gnu.org/copyleft/gpl.html[GNU General Public License] for more detail
 == Install BORIS 
 BORIS can be installed following instructions on the BORIS site at http://penelope.unito.it/boris?page=download[download page]
 
-BORIS requires a recent version (>=2) of the http://www.videolan.org/vlc/[VLC Media Player] from the VideoLAN Organization.
+NOTE: BORIS requires a *recent* version (>=2) of the http://www.videolan.org/vlc/[VLC Media Player] from the VideoLAN Organization.
 _VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVD, Audio CD, VCD, and various streaming protocols._
 
 
-The frame-by-frame mode requires the open source FFmpeg multimedia framework. This framework can be installed for Linux, Microsoft-windows and Mac OS X from https://www.ffmpeg.org
+NOTE: The frame-by-frame mode requires the open source FFmpeg multimedia framework. This framework can be installed for Linux, Microsoft-windows and Mac OS X from https://www.ffmpeg.org
 
 
 
