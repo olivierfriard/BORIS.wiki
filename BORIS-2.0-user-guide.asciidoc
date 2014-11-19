@@ -302,12 +302,6 @@ The *Events* widget shows all the recorded behaviors with the following paramete
 
 
 
-=== Frame-by-frame mode
-
-
-
-
-
 === Docking
 
 All widgets, including the media player can be undocked from the main window and positioned where you prefer (e.g. they can be on the same desktop over one or two screens).
@@ -342,6 +336,19 @@ In the case your behavior type is a *Point event with coding map* or a *State ev
 A recorded event can be edited (once selected) using the *Observations* > *Edit event* menu option. The resulting *Edit event parameters* allows modifying every parameter (e.g. time, subject, code, modifiers, and comment).
 
 The *Observations* > *Add event* menu option allows adding a new event by specifying its time and the other parameters.
+
+=== Frame-by-frame mode
+
+
+
+You can switch to frame-by-frame mode using the button in the toolbar. The video will stop playing and the user will visualize the video frame by frame:
+
+* The key */* will allow you to view the previous frame
+* The key *** will allow you to view the next frame
+
+To return in the VLC mode press again the frame-by-frame button in the toolbar.
+
+
 
 == Analysis
 
