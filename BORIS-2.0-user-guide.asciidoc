@@ -386,12 +386,14 @@ You can customize BORIS using the Preferences window (*File* > *Preferences*)
 
 image::preferences1.png[Preferences first tab,width=520]
 
-You can turn on the frame-by-frame mode by selecting the *Allow the frame-by-frame mode* checkbox.
-
-In this case you must indicate where the ffmpeg (ffmpeg.exe for Microsoft-Windows) program can be found.
-If ffmpeg is in your path you can indicate *ffmpeg* otherwise you must indicate the complete path to launch it.
 
 
 === Frame-by-frame mode
 
 image::preferences2.png[Preferences frame-by-frame tab,width=520]
+
+
+You can turn on the frame-by-frame mode by selecting the *Allow the frame-by-frame mode* checkbox.
+
+In this case you must indicate where the ffmpeg (ffmpeg.exe for Microsoft-Windows) program can be found.
+If ffmpeg is in your path (usually the case for Linux) you can indicate *ffmpeg* otherwise you must indicate the complete path to launch it.
