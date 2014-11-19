@@ -413,8 +413,10 @@ If the frame-by-frame mode is activated you must indicate where the ffmpeg (ffmp
 If ffmpeg is in your path (usually the case for Linux) you can indicate *ffmpeg* otherwise you must indicate the complete path to launch it.
 
 Example for Microsoft-Windows:
-C:\Users\User\ffmpeg-20141029-git-5b86447-win64-static\bin\ffmpeg.exe
 
+....
+C:\Users\User\ffmpeg-20141029-git-5b86447-win64-static\bin\ffmpeg.exe
+....
 
 
 ==== FFmpeg cache directory
