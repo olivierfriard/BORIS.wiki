@@ -378,13 +378,25 @@ The *Analyze* > *Visualize data* menu option shows the events from one or more o
 image::diagram.png[Diagram,width=520]
 
 
+
+
+
+
 == Preferences
 
 You can customize BORIS using the Preferences window (*File* > *Preferences*)
 
+
+
+
+
 === General preferences
 
 image::preferences1.png[Preferences first tab,width=520]
+
+
+
+
 
 
 
@@ -395,7 +407,7 @@ image::preferences2.png[Preferences frame-by-frame tab,width=520]
 
 You can turn on the frame-by-frame mode by selecting the *Allow the frame-by-frame mode* checkbox.
 
-==== ffmepg path
+==== FFmepg path
 
 If the frame-by-frame mode is activated you must indicate where the ffmpeg (ffmpeg.exe for Microsoft-Windows) program can be found.
 If ffmpeg is in your path (usually the case for Linux) you can indicate *ffmpeg* otherwise you must indicate the complete path to launch it.
