@@ -380,4 +380,9 @@ image::diagram.png[Diagram,width=520]
 
 You can customize BORIS using the Preferences window (*File* > *Preferences*)
 
-image::preferences1.png[Diagram,width=520]
+image::preferences1.png[Preferences first tab,width=520]
+
+
+Frame-by-frame mode:
+
+image::preferences2.png[Preferences frame-by-frame tab,width=520]
