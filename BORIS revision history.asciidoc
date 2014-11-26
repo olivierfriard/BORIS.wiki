@@ -1,3 +1,10 @@
+2014-11-26:
+v. 2.0 RC3
+
+* added subjects to observations filter
+* added event status (START/STOP/POINT) to "export events/tabular format" function
+* added possibility to export events (tabular and strings) from selected observations 
+
 2014-11-21:
 v. 2.0 RC2
 
