@@ -4,6 +4,9 @@ v. 2.0 RC3
 * added subjects to observations filter
 * added event status (START/STOP/POINT) to "export events/tabular format" function
 * added possibility to export events (tabular and strings) from selected observations 
+* modifiers are now in separated fields in exported events
+* added options to include/exclude modifiers from subtitles
+
 
 2014-11-21:
 v. 2.0 RC2
