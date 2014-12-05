@@ -1,3 +1,9 @@
+2014-12-05:
+v. 2.0 RC3
+
+* added "export aggregated events" function (tab and SQL format)
+* removed automatic subtitles visualization from BORIS
+
 2014-11-26:
 v. 2.0 RC3
 
