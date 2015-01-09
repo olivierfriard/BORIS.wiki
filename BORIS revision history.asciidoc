@@ -1,3 +1,9 @@
+2014-01-09:
+v. 2.0 RC3
+
+* fixed problem when comments in event contain special characters (was not possible to reopen observation)
+* improved the observations counter in Observations list window (now the counter indicate the number of filtered observations)
+
 2014-01-08:
 v. 1.64
 
