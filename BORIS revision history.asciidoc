@@ -1,6 +1,7 @@
 2014-01-09:
 v. 2.0 RC3
 
+* fixed problem on visualization (diagram) when STATE events were not paired. 
 * fixed problem when comments in event contain special characters (was not possible to reopen observation)
 * improved the observations counter in Observations list window (now the counter indicate the number of filtered observations)
 
