@@ -1,3 +1,10 @@
+2015-02-09:
+v. 2.0 RC5
+
+* added time offset for second player
+* fixed bug in plot events function for live observation
+
+
 2015-01-13:
 v. 2.0 RC4
 
