@@ -2,6 +2,7 @@
 v. 2.0 RC5
 
 * added time offset for second player
+* time budget: added inter-events intervals mean
 * fixed bug in plot events function for live observation
 
 
