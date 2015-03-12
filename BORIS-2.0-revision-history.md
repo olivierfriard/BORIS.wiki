@@ -1,3 +1,10 @@
+2015-03-12:
+v. 2.0 RC6
+
+* fixed bug in frame-by-frame mode when media path contains space(s)
+* fixed bug in frame-by-frame mode when media frame-by-second value is not integer
+
+
 2015-02-09:
 v. 2.0 RC5
 
