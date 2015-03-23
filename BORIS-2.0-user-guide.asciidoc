@@ -1,5 +1,5 @@
 
-Copyright 2012-2014 Olivier Friard - Marco Gamba
+Copyright 2012-2015 Olivier Friard - Marco Gamba
 
 
 == Legal
