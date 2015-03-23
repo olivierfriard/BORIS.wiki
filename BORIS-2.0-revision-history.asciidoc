@@ -1,3 +1,10 @@
+2015-03-23
+v. 2.01
+
+* fixed bugs in unicode encoding in *time budget* and *visualize data* functions
+* Mac OS X: fixed bug in reading video
+* Mac OS X: the video can not be detached from main window.
+
 2015-03-17:
 v. 2.0
 
