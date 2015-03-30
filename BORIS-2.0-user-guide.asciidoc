@@ -1,6 +1,7 @@
 
 Copyright 2012-2015 Olivier Friard - Marco Gamba
 
+[[TOC]]
 
 == Legal
 
