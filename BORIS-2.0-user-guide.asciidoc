@@ -1,9 +1,9 @@
 
 link:BORIS-2.0-user-guide#install-boris[Installation] +
-link:BORIS-2.0-user-guide#launch-boris[Launch] +
+link:BORIS-2.0-user-guide#launch-boris[Launch BORIS] +
 link:BORIS-2.0-user-guide#create-a-new-project-with-boris[New project] +
-link:BORIS-2.0-user-guide#create-a-new-project-with-boris[New project] +
-
+link:BORIS-2.0-user-guide#create-a-new-observation[New observation] +
+link:BORIS-2.0-user-guide#analysis[Analysis] +
 *Various* +
 link:BORIS-2.0-user-guide##frame-by-frame-mode-1[Frame-by-frame mode] +
 link:BORIS-2.0-user-guide#coding-maps[Coding map] +
@@ -157,45 +157,6 @@ BORIS allows adding information about the observation using *Independent variabl
 === Observations' tab
 
 The *Observations* table in BORIS shows information about all the previous observations within a project. A selected "Observation" can be removed using the "Remove observation" button (you will be prompted for confirmation). This operation cannot be undone and deleted observations cannot be recovered once the project is saved. The *Observations* table shows four columns *id* *Date* *Description* *Media*.
-
-
-
-
-== Coding maps
-
-
-Coding maps are a bitmap images with user-defined clickable areas. BORIS allows creating a coding map using the *Map creator* tool (*Tools* > *Map creator*). Clickable areas may correspond to specific features that can be meaningful for the behavioral coding. Facial expression is the case we thought to when developing this function.
-
-
-
-=== Creating a coding map
-
-
-==== Loading a bitmap for a coding map
-
-To create a new coding map, launch the *Map creator* tool (*Tools* > *Map creator*). The BORIS main window will be replaced by the *Map creator* window. Click on *Map creator* > *New Map* and enter a name for the new map in the edit box. You have to load a bitmap image (JPEG or PNG) using the *Load bitmap* button. The loaded image will be displayed. 
-
-image::coding_map.png[Coding map,width=400]
-
-NOTE: If the size of your bitmap image is bigger than 512 x 512 pixels BORIS will resize it to 512 x 512 keeping the aspect ratio and store the resized version in the coding map file.
-
-
-==== Adding areas to a coding map
-
-To create clickable areas on a coding map, you have to click on the *New area* button and enter an *Area code* in the edit box. The new area can now be defined by clicking on the image. The drawing tool allows defining a irregular polygon (a plane shape with straight sides, which does not have all sides equal and all angles equal) by clicking to determine subsequent vertices. It can be convex or concave. Straight sides must not cross each other. Once selected an area can be deleted using the *Delete area* button. When an area is closed and its name has been defined in the *Area code* field, it can be saved by using the *Save area* button.
-The areas can partially overlap each other. See the *Using a Coding map* section for more details.
-Once all areas are added the entire map can be saved using the *Save map* option menu (*Map creator* > *Save map*). The map is now saved in its own file (.boris_map) which is not part of the BORIS project. A map can be edited at anytime by opening the map file from the *Open map* menu option (*Map creator* > *Open map*).
-
-
-
-
-
-==== Adding a coding map to your project
-
-Creating a Coding map is not automatically adding the map to your project. The Coding map have to be added to your project by selecting the corresponding *Behavior type* (*Point event with coding map*, *State event with coding map*). BORIS will ask to select the file name containing the coding map (.boris_map) and load the coding map in the project.  The coding map name will appear in the *Coding map* column and will be saved in the BORIS project file.
-
-NOTE: If you later modify your coding map you must reload the new version in your BORIS project.
-
 
 
 == Open an existing project with BORIS
@@ -369,6 +330,40 @@ The video will stop playing and the user will visualize the video frame by frame
 
 To return in the VLC mode press again the frame-by-frame button in the toolbar.
 
+== Coding maps
+
+
+Coding maps are a bitmap images with user-defined clickable areas. BORIS allows creating a coding map using the *Map creator* tool (*Tools* > *Map creator*). Clickable areas may correspond to specific features that can be meaningful for the behavioral coding. Facial expression is the case we thought to when developing this function.
+
+
+
+=== Creating a coding map
+
+
+==== Loading a bitmap for a coding map
+
+To create a new coding map, launch the *Map creator* tool (*Tools* > *Map creator*). The BORIS main window will be replaced by the *Map creator* window. Click on *Map creator* > *New Map* and enter a name for the new map in the edit box. You have to load a bitmap image (JPEG or PNG) using the *Load bitmap* button. The loaded image will be displayed. 
+
+image::coding_map.png[Coding map,width=400]
+
+NOTE: If the size of your bitmap image is bigger than 512 x 512 pixels BORIS will resize it to 512 x 512 keeping the aspect ratio and store the resized version in the coding map file.
+
+
+==== Adding areas to a coding map
+
+To create clickable areas on a coding map, you have to click on the *New area* button and enter an *Area code* in the edit box. The new area can now be defined by clicking on the image. The drawing tool allows defining a irregular polygon (a plane shape with straight sides, which does not have all sides equal and all angles equal) by clicking to determine subsequent vertices. It can be convex or concave. Straight sides must not cross each other. Once selected an area can be deleted using the *Delete area* button. When an area is closed and its name has been defined in the *Area code* field, it can be saved by using the *Save area* button.
+The areas can partially overlap each other. See the *Using a Coding map* section for more details.
+Once all areas are added the entire map can be saved using the *Save map* option menu (*Map creator* > *Save map*). The map is now saved in its own file (.boris_map) which is not part of the BORIS project. A map can be edited at anytime by opening the map file from the *Open map* menu option (*Map creator* > *Open map*).
+
+
+
+
+
+==== Adding a coding map to your project
+
+Creating a Coding map is not automatically adding the map to your project. The Coding map have to be added to your project by selecting the corresponding *Behavior type* (*Point event with coding map*, *State event with coding map*). BORIS will ask to select the file name containing the coding map (.boris_map) and load the coding map in the project.  The coding map name will appear in the *Coding map* column and will be saved in the BORIS project file.
+
+NOTE: If you later modify your coding map you must reload the new version in your BORIS project.
 
 
 == Analysis
