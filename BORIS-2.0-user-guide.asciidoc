@@ -4,6 +4,7 @@ link:BORIS-2.0-user-guide#launch-boris[Launch BORIS] +
 link:BORIS-2.0-user-guide#create-a-new-project-with-boris[New project] +
 link:BORIS-2.0-user-guide#create-a-new-observation[New observation] +
 link:BORIS-2.0-user-guide#analysis[Analysis] +
+link:BORIS-2.0-user-guide#analysis[Analysis] +
 *Various* +
 link:BORIS-2.0-user-guide##frame-by-frame-mode-1[Frame-by-frame mode] +
 link:BORIS-2.0-user-guide#coding-maps[Coding map] +
@@ -169,7 +170,7 @@ To open an existing BORIS project, under the menu *File* , select *Open project*
 
 == Create a new observation
 
-To create a new observation you must first link:#create-a-new-project-with-boris[create a new project] or open an already existing project.
+To create a new observation you must first link:#create-a-new-project-with-boris[create a new project] or link:BORIS-2.0-user-guide#open-an-existing-project-with-boris[open an existing project].
 
 Clicking on *Observations* > *New observation* will show the *New observation* window.
 
@@ -275,15 +276,6 @@ The *Events* widget shows all the recorded behaviors with the following paramete
 
 
 
-=== Docking
-
-All widgets, including the media player can be undocked from the main window and positioned where you prefer (e.g. they can be on the same desktop over one or two screens).
-
-image::open_observation_dw.png[Undocked widgets,width=520]
-
-
-
-
 === Record an event
 
 Once ready to begin your coding, you can start the media player using the *Play* button (or the Space bar).
@@ -331,6 +323,16 @@ The video will stop playing and the user will visualize the video frame by frame
 * The key *** will allow you to view the next frame
 
 To return in the VLC mode press again the frame-by-frame button in the toolbar.
+
+
+=== Docking
+
+All widgets, including the media player can be undocked from the main window and positioned where you prefer (e.g. they can be on the same desktop over one or two screens).
+
+image::open_observation_dw.png[Undocked widgets,width=520]
+
+
+
 
 == Coding maps
 
