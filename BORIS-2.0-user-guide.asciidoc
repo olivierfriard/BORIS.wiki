@@ -206,7 +206,7 @@ To open an existing BORIS project, under the menu *File* , select *Open project*
 
 
 
-== Observations
+== Create a new observation
 
 Clicking on *Observations* > *New observation* will show the *New observation* window.
 
