@@ -1,6 +1,13 @@
 
-link:BORIS-2.0-user-guide#install-boris[Installation]
-link:BORIS-2.0-user-guide#launch-boris[Launch]
+link:BORIS-2.0-user-guide#install-boris[Installation] +
+link:BORIS-2.0-user-guide#launch-boris[Launch] +
+link:BORIS-2.0-user-guide#create-a-new-project-with-boris[New project] +
+link:BORIS-2.0-user-guide#create-a-new-project-with-boris[New project] +
+
+*Various* +
+link:BORIS-2.0-user-guide##frame-by-frame-mode-1[Frame-by-frame mode] +
+link:BORIS-2.0-user-guide#coding-maps[Coding map] +
+link:BORIS-2.0-user-guide#preferences[Preferences] +
 
 == Legal
 
