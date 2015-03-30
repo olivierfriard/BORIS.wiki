@@ -1,3 +1,10 @@
+2015-03-30
+v. 2.03
+
+* added observation information in exported events file (TSV and ODS): observation id, description, date and time offset
+* fixed bug in export events in ODS format function
+
+
 2015-03-23
 v. 2.01
 
