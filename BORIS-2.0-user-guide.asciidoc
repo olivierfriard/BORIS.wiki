@@ -1,6 +1,6 @@
-= Table of contents
 
-https://github.com/olivierfriard/BORIS/wiki/BORIS-2.0-user-guide#install-boris[Installation]
+#install-boris[Installation]
+
 
 == Legal
 
