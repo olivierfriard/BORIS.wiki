@@ -1,7 +1,6 @@
 
 link:BORIS-2.0-user-guide#install-boris[Installation]
-
-https://github.com/olivierfriard/BORIS/wiki/BORIS-2.0-user-guide#install-boris[Installation]
+link:BORIS-2.0-user-guide#launch-boris[Launch]
 
 == Legal
 
