@@ -1,9 +1,10 @@
+= Table of contents
 
-Copyright 2012-2015 Olivier Friard - Marco Gamba
-
-[[toc]]
+https://github.com/olivierfriard/BORIS/wiki/BORIS-2.0-user-guide#install-boris[Installation]
 
 == Legal
+
+Copyright 2012-2015 Olivier Friard - Marco Gamba
 
 *BORIS* is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
