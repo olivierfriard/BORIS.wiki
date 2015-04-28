@@ -4,15 +4,15 @@
 * added media navigation keys:
 
 **For the both modes (VLC and frame-by-frame)**:
-**Page Up** key: switch to the next media
-**Page Down** key: switch to the previous media
-**Up arrow** key: jump forward in the current media
-**Down arrow** key: jump backward in the current media
-**ESC**: switch between VLC and frame-by-frame mode
+* **Page Up** key: switch to the next media
+* **Page Down** key: switch to the previous media
+* **Up arrow** key: jump forward in the current media
+* **Down arrow** key: jump backward in the current media
+* **ESC**: switch between VLC and frame-by-frame mode
 
 **Only for the frame-by-frame mode:**
-**Left arrow** key: go to the previous frame
-**Right arrow** key: go to the next frame
+* **Left arrow** key: go to the previous frame
+* **Right arrow** key: go to the next frame
 
 2015-04-22:
 
