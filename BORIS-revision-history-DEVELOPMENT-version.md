@@ -3,7 +3,7 @@
 * Video and frame-by-frame tabs in central tool box are no more enabled to user
 * added media navigation keys:
 
-**For the both modes (VLC and frame-by-frame)**:
+**For the both modes** (VLC and frame-by-frame):
 * **Page Up** key: switch to the next media
 * **Page Down** key: switch to the previous media
 * **Up arrow** key: jump forward in the current media
