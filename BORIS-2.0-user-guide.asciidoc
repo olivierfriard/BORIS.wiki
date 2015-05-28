@@ -6,7 +6,7 @@ link:BORIS-2.0-user-guide#create-a-new-observation[New observation] +
 link:BORIS-2.0-user-guide#analysis[Analysis of events] +
 link:BORIS-2.0-user-guide#time-diagram[Plot events] +
 *Various* +
-link:BORIS-2.0-user-guide##frame-by-frame-mode-1[Frame-by-frame mode] +
+link:BORIS-2.0-user-guide#frame-by-frame-mode-1[Frame-by-frame mode] +
 link:BORIS-2.0-user-guide#coding-maps[Coding map] +
 link:BORIS-2.0-user-guide#preferences[Preferences] +
 
