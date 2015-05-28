@@ -317,7 +317,21 @@ You can switch to frame-by-frame mode using the button in the toolbar:
 
 image::frame-by-frame_button.png[frame-by-frame_button.png]
 
-The video will stop playing and the user will visualize the video frame by frame:
+The video will stop playing and the user will visualize the video frame by frame.
+The navigation between frames is done using keyboard special keys:
+
+**For the both modes** (VLC and frame-by-frame):
+* **Page Up** key: switch to the next media
+* **Page Down** key: switch to the previous media
+* **Up arrow** key: jump forward in the current media
+* **Down arrow** key: jump backward in the current media
+* **ESC**: switch between VLC and frame-by-frame mode
+
+**Only for the frame-by-frame mode:**
+* **Left arrow** key: go to the previous frame
+* **Right arrow** key: go to the next frame
+
+If you have a numeric keypad you can use the following keys in alternative:
 
 * The key */* will allow you to view the previous frame
 * The key *** will allow you to view the next frame
