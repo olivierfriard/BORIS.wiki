@@ -1,3 +1,7 @@
+2015-06-05:
+
+* separated development version ini file from stable version ini file
+
 2015-04-28:
 
 * Video and frame-by-frame tabs in central tool box are no more enabled to user
