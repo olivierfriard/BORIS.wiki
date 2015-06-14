@@ -1,3 +1,9 @@
+2015-06-14:
+
+* added sorting function for all fields in ethogram, subjects and indepedent variables tab in project window
+* removed possibility to sort items manually
+
+
 2015-06-05:
 
 * separated development version ini file from stable version ini file
