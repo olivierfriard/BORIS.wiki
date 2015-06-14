@@ -3,7 +3,7 @@
 * added sorting function for all fields in ethogram, subjects and indepedent variables tab in project window
 * removed possibility to sort items manually
 * added VIEW mode to visualize/modify events of an observation without the corresponding media file
-
+* observed behaviors are now preselected in time budget and plot events functions
 
 2015-06-05:
 
