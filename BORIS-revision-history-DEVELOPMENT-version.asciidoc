@@ -2,7 +2,7 @@
 
 * added sorting function for all fields in ethogram, subjects and indepedent variables tab in project window
 * removed possibility to sort items manually
-* added VIEW mode in allow to visualize/modify events of an observation without the corresponding media file
+* added VIEW mode to visualize/modify events of an observation without the corresponding media file
 
 
 2015-06-05:
