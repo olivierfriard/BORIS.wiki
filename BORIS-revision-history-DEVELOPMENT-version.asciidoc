@@ -4,6 +4,8 @@
 * removed possibility to sort items manually
 * added VIEW mode to visualize/modify events of an observation without the corresponding media file
 * observed behaviors are now preselected in time budget and plot events functions
+* fixed bug in accurate video analysis function under windows
+
 
 2015-06-05:
 
