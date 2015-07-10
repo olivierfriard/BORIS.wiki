@@ -1,5 +1,18 @@
 https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-DEVELOPMENT-version[Revison history of Development version]
 
+2015-07-10:
+v. 2.3
+
+* Plot events with matplolib. Plot can be saved in PNG, JPG, SVG, EPS, PDF, EPS, TIFF formats
+
+* Added a 'plot events' parameters panel
+
+* Added VIEWER mode when media file is no more available. Events can be created, modified, deleted but not logged from keyboard.
+
+2015-06-17:
+v. 2.2
+
+* full bundle for microsoft-windows where Python 3.4, VLC, FFMPEG included
 
 2015-05-28:
 v. 2.1
