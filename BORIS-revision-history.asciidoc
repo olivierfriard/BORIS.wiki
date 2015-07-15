@@ -1,7 +1,7 @@
 https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-DEVELOPMENT-version[Revison history of Development version]
 
 2015-07-10:
-v. 2.3
+v. 2.3 (only on github for now)
 
 * Plot events with matplolib. Plot can be saved in PNG, JPG, SVG, EPS, PDF, EPS, TIFF formats
 
