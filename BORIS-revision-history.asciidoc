@@ -5,7 +5,9 @@ v. 2.3 (only on github for now)
 
 * Plot events with matplolib. Plot can be saved in PNG, JPG, SVG, EPS, PDF, EPS, TIFF formats
 
-* Added a 'plot events' parameters panel
+* Added a parameters panel before plot events and time budget function in oreder to select subjects and behaviors to treat. This panel allows to include/exclude modifiers and include/exclude behaviors without events.
+
+* The % of total time changed in 'time budget' function, this value is now caculated using the total media duration (if available).
 
 * Added VIEWER mode when media file is no more available. Events can be created, modified, deleted but not logged from keyboard.
 
