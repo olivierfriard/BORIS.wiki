@@ -220,12 +220,18 @@ Key to the symbols:
 
 * *Pause* (the SPACE bar can be used)
 
-* *Rewind* (reset your media at the beginning)
-* *Fast backward* (jumps for n seconds backward in your media - See link:BORIS-v.-2-user-guide#preferences[Preferences] to set n)
-* *Fast forward* (jumps for n seconds forward in your media - See link:BORIS-v.-2-user-guide#preferences[Preferences] to set n)
+* *Rewind* reset your media at the beginning
+
+* *Fast backward* jumps for n seconds backward in your media (See link:BORIS-v.-2-user-guide#preferences[Preferences] to set n)
+
+* *Fast forward* jumps for n seconds forward in your media (See link:BORIS-v.-2-user-guide#preferences[Preferences] to set n)
+
 * *Set the playback at speed 1x*
-* *Increase playback speed*
+
+* *Increase playback speed* (See link:BORIS-v.-2-user-guide#preferences[Preferences] to set increasing n)
+
 * *Decrease playback speed*
+
 * *Jump to the previous media file*
 * *Jump to the next media file*
 * *Take a snapshot* of the video
