@@ -4,7 +4,7 @@ link:BORIS-v.-2-user-guide#launch-boris[Launch BORIS] +
 link:BORIS-v.-2-user-guide#create-a-new-project-with-boris[New project] +
 link:BORIS-v.-2-user-guide#create-a-new-observation[New observation] +
 link:BORIS-v.-2-user-guide#analysis[Analysis of events] +
-link:BORIS-v.-2-user-guide#time-diagram[Plot events] +
+link:BORIS-v.-2-user-guide#plot-events[Plot events] +
 *Various* +
 link:BORIS-v.-2-user-guide#frame-by-frame-mode[Frame-by-frame mode] +
 link:BORIS-v.-2-user-guide#coding-maps[Coding map] +
