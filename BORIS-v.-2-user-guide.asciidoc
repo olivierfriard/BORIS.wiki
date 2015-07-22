@@ -416,7 +416,7 @@ The time budget results can be exported in various formats: TSV, CSV for plain t
 
 The *Analyze* > *Plot events* menu option plots the events from one or more observations by subject and behaviours along a time axis. The plot can be exported in various formats like bitmap (PNG, JPG, TIFF) or vectorial graphic (SVG, PDF, EPS, PS)  (SVG can be edited with Inkscape for example).
 
-image::diagram.png[Diagram,width=520]
+image::plot_events.png[Diagram,width=520]
 
 
 
