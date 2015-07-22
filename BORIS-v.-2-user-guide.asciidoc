@@ -218,10 +218,10 @@ Key to the symbols:
 
 * *Play*
 * *Pause* (the SPACE bar can be used)
-* *Rewind*
-* *Fast backward*
-* *Fast forward*
-* *Fast backward*
+* *Rewind* (reset your media at the beginning)
+* *Fast backward* (jumps for n seconds backward in your media)
+* *Fast forward* (jumps for n seconds forward in your media)
+* *Set the playback at speed 1x*
 * *Increase playback speed*
 * *Decrease playback speed*
 * *Jump to the previous media file*
