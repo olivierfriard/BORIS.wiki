@@ -27,7 +27,7 @@ http://www.gnu.org/copyleft/gpl.html[GNU General Public License] for more detail
 == Install BORIS 
 BORIS can be installed following instructions on the BORIS site at http://penelope.unito.it/boris?page=download[download page]
 
-NOTE: BORIS requires a *recent* version (>=2) of the http://www.videolan.org/vlc/[VLC Media Player] from the VideoLAN Organization.
+NOTE: Unless you use a full version (available only for Microsoft-Windows) BORIS requires a *recent* version (>=2) of the http://www.videolan.org/vlc/[VLC Media Player] from the VideoLAN Organization.
 _VLC is a free and open source cross-platform multimedia player and framework that plays most multimedia files as well as DVD, Audio CD, VCD, and various streaming protocols._
 
 
@@ -37,8 +37,9 @@ NOTE: The frame-by-frame mode requires the open source FFmpeg multimedia framewo
 
 == Launch BORIS
 
-Start BORIS clicking on the BORIS icon in Microsoft(TM)-Windowx(R) and Mac OS X. Linux...
+Start BORIS following instructions on the BORIS site.
 When launching BORIS for the first time it may take some time to show up. Please be patient!
+
 
 NOTE: On Mac OS X 10.9, launching can be stopped according to the *Security & Privacy* settings of your computer. They can be changed opening *System Preferences...* > *Security & Privacy* > *General* and selecting the option *Anywhere* in the frame *Allow apps downloaded from*. Alternatively you can repeat the operation right-clicking on the BORIS icon and then clicking *Open* in the following two dialog boxes.
 
@@ -170,7 +171,7 @@ To open an existing BORIS project, under the menu *File* , select *Open project*
 
 == Create a new observation
 
-To create a new observation you must first link:#create-a-new-project-with-boris[create a new project] or link:BORIS-2.0-user-guide#open-an-existing-project-with-boris[open an existing project].
+To create a new observation you must first link:#create-a-new-project-with-boris[create a new project] or link:BORIS-v.-2-user-guide#open-an-existing-project-with-boris[open an existing project].
 
 Clicking on *Observations* > *New observation* will show the *New observation* window.
 
@@ -197,7 +198,7 @@ In the *Media tab* there are two playlists. In the *Media file paths* playlist y
 All the media types reported at http://www.videolan.org/vlc/features.html can be played in BORIS.
 The media queued in the *Media file paths* will be played sequentially. This means that an event occurring at time _t~x~_ in the media file queued as second (e.g. second_video.mp4) in the playlist will be scored as happening at time _t~1~_+_t~x~_ (where t1 is the duration of the first media file, e.g. first_video.mp4).
 
-BORIS also allows simultaneous playback of two media recorded independently (e.g. videos filmed from different points in a room; or a video and an audio recording of the same observation). The videos to be played simultaneously can be loaded in the *Media file paths for second player* playlist. In this case only one video per playlist is accepted. 
+BORIS also allows simultaneous playback of two media recorded independently (e.g. videos recorded from different points in a room; or a video and an audio recording of the same observation). The videos to be played simultaneously can be loaded in the *Media file paths for second player* playlist. In this case only one video per playlist is accepted. 
 
 Click OK to start coding. The *Observation* window will be closed and you'll be transferred to the main *BORIS* window. 
 
@@ -398,18 +399,24 @@ NOTE: If you later modify your coding map you must reload the new version in you
 
 === Time budget
 
-The *Analyze* > *Time budget* menu option shows the time budget for the events of one or more observations. The time budget results can be exported to a plain text file (in tab separated values format) in order to be further analyzed.
+The *Analyze* > *Time budget* menu option shows the time budget for the events of one or more observations. 
+You must first select the subjects and behaviors you want to include in the time budget analysis:
 
-image::time_budget.png[Time bidget,width=520]
+image::time_budget_parameters.png[Time budget,width=520]
 
-=== Time diagram
+You can choose to select or not the behavior modifiers (if any) and to exclude behaviors without coded events.
 
-The *Analyze* > *Visualize data* menu option shows the events from one or more observations plotted by subject and behaviours along a time line. The diagram can be exported in SVG format (to be edited with Inkscape for example).
+image::time_budget.png[Time budget,width=520]
+
+The time budget results can be exported in various formats: TSV, CSV for plain text file or Microsoft Excel (XLS), Open Document Spreadsheet (ODS) in order to be further analyzed.
+
+
+
+=== Plot events
+
+The *Analyze* > *Plot events* menu option plots the events from one or more observations by subject and behaviours along a time axis. The plot can be exported in various formats like bitmap (PNG, JPG, TIFF) or vectorial graphic (SVG, PDF, EPS, PS)  (SVG can be edited with Inkscape for example).
 
 image::diagram.png[Diagram,width=520]
-
-
-
 
 
 
