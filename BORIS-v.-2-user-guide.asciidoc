@@ -293,7 +293,8 @@ The *Events* widget shows all the recorded behaviors with the following paramete
 * *modifier*, indicates the modifier(s) that was(ere) selected (if any);
 * *comment*, is an open field where the user can add notes.
 
-
+A double-click on a row will reposition the media player to the moment of the corresponding event.
+See *Time offset for video/audio reposition* in Preferences window to customize the time offset for media repositioning.
 
 === Record an event
 
