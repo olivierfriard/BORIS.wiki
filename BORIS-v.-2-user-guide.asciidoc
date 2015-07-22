@@ -165,6 +165,16 @@ The *Observations* table in BORIS shows information about all the previous obser
 
 To open an existing BORIS project, under the menu *File* , select *Open project*. A BORIS project file is a container for all information related to a set of observations as the ethogram, the independent variables, and the subjects. BORIS allows creating an unlimited number of projects but only one project can be opened at a time.
 
+== Observations list
+
+The *Observations* > *Observations list* will show you all the observations contained in the current BORIS project.
+
+
+
+== Remove an observation
+
+*File* > *Edit project* > *Observation's tab* > *Select observation to remove* > *Remove observation* button
+
 
 
 
