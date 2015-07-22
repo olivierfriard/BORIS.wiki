@@ -413,7 +413,7 @@ NOTE: If you later modify your coding map you must reload the new version in you
 The *Analyze* > *Time budget* menu option shows the time budget for the events of one or more observations. 
 You must first select the subjects and behaviors you want to include in the time budget analysis:
 
-image::time_budget_parameters.png[Time budget,width=520]
+image::time_budget_parameters.png[Time budget,width=400]
 
 You can choose to select or not the behavior modifiers (if any) and to exclude behaviors without coded events.
 
@@ -429,7 +429,7 @@ The *Analyze* > *Plot events* menu option plots the events from one or more obse
 
 You must first select the subjects and behaviors you want to include in the plot:
 
-image::time_budget_parameters.png[Time budget,width=520]
+image::time_budget_parameters.png[Time budget,width=400]
 
 You can choose to select or not the behavior modifiers (if any) and to exclude behaviors without coded events.
 
