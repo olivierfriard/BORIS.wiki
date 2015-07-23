@@ -463,8 +463,8 @@ You can customize BORIS using the Preferences window (*File* > *Preferences*)
 
 image::preferences1.png[Preferences first tab,width=520]
 
-* *Default project time format*
-This option allow the user to choose the format for displaying time in the project. Please note that time is internally always saved in seconds with a precision of 3 decimal digits
+* *Default project time format*::
+    This option allow the user to choose the format for displaying time in the project. Please note that time is internally always saved in seconds with a precision of 3 decimal digits
 
 
 
