@@ -461,6 +461,7 @@ You can customize BORIS using the Preferences window (*File* > *Preferences*)
 
 === General preferences
 
+
 image::preferences1.png[Preferences first tab,width=520]
 
 * *Default project time format*::
