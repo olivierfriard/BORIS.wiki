@@ -1,5 +1,13 @@
 https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-DEVELOPMENT-version[Revison history of Development version]
 
+2015-09-10:
+v. 2.4
+
+* bug in observation creation fixed
+
+* Media files are now checked when selected
+
+
 2015-07-23:
 v. 2.31
 
