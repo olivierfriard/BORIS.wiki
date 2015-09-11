@@ -498,23 +498,20 @@ image::preferences2.png[Preferences frame-by-frame tab,width=520]
 
 You can activate the frame-by-frame mode by selecting the *Allow the frame-by-frame mode* checkbox.
 
-==== FFmepg path
-
-If the frame-by-frame mode is activated you must indicate where the ffmpeg (ffmpeg.exe for Microsoft-Windows) program can be found.
-If ffmpeg is in your path (usually the case for Linux) you can indicate *ffmpeg* otherwise you must indicate the complete path to launch it.
+*FFmepg path*::
+    If the frame-by-frame mode is activated you must indicate where the ffmpeg (ffmpeg.exe for Microsoft-Windows) program can be found.
+    If ffmpeg is in your path (usually the case for Linux) you can indicate *ffmpeg* otherwise you must indicate the complete path to launch it.
 
 Example for Microsoft-Windows:
 
 ....
-C:\Users\User\ffmpeg-20141029-git-5b86447-win64-static\bin\ffmpeg.exe
+C:\Users\User\ffmpeg\ffmpeg.exe
 ....
 
 
-==== FFmpeg cache directory
-
-This indicates the directory that will be used as image cache for frame-by-frame mode.
+*FFmpeg cache directory*::
+    This indicates the directory that will be used as image cache for frame-by-frame mode.
 If you do not specify a path, BORIS will use the default temporary directory of your system.
 
-==== FFmpeg cache directory max size
-
-Indicate a size limit (in Mb) for the image caching. 0 indicates no limit
+*FFmpeg cache directory max size*::
+    Indicate a size limit (in Mb) for the image caching. 0 indicates no limit
