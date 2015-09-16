@@ -1,5 +1,21 @@
 https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-DEVELOPMENT-version[Revison history of Development version]
 
+v. 2.5
+
+Major features introduced:
+
+* introduced a tracking cursor in events table. This cursor is synchronized with media playing.
+
+Minor features introduced:
+
+* fixed bug in setting play rate at x1
+
+Bug fixed:
+
+* Default play rate (x1) is printed when observation is created or opened
+
+
+
 2015-09-10:
 v. 2.4
 
