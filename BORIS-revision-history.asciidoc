@@ -1,7 +1,7 @@
 https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-DEVELOPMENT-version[Revison history of Development version]
 
 
-v. 2.5
+version 2.5
 
 Major features introduced:
 
