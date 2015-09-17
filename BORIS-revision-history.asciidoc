@@ -9,7 +9,7 @@ Major features introduced:
 
 Minor features introduced:
 
-* fixed bug in setting play rate at x1
+* fixed bug in setting play rate at x1 with the (=) toolbar button
 
 Bug fixed:
 
