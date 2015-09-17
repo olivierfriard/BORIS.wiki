@@ -15,6 +15,11 @@ Bug fixed:
 
 * Default play rate (x1) is printed when observation is created or opened
 
+* Coding was not working for event coded by double-click
+
+* behaviors order in ethogram was wrong
+
+
 
 
 2015-09-10:
