@@ -19,6 +19,10 @@ Bug fixed:
 
 * behaviors order in ethogram was wrong
 
+* subjects order was wrong
+
+* independent variables order was wrong
+
 * Areas could not be modified (color, transparency) during coding map creation
 
 
