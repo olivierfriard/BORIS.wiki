@@ -30,13 +30,13 @@ Bug fixed:
 * Media files are now checked when selected
 
 
-2015-07-23:
-v. 2.31
+*2015-07-23:*
+*v. 2.31*
 
 * fixed bug on "observation" window on single media removal
 
-2015-07-16:
-v. 2.3
+*2015-07-16:*
+*v. 2.3*
 
 * Plot events with matplolib. Plot can be saved in PNG, JPG, SVG, EPS, PDF, EPS, TIFF formats
 
@@ -49,13 +49,13 @@ v. 2.3
 * Media are now checked when the user add it in the 'Observation' window.
 
 
-2015-06-17:
-v. 2.2
+*2015-06-17:*
+*v. 2.2*
 
 * full bundle for microsoft-windows where Python 3.4, VLC, FFMPEG included
 
-2015-05-28:
-v. 2.1
+*2015-05-28:*
+*v. 2.1*
 
 * Video and frame-by-frame tabs in central tool box are no more enabled to user
 
