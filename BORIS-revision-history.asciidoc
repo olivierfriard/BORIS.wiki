@@ -86,40 +86,40 @@ Only for the frame-by-frame mode:
 * migrated from python2.7 to python3.4
 
 
-2015-03-30
-v. 2.03
+*2015-03-30*
+*v. 2.03*
 
 * added observation information in exported events file (TSV and ODS): observation id, description, date and time offset
 * fixed bug in export events in ODS format function
 
 
-2015-03-23
-v. 2.01
+*2015-03-23*
+*v. 2.01*
 
 * fixed bugs in unicode encoding in *time budget* and *visualize data* functions
 * Mac OS X: fixed bug in reading video
 * Mac OS X: the video can not be detached from main window.
 
-2015-03-17:
-v. 2.0
+*2015-03-17:*
+*v. 2.0*
 
 * release of version 2.0
 
-2015-03-17:
-v. 2.0 RC7
+*2015-03-17:*
+*v. 2.0 RC7*
 
 * fixed 2 bugs in time budget function
 
 
-2015-03-12:
-v. 2.0 RC6
+*2015-03-12:*
+*v. 2.0 RC6*
 
 * fixed bug in frame-by-frame mode when media path contains space(s)
 * fixed bug in frame-by-frame mode when media frame-by-second value is not integer
 
 
-2015-02-09:
-v. 2.0 RC5
+*2015-02-09:*
+*v. 2.0 RC5*
 
 * added time offset for second player
 * time budget: added inter-events intervals mean
@@ -127,16 +127,16 @@ v. 2.0 RC5
 * fixed bug in plot events function for live observation
 
 
-2015-01-13:
-v. 2.0 RC4
+*2015-01-13:*
+*v. 2.0 RC4*
 
 * removed time offset from media time visualization
 * added qdoublespinbox to "jump to specific time" window when time format is "seconds"
 * removed subtitles visualization after selecting "next" or "previous" media
 
 
-2015-01-09:
-v. 2.0 RC3
+*2015-01-09:*
+*v. 2.0 RC3*
 
 * fixed problem on visualization (diagram) when STATE events were not paired. 
 * fixed problem when comments in event contain special characters (was not possible to reopen observation)
