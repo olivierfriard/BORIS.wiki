@@ -1,0 +1,2 @@
+
+`User guide <https://github.com/olivierfriard/BORIS/wiki/BORIS-v.-2-user-guide>`_
