@@ -1,5 +1,9 @@
 https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-DEVELOPMENT-version[Revison history of Development version]
 
+_future version_
+
+* added link to user guide in *help menu*
+
 
 *2015-09-16*
 *v. 2.5*
