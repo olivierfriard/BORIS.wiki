@@ -4,6 +4,10 @@ _future version_
 
 * added link to user guide in *help menu*
 
+* improved media file management
+
+* fixed bug in "export events" function (wrong status column for events without modifiers)
+
 
 *2015-09-16*
 *v. 2.5*
