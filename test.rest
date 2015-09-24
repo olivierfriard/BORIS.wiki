@@ -683,7 +683,7 @@ Frame-by-frame mode
 
 You can activate the frame-by-frame mode by selecting the *Allow the frame-by-frame mode* checkbox.
 
-**FFmepg path**
+* **FFmepg path**
     If the frame-by-frame mode is activated you must indicate where the ffmpeg (ffmpeg.exe for Microsoft-Windows) program can be found.
     If ffmpeg is in your path (usually the case for Linux) you can indicate **ffmpeg** otherwise you must indicate the complete path to launch it.
 
@@ -694,10 +694,10 @@ C:\Users\User\ffmpeg\ffmpeg.exe
 
 
 
-**FFmpeg cache directory**
+* **FFmpeg cache directory**
     This indicates the directory that will be used as image cache for frame-by-frame mode.
 If you do not specify a path, BORIS will use the default temporary directory of your system.
 
 
-**FFmpeg cache directory max size**
+* **FFmpeg cache directory max size**
     Indicate a size limit (in Mb) for the image caching. 0 indicates no limit
