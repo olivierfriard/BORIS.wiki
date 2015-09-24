@@ -8,6 +8,10 @@ _future version_
 
 * fixed bug in "export events" function (wrong status column for events without modifiers)
 
+* fixed bug in event double-click function when more media loaded in mediaplayer
+
+* fixed bug in plot events function when events are not paired
+
 
 *2015-09-16*
 *v. 2.5*
