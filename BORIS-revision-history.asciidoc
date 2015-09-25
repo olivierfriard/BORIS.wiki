@@ -6,6 +6,11 @@ _future version_
 
 * improved media file management
 
+* improved media accurate analysis for FPS determination for frame-by-frame mode.
+
+* events list can be scrolled up and down when the media player is paused.
+
+
 * fixed bug in "export events" function (wrong status column for events without modifiers)
 
 * fixed bug in event double-click function when more media loaded in mediaplayer
