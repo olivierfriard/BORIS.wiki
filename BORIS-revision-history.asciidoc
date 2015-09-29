@@ -10,6 +10,7 @@ _future version_
 
 * events list can be scrolled up and down when the media player is paused.
 
+* Tracking cursor can be set above or below the current event row in events list table (see "preferences" window)
 
 * fixed bug in "export events" function (wrong status column for events without modifiers)
 
