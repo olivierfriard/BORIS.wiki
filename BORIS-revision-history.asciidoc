@@ -4,7 +4,7 @@ _future version_
 
 * added link to user guide in *help menu*
 
-* improved media file management
+* improved media file management (when media files are not found BORIS looks for them in project directory)
 
 * improved media accurate analysis for FPS determination for frame-by-frame mode.
 
