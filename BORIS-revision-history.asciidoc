@@ -87,6 +87,22 @@ Bug fixed:
 
 * full bundle for microsoft-windows where Python 3.4, VLC, FFMPEG included
 
+
+2015-06-14:
+
+* added sorting function for all fields in ethogram, subjects and indepedent variables tab in project window
+* removed possibility to sort items manually
+* added VIEW mode to visualize/modify events of an observation without the corresponding media file
+* observed behaviors are now preselected in time budget and plot events functions
+* fixed bug in accurate video analysis function under windows
+
+
+2015-06-05:
+
+* separated development version ini file from stable version ini file
+
+
+
 *2015-05-28:*
 *v. 2.1*
 
@@ -111,6 +127,8 @@ Only for the frame-by-frame mode:
 * Time budget analysis can be exported in ODS and XLS formats
 * replaced ezodf module by tablib (XLS format is now available on all platforms)
 * migrated from python2.7 to python3.4
+
+
 
 
 *2015-03-30*
