@@ -5,6 +5,8 @@ _Future version_
 
 * State events can now be excluded by point events
 
+* added "Edit observation" menu option
+
 
 
 *2015-09-29*
