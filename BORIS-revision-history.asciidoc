@@ -1,5 +1,12 @@
 https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-DEVELOPMENT-version[Revison history of Development version]
 
+
+_Future version_
+
+* State events can now be excluded by point events
+
+
+
 *2015-09-29*
 *v. 2.55*
 
