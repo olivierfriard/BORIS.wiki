@@ -1,3 +1,6 @@
+_future version_
+
+* fixed bug in "add/edit event" function when no behavior are configured
 
 
 *2015-10-08*
