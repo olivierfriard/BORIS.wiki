@@ -9,6 +9,11 @@ _Future version_
 
 * added "Edit observation" menu option
 
+* fixed bug when events were added with "Add event" function (current state event(s) were not excluded)
+
+* fixed bug when video slider was manually scrolled (media position was not updated)
+
+
 
 
 *2015-09-29*
