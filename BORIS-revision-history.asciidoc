@@ -1,4 +1,3 @@
-https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-DEVELOPMENT-version[Revison history of Development version]
 
 
 *2015-10-08*
