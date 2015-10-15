@@ -1,6 +1,11 @@
-_future version_
+*2015-10-15*
+*v. 2.61*
 
 * fixed bug in "add/edit event" function when no behavior are configured
+
+* fixed bug on displaying video time in statusbar when video is paused
+
+
 
 
 *2015-10-08*
