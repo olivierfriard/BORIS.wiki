@@ -1,4 +1,4 @@
-_future version__
+_future version_
 
 * added option for allowing BORIS to check for new version (every 15 days)
 
