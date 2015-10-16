@@ -1,3 +1,8 @@
+_future version__
+
+* added option for allowing BORIS to check for new version (every 15 days)
+
+
 *2015-10-15*
 *v. 2.61*
 
