@@ -1,7 +1,11 @@
-_future version_
+*2015-10-24*
+*v. 2.62*
 
 * added option for allowing BORIS to check for new version (every 15 days)
+
 * fixed bug when media files path contains accented characters on Windows
+
+* improved search for ffmpeg executable
 
 
 *2015-10-15*
