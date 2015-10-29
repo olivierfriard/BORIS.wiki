@@ -1,3 +1,8 @@
+*2015-10-29*
+*v. 2.63*
+
+* fixed bug on accurate video analysis function. Video duration was not correct.
+
 *2015-10-24*
 *v. 2.62*
 
