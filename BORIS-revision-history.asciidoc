@@ -1,5 +1,7 @@
-_future version_
+*2015-11-03*
+*v. 2.64*
 
+* fixed color issue in plot (same behaviors have now same colors)
 * improved the *plot events* function
 
 
