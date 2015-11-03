@@ -2,7 +2,9 @@
 *v. 2.64*
 
 * fixed color issue in plot (same behaviors have now same colors)
-* improved the *plot events* function
+* improved the *plot events* function:
+    * added a light gray guide line
+    * Point event are now plotted with symbol
 
 
 *2015-10-29*
