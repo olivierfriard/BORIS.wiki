@@ -1,3 +1,11 @@
+_future version_
+
+* added control of default value for independent variables. Must be of same type
+* improved media file load
+
+* fixed bug when video ended
+
+
 *2015-11-19*
 *v. 2.65*
 
