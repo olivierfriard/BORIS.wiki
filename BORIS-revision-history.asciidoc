@@ -1,6 +1,7 @@
 _future version_
 
 * added control of default value for independent variables. Must be of same type
+* added function for checking the state events for each subject and modifier. The number of state events must be odd. See **Observations > Check state events** menu option
 * improved media file load
 
 * fixed bug when video ended
