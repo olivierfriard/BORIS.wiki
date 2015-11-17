@@ -5,6 +5,8 @@ _future version_
 * improved media file load
 
 * fixed bug when video ended
+* fixed display of current media file name and current time when switching between more media
+with |<< and >>| buttons
 
 
 *2015-11-19*
