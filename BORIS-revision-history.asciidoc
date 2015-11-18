@@ -1,9 +1,11 @@
-_future version_
+*2015-11-17*
+*v. 2.66*
 
 * added control of default value for independent variables. Must be of same type
 * added function for checking the state events for each subject and modifier in the current observation. The number of state events must be odd. See **Observations > Check state events** menu option
 * improved media file load
 
+* fixed problem with matplotlib library in "Plot events" function on Mac OS X
 * fixed bug when video ended
 * fixed display of current media file name and current time when switching between more media
 with |<< and >>| buttons
