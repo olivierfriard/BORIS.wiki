@@ -1,3 +1,13 @@
+*2015-11-19*
+*v. 2.67*
+
+* spaces contained in behavior code are replaced by underscore (_) when exported as behavioral strings (BSA is not able to recognize behaviors containing spaces)
+
+* fix bug in "Check state events" function
+
+
+
+
 *2015-11-17*
 *v. 2.66*
 
