@@ -1,3 +1,10 @@
+_future version_
+
+* added time offset feature in *plot events* function
+* added subjects and behaviors selection for the *export events* function
+* improved control of keys in the *project* window
+
+
 *2015-11-19*
 *v. 2.67*
 
