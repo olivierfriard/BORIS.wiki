@@ -1,8 +1,11 @@
 _future version_
 
+* added sound spectrogram visualization during observation (FFmpeg required)
+* added multi-editing function for events. Subject, behavior and comment fields can be edited for all the selected events.
 * added time offset feature in *plot events* function
 * added subjects and behaviors selection for the *export events* function
 * improved control of keys in the *project* window
+* preferences can no more be changed during observation
 
 
 *2015-11-19*
