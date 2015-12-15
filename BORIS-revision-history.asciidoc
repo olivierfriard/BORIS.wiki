@@ -1,3 +1,10 @@
+_future version_
+
+* added function for adding all media from a selected directory
+* fixed bug while adding event with "Add event" menu option during live observation not launched
+
+
+
 *2015-12-02*
 *v. 2.7*
 
