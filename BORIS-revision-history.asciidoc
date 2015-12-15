@@ -1,6 +1,6 @@
 _future version_
 
-* added function for adding all media from a selected directory
+* added function for adding all media from a selected directory (on observation window)
 * fixed bug while adding event with "Add event" menu option during live observation not launched
 
 
