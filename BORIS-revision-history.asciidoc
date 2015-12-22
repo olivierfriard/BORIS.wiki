@@ -1,4 +1,5 @@
-_future version_
+*2015-12-22*
+*v. 2.72*
 
 * added function for adding all media from a selected directory (on observation window)
 * improved "live observation": the user can choose to delete or not the current events when live observation is restarted. Events can be added with menu option even if observation is not started.
