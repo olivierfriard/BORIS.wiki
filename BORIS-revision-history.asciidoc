@@ -2,8 +2,10 @@ _future version_
 
 * added function for adding all media from a selected directory (on observation window)
 * improved "live observation": the user can choose to delete or not the current events when live observation is restarted. Events can be added with menu option even if observation is not started.
+* added function for closing ongoing events between successive videos (see observation window)
 
 * fixed bug while adding event with "Add event" menu option during live observation not launched
+* fixed bug on matplotlib backend (plot events function was not working)
 
 
 
