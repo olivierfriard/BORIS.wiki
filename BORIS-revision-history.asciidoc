@@ -1,3 +1,9 @@
+__future version__
+
+* improved checking of media files parameters (ffmpeg is now required and included in BORIS)
+* added spectrogram visualization in frame-by-frame mode
+
+
 *2015-12-22*
 *v. 2.72*
 
