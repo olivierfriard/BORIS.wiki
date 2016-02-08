@@ -5,6 +5,7 @@ __future version__
 * comments are now exported by the "Export aggregated events" function
 * added export of events in "Praat TextGrid" format
 
+**Bugs fixed**
 
 * fixed bug when an event was added manually in an observation in VIEW mode
 * fixed bug in spectrogram visualization function when file name contains accents
