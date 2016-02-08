@@ -7,9 +7,9 @@ __future version__
 
 **Bugs fixed**
 
-* fixed bug when an event was added manually in an observation in VIEW mode
-* fixed bug in spectrogram visualization function when file name contains accents
-* fixed bug in snapshot function when file name contains accents
+* Events can now be added manually in an observation in VIEW mode
+* Spectrogram is correctly visualized when media file name contains accents
+* Snapshot are now correctly saved when media file name contains accents
 
 
 
