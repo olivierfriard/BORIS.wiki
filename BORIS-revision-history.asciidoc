@@ -3,7 +3,13 @@ __future version__
 * improved checking of media files parameters (ffmpeg is now required and included in BORIS)
 * added spectrogram visualization in frame-by-frame mode
 * comments are now exported by the "Export aggregated events" function
+* added export of events in "Praat TextGrid" format
+
+
 * fixed bug when an event was added manually in an observation in VIEW mode
+* fixed bug in spectrogram visualization function when file name contains accents
+* fixed bug in snapshot function when file name contains accents
+
 
 
 *2015-12-22*
