@@ -2,6 +2,7 @@
 *v. 2.8*
 
 * improved checking of media files parameters (ffmpeg is now required and included in BORIS)
+* improved displaying on media file information in observation window
 * added spectrogram visualization in frame-by-frame mode
 * comments are now exported by the "Export aggregated events" function
 * added export of events in "Praat TextGrid" format
