@@ -3,6 +3,7 @@ __future version__
 * added function for extracting events from media file.
 * improved the observation window: an observation in editing mode can now be launched.
 * subtitles are now created for player 1 and 2 and for all enqueued media files.
+* added function for importing ethogram from text files (TSV, CSV...)
 
 *2016-02-09*
 *v. 2.8*
