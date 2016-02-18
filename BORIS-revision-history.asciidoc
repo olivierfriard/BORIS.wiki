@@ -1,5 +1,9 @@
 __future version__
 
+* added function for extracting events from media file.
+* improved the observation window: an observation in editing mode can now be launched.
+* subtitles are now created for player 1 and 2 and for all enqueued media files.
+
 *2016-02-09*
 *v. 2.8*
 
@@ -7,7 +11,7 @@ __future version__
 * improved displaying on media file information in observation window
 * added spectrogram visualization in frame-by-frame mode
 * comments are now exported by the "Export aggregated events" function
-* added export of events in "Praat TextGrid" format
+* added export of events in http://www.fon.hum.uva.nl/praat/manual/TextGrid.html[Praat TextGrid] format
 
 **Bugs fixed**
 
