@@ -4,10 +4,12 @@ __future version__
 * improved the observation window: an observation in editing mode can now be launched.
 * subtitles are now created for player 1 and 2 and for all enqueued media files.
 * added function for importing ethogram from text files (TSV, CSV...)
+* added function for measuring distances in frame-by-frame mode
 
 **Bugs fixed**
 
 * fixed bug in "Edit event" function. Modifiers are no more reset to None
+* fixed bug: media file name were wrong in status bar in frame-by-frame when more files were enqueued
 
 
 *2016-02-09*
