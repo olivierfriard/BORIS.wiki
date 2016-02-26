@@ -1,11 +1,11 @@
 **2016-02-25**
 *v. 2.9*
 
-* added function for extracting sequences corresponding to events from media file.
-* improved the observation window: an observation in editing mode can now be launched.
+* added function for extracting sequences corresponding to events from media file. (See **Observations > extract events from media files** menu option.)
+* improved the observation window: an observation in editing mode can now be started.
 * subtitles are now created for player 1 and 2 and for all enqueued media files.
-* added function for importing ethogram from text files (TSV, CSV...)
-* added tool for geometric measurements (distance, area and angle) in frame-by-frame mode.
+* added function for importing ethogram from text files (TSV, CSV...). See **Project window**.
+* added tool for geometric measurements (distance, area and angle) in frame-by-frame mode. See **Tools > geometric measurements** menu option.
 
 **Bugs fixed**
 
