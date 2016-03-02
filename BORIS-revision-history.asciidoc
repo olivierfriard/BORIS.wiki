@@ -1,7 +1,9 @@
-_future version_
+**2016-03-02**
+*v. 2.92*
 
-* Time budget: added standard deviation values for duration and inter-event duration
+* Time budget: added standard deviation values for events durations and inter-events durations
 * added media file information (option) in export aggregated/tabular events outputs
+* improved behavioral strings export function
 
 
 **2016-02-25**
