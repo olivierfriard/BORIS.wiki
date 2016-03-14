@@ -1,6 +1,7 @@
-__future version__
+**2016-03-11**
+*v. 2.93*
 
-* improved modifiers selection
+* improved modifiers selection: modifiers are now organized in list(s) and can be selected by using shortcut key
 
 
 **2016-03-02**
