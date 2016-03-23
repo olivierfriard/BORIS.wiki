@@ -1,7 +1,9 @@
-__future version__
+**2016-03-22**
+*v. 2.94*
 
 * removed limitation on key: a same key can be used for coding a behavior or a subject. BORIS will pause the media file and ask user to choose between behavior or subject.
 * Shortcut keys for modifiers can now be function keys (F1, F2 ... F12)
+* Improved the modifiers editing function: modifiers and set of modifiers can now be manually sorted.
 * added license in "About..." window
 
 **2016-03-11**
