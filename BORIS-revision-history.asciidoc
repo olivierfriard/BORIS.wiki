@@ -1,3 +1,9 @@
+**2016-03-30**
+*v. 2.95*
+
+* fixed bug in editing observation function when media file were not available
+
+
 **2016-03-22**
 *v. 2.94*
 
