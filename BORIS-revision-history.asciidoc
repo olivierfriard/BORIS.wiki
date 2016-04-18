@@ -1,6 +1,7 @@
 __future version__
 
 * added inter-events statistics in time budget function when more observations are analyzed
+* improved "time budget" function: introduced a time interval selection to restrict analysis
 * fixed bug in "Export events as Praat textgrid" 
 
 
