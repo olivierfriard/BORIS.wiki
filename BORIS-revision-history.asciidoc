@@ -1,3 +1,17 @@
+__future version__
+
+* added inter-events statistics in time budget function when more observations are analyzed
+* fixed bug in "Export events as Praat textgrid" 
+
+
+
+**2016-04-12**
+*v. 2.96*
+
+* added HH:MM:SS format for time axis in plot events function*
+* fixed bug when opening old project file.
+
+
 **2016-03-30**
 *v. 2.95*
 
