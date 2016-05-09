@@ -1,9 +1,11 @@
-__future version__
+**2016-05-04**
+*v. 2.97*
 
 * added inter-events statistics in time budget function when more observations are analyzed
-* improved "time budget" function: introduced a time interval selection to restrict analysis
+* improved analysis and export functions: introduced a time interval selection to restrict analysis/export
 * fixed bug in "Export events as Praat textgrid" 
-
+* fixed bug in export function: modifiers were not exported anymore
+* fixed bug in Subject legend in "Plot events" function
 
 
 **2016-04-12**
