@@ -1,3 +1,7 @@
+__future version__
+
+* added function for filtering behaviors in ethogram: behaviors not used in observation con be hidden 
+
 **2016-05-05**
 *v. 2.97*
 
