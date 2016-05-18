@@ -1,6 +1,8 @@
 __future version__
 
 * added function for filtering behaviors in ethogram: behaviors not used in observation con be hidden 
+* added new type of independent variable: "set of values" allow the observer to choose a value in a set of predefined values. (for example: the "meteo conditions" variable can be "rainy","sunny", "cloudy" etc)
+
 
 **2016-05-05**
 *v. 2.97*
