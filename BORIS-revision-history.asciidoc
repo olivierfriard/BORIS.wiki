@@ -1,3 +1,9 @@
+**2016-06-30**
+*v. 2.981*
+
+* modified "Export events as strings" function: modifiers can be added to behaviors.
+
+
 **2016-06-03**
 *v. 2.98 EXPERIMENTAL*
 
