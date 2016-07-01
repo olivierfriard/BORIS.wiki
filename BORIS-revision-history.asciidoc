@@ -1,3 +1,8 @@
+_future version_
+
+* improved the "geometric measurements" function: measurement schemes can now be persistent between frames
+
+
 **2016-06-30**
 *v. 2.981*
 
