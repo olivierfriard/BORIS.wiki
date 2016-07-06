@@ -1,7 +1,8 @@
 _future version_
 
 * improved the "geometric measurements" function: measurement schemes can now be persistent between frames
-* improved the "Export aggregated event" function: added CSV, XLS and ODS formats for exporting
+* improved the "Export events" function: added CSV, XLS, HTML and ODS formats for exporting
+* improved the "Export aggregated events" function: added CSV, HTML, XLS and ODS formats for exporting
 
 
 **2016-06-30**
