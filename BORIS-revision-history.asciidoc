@@ -1,5 +1,7 @@
 _future version_
 
+* added a behaviors pad: all behaviors are organized on a window and can be selected by clicking.
+This feature should be useful for users that are using a touch screen tablet (like Surface)
 * added behavioral categories: behaviors can now be organized in categories
 * improved the "geometric measurements" function: measurement schemes can now be persistent between frames
 * improved the "Export events" function: added CSV, XLS, HTML and ODS formats for exporting
