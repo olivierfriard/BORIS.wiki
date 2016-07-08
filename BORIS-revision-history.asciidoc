@@ -1,5 +1,6 @@
 _future version_
 
+* added behavioral categories: behaviors can now be organized in categories
 * improved the "geometric measurements" function: measurement schemes can now be persistent between frames
 * improved the "Export events" function: added CSV, XLS, HTML and ODS formats for exporting
 * improved the "Export aggregated events" function: added CSV, HTML, XLS and ODS formats for exporting
