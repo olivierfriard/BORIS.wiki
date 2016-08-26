@@ -1,13 +1,16 @@
-_future version_
+_future version_ (2.982)
 
-* added a behaviors pad: all behaviors are organized on a window and can be selected by clicking.
-This feature should be useful for users that are using a touch screen tablet (like Surface)
 * added behavioral categories: behaviors can now be organized in categories: It is not yet possible to analyze results grouping behaviors by category (this feature will be available in a future version).
+
+* added a behaviors pad: all behaviors are organized in buttons on a window (pad) and can be selected by clicking.
+This feature should be useful for users that are using a touch screen tablet (like Surface).
+If behavior categories are defined the behavior button color will reflect the category of behavior.
+
 * improved the "geometric measurements" function: measurement schemes can now be persistent between frames
 * improved the "Export events" function: added CSV, XLS, HTML and ODS formats for exporting
 * improved the "Export aggregated events" function: added CSV, HTML, XLS and ODS formats for exporting
 * improved the "Save results" function of Time budget windows: added TSV, CSV, XLS and ODS formats
-
+* improved the visualization of dialog window: they are now always on top
 
 **2016-06-30**
 *v. 2.981*
