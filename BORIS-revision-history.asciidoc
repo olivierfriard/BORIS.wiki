@@ -1,10 +1,13 @@
-_future version_ (2.982)
+**2016-09-01**
+**v. 2.99**
 
-* added behavioral categories: behaviors can now be organized in categories: It is not yet possible to analyze results grouping behaviors by category (this feature will be available in a future version).
+* added behavioral categories: behaviors can now be organized in categories: It is now possible to group behaviors by category for the time budget analysis.
+**See Behavioral categories** button in the **Ethogram** window
 
-* added a behaviors pad: all behaviors are organized in buttons on a window (pad) and can be selected by clicking.
+* added a coding pad: all behaviors are organized in buttons on a window (pad) and can be selected by clicking.
 This feature should be useful for users that are using a touch screen tablet (like Surface).
 If behavior categories are defined the behavior button color will reflect the category of behavior.
+See **Tools -> Coding pad**
 
 * improved the "geometric measurements" function: measurement schemes can now be persistent between frames
 * improved the "Export events" function: added CSV, XLS, HTML and ODS formats for exporting
