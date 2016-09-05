@@ -1,3 +1,7 @@
+**2016-09-05 v. 2.991**
+
+* added sorting function for observations in **Observations list**. Observation can be sorted ascending or descending by observation id, observation date, description, subjects or media files.
+
 **2016-09-01**
 **v. 2.99**
 
