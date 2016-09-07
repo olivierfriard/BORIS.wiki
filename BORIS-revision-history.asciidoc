@@ -1,3 +1,7 @@
+**2016-09-07 v. 2.992**
+
+* fixed bug in "Excluded behaviors" column in project window. this bug was introduced with the behaviors categories.
+
 **2016-09-05 v. 2.991**
 
 * added sorting function for observations in **Observations list**. Observation can be sorted ascending or descending by observation id, observation date, description, subjects or media files.
