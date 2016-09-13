@@ -1,6 +1,6 @@
-__future version__
+**2016-09-12 v.2993**
 
-* added export events in SDS format (for analysis with the GSEQ program http://www2.gsu.edu/~psyrab/gseq)
+* added export observations in SDIS format (for analysis with the GSEQ program (http://www2.gsu.edu/~psyrab/gseq)
 
 
 **2016-09-07 v. 2.992**
