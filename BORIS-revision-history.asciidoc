@@ -1,4 +1,9 @@
-**2016-09-12 v.2993**
+__future version__ 
+
+* added function for video re-encoding with the included ffmpeg program
+
+
+**2016-09-12 v. 2.993**
 
 * added export observations in SDIS format (for analysis with the GSEQ program (http://www2.gsu.edu/~psyrab/gseq)
 
