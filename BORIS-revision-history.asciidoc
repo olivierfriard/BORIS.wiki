@@ -2,7 +2,7 @@ __future version__
 
 * added function for re-encoding and resizing video files with the included ffmpeg program
 
-* improved the "media file information" function. Information can be obtained from anu media file (without having to create an observation). Information is obtained by the included ffmpeg program and is available on Windows platform too.
+* improved the "media file information" function. Information can be obtained from any media file (without having to create an observation). Information is obtained by the included ffmpeg program and is available on Windows platform too.
 
 
 **2016-09-12 v. 2.993**
