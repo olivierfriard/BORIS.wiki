@@ -1,8 +1,10 @@
-__future version__ 
+**2016-09-28 v. 2.994**
 
 * added function for re-encoding and resizing video files with the included ffmpeg program
 
 * improved the "media file information" function. Information can be obtained from any media file (without having to create an observation). Information is obtained by the included ffmpeg program and is available on Windows platform too.
+
+* fix bug that cause crash when changing video to the next one (enqueued video mode)
 
 
 **2016-09-12 v. 2.993**
