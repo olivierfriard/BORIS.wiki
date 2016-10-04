@@ -1,4 +1,4 @@
-__future version__
+**2016-10-03 v. 2.995**
 
 * fixed bug in the "Time budget by behaviors category" function
 
