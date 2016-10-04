@@ -2,6 +2,8 @@ __future version__
 
 * added function for creation of normalized transitions matrix:
 
+See **Observations > Create transitions matrix**
+
 example of normalized transitions matrix:
 
 	jump	walk	drink	groom
@@ -9,6 +11,12 @@ jump	0.3	0.0	0.0	0.1
 walk	0.0	0.0	0.2	0.0
 drink	0.2	0.0	0.0	0.0
 groom	0.0	0.2	0.0	0.0
+
+
+* added function for creating flow diagram from normalized transitions matrix files.
+
+See **Tools > Create transitions flow diagram**
+
 
 
 **2016-10-03 v. 2.995**
