@@ -1,3 +1,8 @@
+__future version__
+
+* fixed bug in the "Time budget by behaviors category" function
+
+
 **2016-09-28 v. 2.994**
 
 * added function for re-encoding and resizing video files with the included ffmpeg program
