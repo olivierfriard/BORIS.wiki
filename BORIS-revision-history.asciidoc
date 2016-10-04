@@ -17,6 +17,8 @@ groom	0.0	0.2	0.0	0.0
 
 See **Tools > Create transitions flow diagram**
 
+Example of flow diagram displaying the fraction of total transitions:
+
 image::https://github.com/olivierfriard/BORIS/wiki/example.png[flow diagram example]
 
 **2016-10-03 v. 2.995**
