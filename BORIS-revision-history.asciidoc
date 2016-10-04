@@ -13,7 +13,7 @@ drink	0.2	0.0	0.0	0.0
 groom	0.0	0.2	0.0	0.0
 
 
-* added function for creating flow diagram from normalized transitions matrix files.
+* added function for creating flow diagrams from normalized transitions matrix files.
 
 See **Tools > Create transitions flow diagram**
 
