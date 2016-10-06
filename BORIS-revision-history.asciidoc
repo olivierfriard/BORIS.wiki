@@ -13,13 +13,17 @@ drink	0.2	0.0	0.0	0.0
 groom	0.0	0.2	0.0	0.0
 
 
-* added function for creating flow diagrams from normalized transitions matrix files.
+* added function for creating https://en.wikipedia.org/wiki/DOT_(graph_description_language)[DOT scripts] from normalized transitions matrix files.
 
-See **Tools > Create transitions flow diagram**
+See **Tools > Transitions flow diagram > Create transitions DOT script**
+
+The DOT script can used with http://www.graphviz.org/[Graphviz] or http://www.webgraphviz.com/[WebGraphviz] to generate flow diagram
 
 Example of flow diagram displaying the fraction of total transitions:
 
 image::https://github.com/olivierfriard/BORIS/wiki/example.png[flow diagram example]
+
+* fixed behaviors colors in plot events  (https://github.com/olivierfriard/BORIS/issues/50)
 
 **2016-10-03 v. 2.995**
 
