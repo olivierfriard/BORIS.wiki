@@ -29,6 +29,8 @@ image::https://github.com/olivierfriard/boris_docs/blob/master/flow_diagram_grap
 
 * fixed behaviors colors in plot events  (https://github.com/olivierfriard/BORIS/issues/50)
 
+* fixed double "cariage return" bug when exporting plain text file on Windows 
+
 **2016-10-03 v. 2.995**
 
 * fixed bug in the "Time budget by behaviors category" function
