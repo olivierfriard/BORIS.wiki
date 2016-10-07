@@ -19,9 +19,13 @@ See **Tools > Transitions flow diagram > Create transitions DOT script**
 
 The DOT script can used with http://www.graphviz.org/[Graphviz] or http://www.webgraphviz.com/[WebGraphviz] to generate flow diagram
 
-Example of flow diagram displaying the fraction of total transitions:
+* added function for creating flow diagram (if Graphviz is installed and dot program is available on path)
 
-image::https://github.com/olivierfriard/BORIS/wiki/example.png[flow diagram example]
+See **Tools > Transitions flow diagram > Create transitions flow diagram**
+
+Example of flow diagram displaying the fraction of the total number of transitions on the edges of the graph:
+
+image::https://github.com/olivierfriard/boris_docs/blob/master/flow_diagram_graphviz.png[flow diagram example]
 
 * fixed behaviors colors in plot events  (https://github.com/olivierfriard/BORIS/issues/50)
 
