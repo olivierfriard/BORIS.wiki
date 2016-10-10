@@ -1,4 +1,4 @@
-__future version__
+**2016-10-07 v. 2.996**
 
 * added function for creation of normalized transitions matrix:
 
