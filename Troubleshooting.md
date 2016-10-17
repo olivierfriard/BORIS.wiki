@@ -13,9 +13,12 @@ _Please install the last available version of BORIS before reporting problems._
         * You are running a Windows version older  than Windows 10 and some libraries are not installed on your system.
 
     * Solutions:
-        * Go to https://support.microsoft.com/en-us/kb/2999226 and install the update corresponding to your system (version, 32/64 bits).
+        * Go to https://support.microsoft.com/en-us/kb/2999226 and install the update for Universal C Runtime corresponding to your system (version, 32/64 bits).
         * or upgrade your Windows to Windows 10.
 
 * **The frame-by-frame mode is not working well with MTS video**
 
-    * Re-encode the MTS video with BORIS (**Tools > Re-encode/resize video** )
+    * Cause:
+        * FFmpeg is not able to extract exact frames from MTS video
+    * Solution:
+        * Re-encode the MTS video with BORIS (**Tools > Re-encode/resize video** )
