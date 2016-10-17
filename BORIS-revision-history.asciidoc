@@ -4,6 +4,8 @@ _future version_
 
 * added parameter for resizing the extracted frames from video file in frame-by-frame mode. See **File > Preferences > frame-by-frame**
 
+* added independent variables values to single time budget for multiple observations
+
 * Enhanced the frame-by-frame mode. 
 
 **2016-10-07 v. 2.996**
