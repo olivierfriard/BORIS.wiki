@@ -1,3 +1,11 @@
+_future version_
+
+* added function for importing one or more observations from a BORIS project file into the current project. See **Observation > Import observations**.
+
+* added parameter for resizing the extracted frames from video file in frame-by-frame mode. See **File > Preferences > frame-by-frame**
+
+* Enhanced the frame-by-frame mode. 
+
 **2016-10-07 v. 2.996**
 
 * added function for creation of normalized transitions matrix:
