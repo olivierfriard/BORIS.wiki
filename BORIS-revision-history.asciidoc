@@ -6,7 +6,7 @@ _future version_
 
 * added independent variables values to single time budget for multiple observations
 
-* Enhanced the frame-by-frame mode. 
+* Improved the frame-by-frame mode. 
 
 **2016-10-07 v. 2.996**
 
