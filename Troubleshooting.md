@@ -3,7 +3,8 @@ _Please install the last available version of BORIS before reporting problems._
 
 ## BORIS do not start anymore
 
-    Delete the .boris file present in your home directory (c:\Users\joe\.boris for Windows or /home/joe/.boris for Linux) and try again.
+* A possible solution:
+    * Delete the .boris file present in your home directory (c:\Users\joe\.boris for Windows or /home/joe/.boris for Linux) and try again.
 
 ## Microsoft-Windows: BORIS do not start and the following error message is displayed:
 
