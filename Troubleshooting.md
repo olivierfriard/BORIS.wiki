@@ -1,7 +1,7 @@
 _Please install the last available version of BORIS before reporting problems._
 
 
-## BORIS do not launch anymore
+## BORIS do not start anymore
 
     Delete the .boris file present in your home directory (c:\Users\joe\.boris for Windows or /home/joe/.boris for Linux) and try again.
 
