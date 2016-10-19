@@ -2,11 +2,14 @@
 
 * added function for importing one or more observations from a BORIS project file into the current project. See **Observation > Import observations**.
 
-* added parameter for resizing the extracted frames from video file in frame-by-frame mode. See **File > Preferences > frame-by-frame**
-
 * added independent variables values to single time budget for multiple observations
 
-* Improved the frame-by-frame mode. 
+* added parameter for resizing the extracted frames from video file in frame-by-frame mode. Resizing the frame enhance this mode for high resolution video (like 1980x1080).
+See **File > Preferences > frame-by-frame**
+
+* Other improvements to the frame-by-frame mode.
+
+
 
 **2016-10-07 v. 2.996**
 
