@@ -1,3 +1,8 @@
+**2016-10-21 v. 2.998**
+
+* fixed bug that crash BORIS in dual video mode on Mac OS
+
+
 **2016-10-17 v. 2.997**
 
 * added function for importing one or more observations from a BORIS project file into the current project. See **Observation > Import observations**.
