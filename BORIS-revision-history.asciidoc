@@ -1,3 +1,7 @@
+__future version__
+
+* added 2 new transitions matrix output: numbers of transition matrix and frequencies after behavior matrix
+
 **2016-10-21 v. 2.998**
 
 * fixed bug that crash BORIS in dual video mode on Mac OS
