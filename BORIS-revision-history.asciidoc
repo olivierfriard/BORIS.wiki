@@ -1,3 +1,11 @@
+_future version_
+
+* fixed bug with left/right arrow keys in frame-by-frame mode. Keys not worked after main window looses the focus
+
+* fixed bug in time display after coding behavior in frame-by-frame mode
+
+
+
 *2016-10-27 v. 2.999*
 
 * added 2 new transitions matrix output: numbers of transition matrix and frequencies after behavior matrix
