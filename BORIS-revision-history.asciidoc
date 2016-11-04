@@ -1,8 +1,14 @@
 _future version_
 
+* improved the generation of spectrogram
+
+* improved program closure: all tool windows are automatically closed before exiting (coding pad, spectrogram, etc)
+
 * fixed bug with left/right arrow keys in frame-by-frame mode. Keys not worked after main window looses the focus
 
 * fixed bug in time display after coding behavior in frame-by-frame mode
+
+
 
 
 
