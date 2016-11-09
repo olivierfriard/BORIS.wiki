@@ -1,4 +1,4 @@
-_future version_
+*2016-11-04 v. 3.0*
 
 * improved the generation of spectrogram
 
