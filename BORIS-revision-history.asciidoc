@@ -8,7 +8,9 @@ _future version_
 
 * fixed bug in time display after coding behavior in frame-by-frame mode
 
+* fixed bug in "export events" function when observation has negative offset
 
+* fixed bug in "import independent variables" function
 
 
 
