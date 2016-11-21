@@ -1,5 +1,7 @@
 _future version_
 
+* added Find/Replace function for events
+
 * improved "Extract sequences from media file" function
 
 * improved the generation of spectrogram from observation window
@@ -8,7 +10,7 @@ _future version_
 
 * fixed bug in "edit selected events" for selection of one event
 
-* fixed bug in determination of START/STOP for state events with modifier 
+* fixed bug in determination of START/STOP for state events with modifier(s) 
 
 
 
