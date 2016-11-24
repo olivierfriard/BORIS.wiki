@@ -1,8 +1,9 @@
-*v.3.11 2016-11-23*
+*2016-11-23 v.3.11*
 
 * fixed bug in "find/Replace in events" function
 
-* v.3.1 2016-11-21*
+
+*2016-11-21 v.3.1*
 
 * added "Find in events" function 
 
