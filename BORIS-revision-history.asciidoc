@@ -1,9 +1,14 @@
-*2016-11-23 v.3.11*
+*2016-11-24 v. 3.12*
+
+* fixed bug in "Plot events" function when modifiers are included
+
+
+*2016-11-23 v. 3.11*
 
 * fixed bug in "find/Replace in events" function
 
 
-*2016-11-21 v.3.1*
+*2016-11-21 v. 3.1*
 
 * added "Find in events" function 
 
