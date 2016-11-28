@@ -1,3 +1,9 @@
+_future version_
+
+* added independent variables in behavioural strings export
+
+* extended "Check state events" function on selected observations
+
 *2016-11-24 v. 3.12*
 
 * fixed bug in "Plot events" function when modifiers are included
