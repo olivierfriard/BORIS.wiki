@@ -4,6 +4,8 @@ _future version_
 
 * extended "Check state events" function on selected observations
 
+* added option for detaching the frame viewer (in frame-by-frame mode)
+
 * fixed bug in spectrogram generation when media file not found
 
 *2016-11-24 v. 3.12*
