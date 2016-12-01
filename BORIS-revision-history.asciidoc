@@ -6,6 +6,8 @@ _future version_
 
 * added option for detaching the frame viewer (in frame-by-frame mode)
 
+* rounded frequencies of transition to 3 decimals
+
 * fixed bug in spectrogram generation when media file not found
 
 *2016-11-24 v. 3.12*
