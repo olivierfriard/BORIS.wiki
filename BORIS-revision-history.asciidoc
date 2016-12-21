@@ -2,7 +2,9 @@ _future version_
 
 * added frame-by-frame mode for two simultaneous player
 
-* added independent variables in behavioural strings export
+* added independent variables in behavioural strings output
+
+* added independent variables in "aggregated events" output
 
 * extended "Check state events" function on selected observations
 
