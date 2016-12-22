@@ -1,4 +1,4 @@
-_future version_
+*2016-12-16 v. 3.2*
 
 * added frame-by-frame mode for two simultaneous player
 
