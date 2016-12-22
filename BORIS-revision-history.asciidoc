@@ -10,8 +10,6 @@
 
 * extended "Check state events" function on selected observations
 
-* added option for detaching the frame viewer (in frame-by-frame mode)
-
 * rounded frequencies of transition to 3 decimals
 
 * fixed bug in spectrogram generation when media file not found
