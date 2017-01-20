@@ -2,6 +2,8 @@ __ future version __
 
 * added a function showing the BORIS reference. See **Help > How to cite BORIS**
 
+* Modifiers are now conserved when type of behavior is modified in ethogram
+
 * fixed bug in Cancel function during selection of modifiers
 
 * fixed bug when modifier contains a comma (,). The characters not allowed in modifiers are:
