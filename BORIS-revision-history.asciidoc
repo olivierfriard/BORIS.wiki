@@ -1,6 +1,6 @@
 __ future version __
 
-* fixed bug when modifier contains a comma (,). The characters not allowed in modidifiers are:
+* fixed bug when modifier contains a comma (,). The characters not allowed in modifiers are:
 **( ) |** and **,**
 
 *2016-12-16 v. 3.2*
