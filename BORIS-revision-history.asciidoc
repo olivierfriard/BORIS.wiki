@@ -1,5 +1,7 @@
 __ future version __
 
+* added separate zoom functions for the media players
+
 * added a function showing the BORIS reference. See **Help > How to cite BORIS**
 
 * Modifiers are now conserved when type of behavior is modified in ethogram
