@@ -1,3 +1,8 @@
+__ future version __
+
+* fixed bug when modifier contains a comma (,). The characters not allowed in modidifiers are:
+**( ) | ,**
+
 *2016-12-16 v. 3.2*
 
 * added frame-by-frame mode for two simultaneous player
