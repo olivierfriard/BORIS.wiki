@@ -1,4 +1,4 @@
-__ future version __
+*2017-01-23 v. 3.3*
 
 * added separate zoom functions for the media players. See **Playback > Zoom player**
 
