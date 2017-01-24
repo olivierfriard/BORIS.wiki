@@ -1,6 +1,7 @@
 _future version_
 
-* Added parameters for spectrogram: *spectrogram height* (in pixel) and *spectrogram colors map*. See *File > Preferences > Spectrogram*
+* Added 2 parameters for spectrogram visualisation: the *spectrogram height* (in pixel) and the *spectrogram colors map*. Available colors map are: viridis, inferno, plasma, magma, gray and YlORd. (see http://matplotlib.org/examples/color/colormaps_reference.html for details). 
+See *File > Preferences > Spectrogram*
 
 *2017-01-23 v. 3.3*
 
