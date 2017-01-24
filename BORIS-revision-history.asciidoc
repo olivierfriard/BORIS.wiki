@@ -1,3 +1,7 @@
+_future version_
+
+* Added parameters for spectrogram: *spectrogram height* (in pixel) and *spectrogram colors map*. See *File > Preferences > Spectrogram*
+
 *2017-01-23 v. 3.3*
 
 * added separate zoom functions for the media players. See **Playback > Zoom player**
