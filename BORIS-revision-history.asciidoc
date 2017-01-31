@@ -8,6 +8,10 @@ The available colors map are: viridis, inferno, plasma, magma, gray and YlORd. (
 
 * Fixed regression on Windows: Re-encoding / resizing video and spectrogram generation functions were not working.
 
+* Fixed bug when the Cancel button of a modifiers coding map was pressed
+
+* Fixed bug in "export events as behavioral strings" function.
+
 *2017-01-23 v. 3.3*
 
 * added separate zoom functions for the media players. See **Playback > Zoom player**
