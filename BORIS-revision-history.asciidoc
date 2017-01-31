@@ -4,6 +4,10 @@ _future version_
 
 The available colors map are: viridis, inferno, plasma, magma, gray and YlORd. (see http://matplotlib.org/examples/color/colormaps_reference.html for details). 
 
+* Added check function for already existing files during re-encoding / resizing of video.
+
+* Fixed regression on Windows: Re-encoding / resizing video and spectrogram generation functions were not working.
+
 *2017-01-23 v. 3.3*
 
 * added separate zoom functions for the media players. See **Playback > Zoom player**
