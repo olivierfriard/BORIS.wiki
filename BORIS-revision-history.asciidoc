@@ -1,3 +1,7 @@
+_future version_
+
+* added compatibility with Python 3.6. Updated the embedded tablib module to v. 0.11.4
+
 *2017-01-27 v. 3.4*
 
 * Added 2 parameters for spectrogram visualisation: the *spectrogram height* (in pixel) and the *spectrogram colors map*. See *File > Preferences > Spectrogram*
