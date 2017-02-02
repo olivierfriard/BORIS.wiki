@@ -1,4 +1,4 @@
-_future version_
+*2017-01-27 v. 3.4*
 
 * Added 2 parameters for spectrogram visualisation: the *spectrogram height* (in pixel) and the *spectrogram colors map*. See *File > Preferences > Spectrogram*
 
