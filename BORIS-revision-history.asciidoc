@@ -1,3 +1,7 @@
+__future version__
+
+* added behavioral categories when importing ethogram from another project
+
 *2017-01-07 v. 3.42*
 
 * fixed bug when ffmpeg path contain spaces
