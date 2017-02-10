@@ -1,4 +1,4 @@
-__future version__
+*2017-01-09 v. 3.43* 
 
 * added behavioral categories when importing ethogram from another project
 
