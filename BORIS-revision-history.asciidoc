@@ -1,3 +1,7 @@
+_future version_
+
+* fixed bug that crashes BORIS when behavioral categories were not set in certain conditions.
+
 *2017-01-16 v. 3.44* 
 
 * added check for trailing spaces in subjects names, behavior codes and behavioral categories.
