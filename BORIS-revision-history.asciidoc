@@ -1,4 +1,8 @@
-_future version_
+*2017-02-17 v. 3.46*
+
+* fixed bug in SDS export function when independent variables were set
+
+*2017-02-17 v. 3.45*
 
 * fixed bug that crashes BORIS when behavioral categories were not set in certain conditions.
 
