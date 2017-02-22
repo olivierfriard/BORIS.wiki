@@ -1,3 +1,7 @@
+_future version_
+
+* fixed behaviors order in time budget, plot events, coding_pad.
+
 *2017-02-20 v. 3.47*
 
 * fixed another bug in SDS export function when independent variables were set
