@@ -1,6 +1,11 @@
-_future version_
+*2017-03-02 v. 3.48*
+
+* improved observations list
+
+* Add option for beeping every n seconds of media file (see Preferences to set n).
 
 * fixed behaviors order in time budget, plot events, coding_pad.
+
 
 *2017-02-20 v. 3.47*
 
