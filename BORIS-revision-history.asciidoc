@@ -1,6 +1,6 @@
 *2017-03-02 v. 3.48*
 
-* improved observations list
+* improved observations list with filter
 
 * Add option for beeping every n seconds of media file (see Preferences to set n).
 
