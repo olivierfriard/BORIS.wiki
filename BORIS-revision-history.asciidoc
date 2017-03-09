@@ -1,6 +1,6 @@
 __future version__
 
-* Added option for selecting the bitmap format for frame in frame-by-frame mode (JPG for low quality/low disk space requirements and PNG for high quality/high disk space requirements)
+* Added option for selecting the bitmap format for frame in frame-by-frame mode (JPG for low quality/low disk space requirements and PNG for high quality/high disk space requirements). See **File > Preferences > frame-by-frame mode**
 
 * fixed bug when resizing frame in frame-by-frame mode
 
