@@ -1,3 +1,11 @@
+__future version__
+
+* Added option for selecting the bitmap format for frame in frame-by-frame mode (JPG for low quality/low disk space requirements and PNG for high quality/high disk space requirements)
+
+* fixed bug when resizing frame in frame-by-frame mode
+
+
+
 *2017-03-02 v. 3.48*
 
 * improved observations list with filter
