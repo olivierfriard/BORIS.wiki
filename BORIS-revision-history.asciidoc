@@ -1,3 +1,7 @@
+__future version__
+
+* Fixed bug when observation id with forbidden characters (\/*[]:?) in Microsoft Excel worksheet name
+
 *2017-03-08 v. 3.49*
 
 * Added option for selecting the bitmap format for frame in frame-by-frame mode (**JPG** for low quality/low disk space requirements and **PNG** for high quality/high disk space requirements). See **File > Preferences > frame-by-frame mode**
