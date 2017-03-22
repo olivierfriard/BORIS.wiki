@@ -1,3 +1,7 @@
+*2017-03-22 v. 3.51*
+
+* Fixed bug in the "edit event" function when an offset was defined.
+
 *2017-03-14 v. 3.50*
 
 * Fixed bug when observations with id containing characters \/*[]:? were exported in Microsoft Excel format. These characters are forbidden in Excel worksheet name and are now replaced by spaces.
