@@ -1,3 +1,9 @@
+*2017-03-24 v. 3.60* 
+
+* Added option for stopping current state events independently of modifiers (see File > Preferences > Project).
+
+
+
 *2017-03-22 v. 3.52*
 
 * Fixed bug in the "edit event" function when an offset was defined.
