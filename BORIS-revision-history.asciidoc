@@ -2,7 +2,7 @@
 
 * Added option for stopping current state events independently of modifiers (see File > Preferences > Project).
 
-* Added the "Project server" function to send and receive project/observation to the http://boris-app.readthedocs.io/[BORIS App]
+* Added the "Project server" function to send and receive project/observation to/from the http://boris-app.readthedocs.io/[BORIS App]
 
 
 
