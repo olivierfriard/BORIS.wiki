@@ -12,7 +12,7 @@
 
 *2017-03-14 v. 3.50*
 
-* Fixed bug when observations with id containing characters \/*[]:? were exported in Microsoft Excel format. These characters are forbidden in Excel worksheet name and are now replaced by spaces.
+* Fixed bug when observations with id containing characters \/*[ ]:? were exported in Microsoft Excel format. These characters are forbidden in Excel worksheet name and are now replaced by spaces.
 
 * Fixed bug in sorting observations by numerical independent values. Independent variables values were sorted as strings.
 
