@@ -1,3 +1,15 @@
+__future version__
+
+* add new independent variable format: timestamp (YYY-MM-DD HH:mm:ss)
+
+* add new modifier type: numeric 
+
+* add new modifier type: multiple values
+
+* changed version format to x.y.z
+
+
+
 *2017-03-24 v. 3.60* 
 
 * Added option for stopping current state events independently of modifiers (see File > Preferences > Project).
