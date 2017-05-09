@@ -1,4 +1,10 @@
-__future version__
+**Release candidate v. 4.0.1**
+
+* added function for checking news from BORIS web site. The function is triggered when the version is checked from BORIS web site. See Preferences.
+
+* added function for renaming independent variables that already exists during import.
+
+**Release candidate v. 4.0.0**
 
 * modified the independent variable editor
 
@@ -7,8 +13,6 @@ __future version__
 * add new modifier type: numeric (accepted values are integer and float)
 
 * add new modifier type: multiple values
-
-* added function for checking news from BORIS web site. The function is triggered when the version is checked from BORIS web site. See Preferences.
 
 * changed version format to x.y.z
 
