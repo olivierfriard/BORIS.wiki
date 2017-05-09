@@ -1,10 +1,14 @@
 __future version__
 
+* modified the independent variable editor
+
 * add new independent variable format: timestamp (YYY-MM-DD HH:mm:ss)
 
-* add new modifier type: numeric 
+* add new modifier type: numeric (accepted values are integer and float)
 
 * add new modifier type: multiple values
+
+* added function for checking news from BORIS web site. The function is triggered when the version is checked from BORIS web site. See Preferences.
 
 * changed version format to x.y.z
 
