@@ -1,3 +1,7 @@
+**Release candidate v. 4.0.2**
+
+* fixed some bugs
+
 **Release candidate v. 4.0.1**
 
 * added function for checking news from BORIS web site. The function is triggered when the version is checked from BORIS web site. See Preferences.
