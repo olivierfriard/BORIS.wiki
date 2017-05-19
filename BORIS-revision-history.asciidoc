@@ -2,6 +2,10 @@
 
 https://drive.google.com/drive/u/0/folders/0B0KTzxkLpPJ_OGFEb1ZuZkFvOEE
 
+* Improved the **Project server** function. The server runs until it is shutdown or timed out.
+
+* Improved the "View behavior" function (context menu of Ethogram table)
+
 * fixed some bugs
 
 **Release candidate v. 4.0.1**
