@@ -1,3 +1,14 @@
+**Release candidate v. 4.0.3**
+
+* added possibility to delete many observations in one operation
+
+* Improved the "check state" function
+
+* Improved the "view behavior" function
+
+* fixed bug on predefined value when independent variable defined as "set of values"
+
+
 **Release candidate v. 4.0.2**
 
 https://drive.google.com/drive/u/0/folders/0B0KTzxkLpPJ_OGFEb1ZuZkFvOEE
