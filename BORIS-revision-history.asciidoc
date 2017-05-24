@@ -1,4 +1,12 @@
-**Release candidate v. 4.0.3**
+*2017-05-24 v. 4.0.3*
+
+* modified the independent variable editor: the variables can no more be edited into the table.
+
+* add new independent variable format: timestamp (YYY-MM-DD HH:mm:ss)
+
+* add new modifier type: numeric (accepted values are integer and float)
+
+* add new modifier type: multiple values
 
 * added possibility to delete many observations in one operation
 
@@ -6,34 +14,15 @@
 
 * Improved the "view behavior" function
 
-* fixed bug on predefined value when independent variable defined as "set of values"
-
-
-**Release candidate v. 4.0.2**
-
-https://drive.google.com/drive/u/0/folders/0B0KTzxkLpPJ_OGFEb1ZuZkFvOEE
-
 * Improved the **Project server** function. The server runs until it is shutdown or timed out.
 
 * Improved the "View behavior" function (context menu of Ethogram table)
 
 * fixed some bugs
 
-**Release candidate v. 4.0.1**
-
 * added function for checking news from BORIS web site. The function is triggered when the version is checked from BORIS web site. See Preferences.
 
 * added function for renaming independent variables that already exists during import.
-
-**Release candidate v. 4.0.0**
-
-* modified the independent variable editor
-
-* add new independent variable format: timestamp (YYY-MM-DD HH:mm:ss)
-
-* add new modifier type: numeric (accepted values are integer and float)
-
-* add new modifier type: multiple values
 
 * changed version format to x.y.z
 
