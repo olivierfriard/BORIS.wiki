@@ -1,3 +1,12 @@
+__future version__
+
+* added the Inter Rater Reliability index (Cohen's Kappa) (available for 2 selected observations)
+
+* added launching of external command with one or two selected events.
+
+* fixed bug in extract sequences from media file function
+
+
 *2017-05-24 v. 4.0.3*
 
 * modified the independent variable editor: the variables can no more be edited into the table.
