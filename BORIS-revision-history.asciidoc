@@ -1,10 +1,17 @@
 __future version__
 
-* added the Inter Rater Reliability index (Cohen's Kappa) (available for 2 selected observations)
-
 * added launching of external command with one or two selected events.
 
+
+*2017-05-24 v. 4.1.1*
+
+* added the Inter Rater Reliability index (Cohen's Kappa) (available for 2 selected observations)
+
 * fixed bug in extract sequences from media file function
+
+* fixed bug when a modifiers' set was removed
+
+* Improved the *import observations* function
 
 
 *2017-05-24 v. 4.0.3*
