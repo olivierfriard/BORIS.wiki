@@ -1,11 +1,12 @@
 __future version__
 
-* Added an "Export ethogram" function (tsv, csv, xls, ods, html formats).
-
-* Fixed bug when opening old projects without behavioral categories
-
 * added launching of external command with one or two selected events.
 
+*2017-07-18 v.4.1.4*
+
+* Added an "Export ethogram" function (tsv, csv, xls, ods, html formats supported).
+
+* Fixed bug when opening old projects without behavioral categories
 
 
 *2017-07-10 v.4.1.3*
