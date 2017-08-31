@@ -2,6 +2,16 @@ __future version__
 
 * added launching of external command with one or two selected events.
 
+
+*2017-08-31 v.4.1.5*
+
+* Added check function for length of video
+
+* fixed bug when frame rate >= 100 FPS
+
+* fixed bug when multiple selection modifiers contain a shortcut
+
+
 *2017-07-18 v.4.1.4*
 
 * Added an "Export ethogram" function (tsv, csv, xls, ods, html formats supported).
