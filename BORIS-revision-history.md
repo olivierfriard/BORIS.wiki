@@ -17,7 +17,7 @@ __future version__
 
 *2017-07-18 v.4.1.4*
 
-* Added an "Export ethogram" function (tsv, csv, xls, ods, html formats supported).
+* Added an "Export ethogram" function (TSV, CSV, XLS, ODS, HTML formats supported).
 
 * Fixed bug when opening old projects without behavioral categories
 
