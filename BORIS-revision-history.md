@@ -2,6 +2,9 @@ __future version__
 
 * added launching of external command with one or two selected events.
 
+*2017-09-07 v.4.1.6*
+
+* fixed crash when a modifiers coding map was defined
 
 *2017-08-31 v.4.1.5*
 
