@@ -1,6 +1,10 @@
 __future version__
 
-* added launching of external command with one or two selected events.
+* add launching of external command with one or two selected events.
+
+*2017-09-14 v.4.1.7*
+
+* fixed bug in sound spectrogram visualization
 
 *2017-09-07 v.4.1.6*
 
