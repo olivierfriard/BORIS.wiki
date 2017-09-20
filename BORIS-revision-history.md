@@ -2,7 +2,12 @@ __future version__
 
 * add launching of external command with one or two selected events.
 
-**2017-09-14 v.4.1.7**
+**2017-09-20 v.4.1.9**
+
+* fixed bug when "multiple selection" modifiers are used and no selection is made
+
+
+*2017-09-20 v.4.1.8*
 
 * fixed bug on spectrogram generation from observation window (only Microsoft Windows versions).
 
