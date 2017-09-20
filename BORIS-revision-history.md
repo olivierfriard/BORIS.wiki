@@ -4,7 +4,7 @@ __future version__
 
 **2017-09-14 v.4.1.7**
 
-* fixed bug on spectrogram generation from observation window.
+* fixed bug on spectrogram generation from observation window (only Microsoft Windows versions).
 
 * fixed bug after removing the last independent variable. Edit fields were not cleared
 
