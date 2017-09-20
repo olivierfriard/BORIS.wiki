@@ -2,6 +2,14 @@ __future version__
 
 * add launching of external command with one or two selected events.
 
+**2017-09-14 v.4.1.7**
+
+* fixed bug on spectrogram generation from observation window.
+
+* fixed bug after removing the last independent variable. Edit fields were not cleared
+
+* fixed bug when an old version of matplotlib is used (crash when generating spectrogram using the **Viridis** color map) 
+
 *2017-09-14 v.4.1.7*
 
 * fixed bug in sound spectrogram visualization
