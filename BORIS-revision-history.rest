@@ -1,6 +1,3 @@
-__future version__
-
-* add launching of external command with one or two selected events.
 
 **2017-09-22 v.4.1.10**
 
