@@ -1,14 +1,14 @@
 **2017-10-01 v.4.1.11**
 
 Changes
---------
+
 * Added functions for selecting/unselecting behaviors in exclusion matrix.
 * Added new events plot: Subject are plotted in different plots on one figure.
 * IRR menu option moved under **Analysis > Inter-rater reliability > Cohen's kappa**
 * New **about...** dialog: program versions are now hidden.
 
 Bugs
------
+
 
 * fixed bug in events plot function: the behaviors are now plotted with modifiers (if selected)
 * fixed bug in IRR with live observations
