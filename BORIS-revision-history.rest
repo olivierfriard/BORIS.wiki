@@ -6,6 +6,9 @@ future version
 
 * Added check for empty subject names and empty independent variable labels
 
+* Removed the addition of the correct file extension to file name for the selected file format.
+
+
 
 Bugs fixed
 
