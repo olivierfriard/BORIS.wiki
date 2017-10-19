@@ -1,6 +1,6 @@
 future version
 
-* Added a "Synthetic time budget" function. A synthetic time budget for all selected observations is created in TSV, CSV, ODS, XLSX, XLS, HTML formats
+* Added a "Synthetic time budget" function. A synthetic time budget for all selected observations is created in TSV, CSV, ODS, XLSX, XLS, HTML formats. 2 parameters are available at the moment: total duration (for state behaviors) and number of occurrences.
 
 * Added XLSX format to "export events" functions and time budget export
 
