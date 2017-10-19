@@ -14,6 +14,12 @@ future version
 
 * Added total duration of observation in export events and export aggregated events functions
 
+* EXPERIMENTAL: Added some parameters to the command line. Run boris.py -h or boris.exe -h for details
+Some analysis can now be done in batch with the action parameter (--action / -a).
+For example the command:
+python3 boris.py -p project.boris -o "obs #1" -a "check_state_events_obs"
+will output the status of state events of the "obs #1" observation of the project.boris project.
+
 Bugs fixed
 
 * Mac version: the type of the independent variable can be changed
