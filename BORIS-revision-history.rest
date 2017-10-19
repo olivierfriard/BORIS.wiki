@@ -10,6 +10,9 @@ future version
 
 * Time budget results: changed "-" to "NA" in duration field when behavior is defined as "state event" 
 
+* Added duration value for state events in "export aggregated events" function
+
+* Added total duration of observation in export events and export aggregated events functions
 
 Bugs fixed
 
