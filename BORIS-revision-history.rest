@@ -8,6 +8,7 @@ future version
 
 * Removed the addition of the correct file extension to file name for the selected file format.
 
+* Time budget results: changed "-" to "NA" in duration field when behavior is defined as "state event" 
 
 
 Bugs fixed
