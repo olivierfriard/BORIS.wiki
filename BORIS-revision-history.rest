@@ -27,6 +27,10 @@ Bugs fixed
 
 * Mac version: the type of the independent variable can be changed
 
+* Fixed bug in time budget tool in certain conditions
+
+
+
 
 
 **2017-10-01 v.4.1.11**
