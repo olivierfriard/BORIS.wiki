@@ -8,9 +8,14 @@
 
 * Removed the addition of the correct file extension to file name for the selected file format.
 
+* Improved time budget function.
+
 * Time budget results: changed "-" to "NA" in duration field when behavior is defined as "state event" 
 
 * Added duration value for state events in "export aggregated events" function
+
+* Added plot colors personalization: File > Preferences > Plot colors
+see https://matplotlib.org/api/colors_api.html and https://matplotlib.org/examples/color/named_colors.html
 
 * Added total duration of observation in export events and export aggregated events functions
 
