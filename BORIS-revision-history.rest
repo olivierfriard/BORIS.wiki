@@ -1,4 +1,4 @@
-__future version__
+_future version_
 
 * Added subjects pad (like a coding pad for subjects)
 
