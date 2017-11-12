@@ -1,3 +1,11 @@
+__future version__
+
+* Added subjects pad (like a coding pad for subjects)
+
+* Coding pad contains now only the filtered behaviors
+
+
+
 **2017-11-10 v.5.0.1**
 
 * fixed bug on behaviors order on the coding pad.
@@ -59,11 +67,11 @@ Bugs fixed
 * fixed bug in IRR with live observations
 
 
-*2017-09-22 v.4.1.10*
+**2017-09-22 v.4.1.10**
 
 * fixed a bug when subjects are filtered
 
-*2017-09-20 v.4.1.9*
+**2017-09-20 v.4.1.9**
 
 * fixed bug when "multiple selection" modifiers are used and no selection is made
 
