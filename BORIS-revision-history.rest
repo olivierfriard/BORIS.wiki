@@ -1,6 +1,6 @@
 *future version*
 
-* Added subjects pad (like a coding pad for subjects)
+* Added **subjects coding pad** (like a coding pad for subjects)
 
 * Added **Behaviors coding map**: behaviors can be coded by clicking on regions defined over a map
 
