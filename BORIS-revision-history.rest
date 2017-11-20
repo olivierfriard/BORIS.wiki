@@ -1,11 +1,12 @@
-*future version*
-
-* Added **subjects coding pad** (like a coding pad for subjects)
+**2017-11-20 v.5.1.0**
 
 * Added **Behaviors coding map**: behaviors can be coded by clicking on regions defined over a map
 
+* Added **subjects coding pad** (like a coding pad for subjects)
+
 * Coding pad contains now only the filtered behaviors
 
+* Fixed bug in **plot function** with observations containing only point events
 
 
 **2017-11-10 v.5.0.1**
