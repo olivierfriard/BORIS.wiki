@@ -1,6 +1,6 @@
 **2017-11-20 v.5.1.0**
 
-* Added **Behaviors coding map**: behaviors can be coded by clicking on regions defined over a map
+* Added **Behaviors coding map**: behaviors can be coded by clicking on regions defined over an image
 
 * Added **subjects coding pad** (like a coding pad for subjects)
 
