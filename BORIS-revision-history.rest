@@ -16,9 +16,9 @@
 
 **2017-11-09 v.5.0.0**
 
-* Added a "Synthetic time budget" function. A synthetic time budget for all selected observations is created in TSV, CSV, ODS, XLSX, XLS, HTML formats. 2 parameters are available at the moment: total duration (for state behaviors) and number of occurrences.
+* Added a **Synthetic time budget** function. A synthetic time budget for all selected observations is created in TSV, CSV, ODS, XLSX, XLS, HTML formats. 2 parameters are available at the moment: total duration (for state behaviors) and number of occurrences.
 
-* Added XLSX format to "export events" functions and time budget export
+* Added **XLSX format** to "export events" functions and time budget export
 
 * Added check for empty subject names and empty independent variable labels
 
@@ -30,7 +30,7 @@
 
 * Added duration value for state events in "export aggregated events" function
 
-* Added plot colors personalization: File > Preferences > Plot colors
+* Added **plot colors personalization**: File > Preferences > Plot colors
 see https://matplotlib.org/api/colors_api.html and https://matplotlib.org/examples/color/named_colors.html
 
 * Added total duration of observation in export events and export aggregated events functions
