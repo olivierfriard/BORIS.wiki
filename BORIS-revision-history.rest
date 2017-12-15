@@ -1,3 +1,9 @@
+**2017-12-14 v.5.1.3**
+
+* Fix bug in time budget analysis in certain conditions
+* Fix bug in "Jump to specific time" in frame-by-frame mode
+
+
 **2017-11-20 v.5.1.0**
 
 * Added **Behaviors coding map**: behaviors can be coded by clicking on regions defined over an image
