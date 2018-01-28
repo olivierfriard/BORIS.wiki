@@ -1,3 +1,13 @@
+**2018-01-24 v.6.0.4**
+
+* Added **Save results** function in Results window dialog
+
+* fixed bug in IRR Cohen's Kappa function
+
+**2018-01-24 v.6.0.3**
+
+* bug in start observation fixed. Bug were introduced in v. 6.0.2
+
 **2018-01-24 v.6.0.2**
 
 * Cohen's Kappa IRR improved: it is now possible to include the modifiers in analysis. 'K = nan' bug fixed. The default value for interval is now 1 second.
