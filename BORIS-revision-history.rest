@@ -1,3 +1,7 @@
+**2018-02-09 v.6.0.6**
+
+* updated embedded ffmpeg to fix problem with PNG format
+
 **2018-01-29 v.6.0.5**
 
 * fixed bug in IRR Cohen's Kappa function
