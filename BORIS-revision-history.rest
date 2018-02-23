@@ -2,13 +2,18 @@
 
 * Added **recent project files menu**
 
-* Added **command line interface** function (see boris_cli.py script)
+* Added **command line interface** function (see boris_cli.py script). Equivalent functions were removed from boris.py.
+
+To obtain a list of available commands:
+
+.. text
+    python3 boris_cli.py -p test.boris -o "observation #1" --command list 
 
 * Added bigger timer at top of the main window
 
 * Added option for exporting observations in single files for export aggregated events function 
 
-* Added **XLSX** format to Ethogram export
+* Added **XLSX format** to Ethogram export
 
 * Fixed bug in ethogram editing (remotion of a behavior and editing of the last one crash)
 
@@ -47,8 +52,8 @@ The sampling rate can be variable.
 
 **2017-12-14 v.5.1.3**
 
-* Fix bug in time budget analysis in certain conditions
-* Fix bug in "Jump to specific time" in frame-by-frame mode
+* Fixed bug in time budget analysis in certain conditions
+* Fixed bug in "Jump to specific time" in frame-by-frame mode
 
 
 **2017-11-20 v.5.1.0**
