@@ -6,9 +6,7 @@
 
 To obtain a list of available commands:
 
-.. text
-
-    python3 boris_cli.py -p test.boris -o "observation #1" --command list 
+``python3 boris_cli.py -p test.boris -o "observation #1" --command list ``
 
 
 * Added bigger timer at top of the main window
