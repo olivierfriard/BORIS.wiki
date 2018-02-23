@@ -4,6 +4,8 @@
 
 * Added **command line interface** function (see boris_cli.py script)
 
+* Added bigger timer at top of the main window
+
 * Added option for exporting observations in single files for export aggregated events function 
 
 * Added **XLSX** format to Ethogram export
