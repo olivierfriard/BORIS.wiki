@@ -1,3 +1,15 @@
+**2018-02-23 v.6.1** 
+
+* Added **recent project files menu**
+
+* Added option for exporting observations in single files for export aggregated events function 
+
+* Added xlsx format to Ethogram export
+
+* Fixed bug in ethogram editing (remotion of a behavior and editing of the last one crash)
+
+
+
 **2018-02-09 v.6.0.6**
 
 * updated embedded ffmpeg to fix problem with PNG format
