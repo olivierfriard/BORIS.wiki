@@ -6,7 +6,7 @@
 
 * Added option for exporting observations in single files for export aggregated events function 
 
-* Added xlsx format to Ethogram export
+* Added **XLSX** format to Ethogram export
 
 * Fixed bug in ethogram editing (remotion of a behavior and editing of the last one crash)
 
