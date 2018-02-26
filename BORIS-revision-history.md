@@ -1,4 +1,4 @@
-**2018-02-23 v.6.1** 
+**2018-02-23 v.6.1 PRE-RELEASE** 
 
 * Added **recent project files menu**
 
