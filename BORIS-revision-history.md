@@ -1,8 +1,8 @@
-__future version__
+**2018-03-02 v.6.1.1** 
 
-* Added **View observation** feature. The coded events can be visualized and modified without the possibility to log events with keyboard or pads.
+* Added **View observation** feature. The coded events can be visualized and modified without the possibility to log events with keyboard or pads. The media files will not be available.
 
-* Added the possibility to do not store the media file paths in the BORIS project. In this case the media file(s) must be in the same directory than the BORIS project file. This option can be used if you are coding from various computers on the same projects and media files.
+* Added the possibility to do not store the media file paths in the BORIS project. In this case the media file(s) must be in the same directory than the BORIS project file. This option can be used if you are coding from various computers on the same projects and media files or if you want to move your media files. See the user guide at http://boris.readthedocs.io/en/latest/#media-based-observation
 
 
 
