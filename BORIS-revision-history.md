@@ -1,3 +1,9 @@
+__future release__
+
+* Fixed bug in "Stop ongoing state events between successive media files" for behaviors with modifiers.
+
+* Improved "Find in events" function
+
 **2018-03-02 v.6.1.1** 
 
 * Added **View observation** feature. The coded events can be visualized and modified without the possibility to log events with keyboard or pads. The media files will not be available.
