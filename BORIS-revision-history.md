@@ -1,8 +1,13 @@
 __future release__
 
+* Improved "Find in events" function
+
+* Add a control when behavioral categories are deleted.
+BORIS will warn if behaviors belong to a deleted category and will propose to remove those behaviors from the deleted behavioral category.
+
 * Fixed bug in "Stop ongoing state events between successive media files" for behaviors with modifiers.
 
-* Improved "Find in events" function
+
 
 **2018-03-02 v.6.1.1** 
 
