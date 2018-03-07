@@ -8,6 +8,8 @@
 * Added a control when behavioral categories are deleted.
 BORIS will warn if behaviors belong to a deleted category and will propose to remove those behaviors from the deleted behavioral category.
 
+* GNU/Linux: Added executable version based on Ubuntu 16.04.3 LTS
+
 * Fixed bug in "Stop ongoing state events between successive media files" for behaviors with modifiers.
 
 
