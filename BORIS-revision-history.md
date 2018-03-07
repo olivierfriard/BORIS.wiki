@@ -1,4 +1,5 @@
-__future release__
+
+**2018-03-07 v.6.1.2**
 
 * Added a **Check project integrity** function (File > Check project integrity). Various controls are made on the current project: States events unpaired, behaviors in observations that are not in ethogram, behaviors that belong to behavioral categories that are not in behavioral categories list.
 
