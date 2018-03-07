@@ -1,8 +1,10 @@
 __future release__
 
+* Added a **Check project integrity** function (File > Check project integrity). Various controls are made on the current project: States events unpaired, behaviors in observations that are not in ethogram, behaviors that belong to behavioral categories that are not in behavioral categories list.
+
 * Improved "Find in events" function
 
-* Add a control when behavioral categories are deleted.
+* Added a control when behavioral categories are deleted.
 BORIS will warn if behaviors belong to a deleted category and will propose to remove those behaviors from the deleted behavioral category.
 
 * Fixed bug in "Stop ongoing state events between successive media files" for behaviors with modifiers.
