@@ -1,3 +1,9 @@
+__future release__
+
+* Fixed bug when external data file has only one column (crash)
+
+
+
 **2018-03-07 v.6.1.3**
 
 * Fixed bug: focal subject was not recorded
