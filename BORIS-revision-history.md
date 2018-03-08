@@ -1,3 +1,6 @@
+**2018-03-07 v.6.1.3**
+
+* Fixed bug: focal subject was not recorded
 
 **2018-03-07 v.6.1.2**
 
