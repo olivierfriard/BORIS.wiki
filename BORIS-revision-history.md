@@ -4,7 +4,7 @@
 
 * Added control of media files availability in **Check project integrity** function
 
-* improved the BORIS Command Line Interface (boris_cli): added the **check_project_integrity** function
+* improved the **BORIS Command Line Interface** (**boris_cli**): added the **check_project_integrity** function
 
 Type ``boris_cli --command list`` from a terminal to obtain the list of available functions:
 
