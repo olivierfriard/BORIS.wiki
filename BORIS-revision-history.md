@@ -2,6 +2,40 @@
 
 * Added control of format for the **Start time** value for plot of external data files
 
+* Added control of media files availability in **Check project integrity** function
+
+* improved the BORIS Command Line Interface (boris_cli): added the **check_project_integrity** function
+
+Type ``boris_cli --command list`` from a terminal to obtain the list of available functions:
+
+    check_state_events
+    usage:
+    boris_cli -p PROJECT_FILE --command check_state_events 
+    
+    export_events
+    usage:
+    boris_cli -p PROJECT_FILE --command export_events [OUTPUT_FORMAT]
+    where:
+    OUTPUT_FORMAT can be tsv (default), csv, xls, xlsx, ods, html
+    
+    irr
+    usage:
+    boris_cli -p PROJECT_FILE -o "OBSERVATION_ID1" "OBSERVATION_ID2" --command irr [INTERVAL] [INCLUDE_MODIFIERS]
+    where:
+    INTERVAL in seconds (default is 1)
+    INCLUDE_MODIFIERS must be true or false (default is true)
+    
+    subtitles
+    usage:
+    boris_cli -p PROJECT_FILE --command subtitles [OUTPUT_DIRECTORY]
+    where:
+    OUTPUT_DIRECTORY is the directory where subtitles files will be saved
+    
+    check_project_integrity
+    usage:
+    boris_cli -p PROJECT_FILE --command check_project_integrity
+
+
 * Fixed bug when external data file has only one column (crash)
 
 
