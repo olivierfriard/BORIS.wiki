@@ -1,4 +1,6 @@
-__future release__
+**2018-03-09 v.6.1.4**
+
+* Added control of format for the **Start time** value for plot of external data files
 
 * Fixed bug when external data file has only one column (crash)
 
