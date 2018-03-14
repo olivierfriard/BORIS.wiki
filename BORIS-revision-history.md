@@ -1121,14 +1121,12 @@ Only for the frame-by-frame mode:
 * added "Close project" function
 * added a label over the media player to show focal subject, current media time etc...
 
-*2013-12-16*
-*v. 1.23*
+**2013-12-16 v.1.23**
 
 * added sorting function for subjects and behaviors: sorting order can be arbitrary or alphabetical
 
 
-*2013-11-22*
-*v. 1.22*
+**2013-11-22 v.1.22**
 
 * modified the "Export events" function: 2 formats are now available:
   * Tabular format (events from current observation)
@@ -1136,8 +1134,7 @@ Only for the frame-by-frame mode:
 * fixed bug in Mac OS X version
 
 
-*2013-10-15*
-*v. 1.21*
+**2013-10-15 v. 1.21**
 
 * added control of subject and code in event editing function:
 do not more return error if the code or subject in the edited event do not more exist in the list.
@@ -1148,8 +1145,7 @@ do not more return error if the code or subject in the edited event do not more 
 * added string format to the "export events" function
 
 
-*2013-10-03*
-*v. 1.2*
+**2013-10-03 v.1.2**
 
 * migrated media player from Qt Phonon to VLC Media Player
 * added serial playing of media with cumulative time for events
@@ -1162,118 +1158,102 @@ do not more return error if the code or subject in the edited event do not more 
 
 
 
-*2013-09-30*
-*v. 0.58*
+**2013-09-30 v.0.58**
 
 * fixed bug when creating new project
 
 
-*2013-07-23*
-*v. 0.57:*
+**2013-07-23 v.0.57**
 
 * fixed bug on project initialization (behaviors already present were not deleted)
 * add control of running observation before opening a project (ask user for closing observation or continuing)
 * add control of unsaved project before opening a project
 
 
-*2013-05-14*
-*v. 0.57:*
+**2013-05-14 v.0.57**
 
 * added automatic backup function. Interval value can be modified from the preferences window. (0 -> no backup)
 * fixed bug when user Create a new project and then push Cancel button.
 
 
-*2013-05-14*
-*v 0.56*
+**2013-05-14 v 0.56**
 
 * fixed minor bug introduced in previous version
 
 
-*2013-05-13*
-*v. 0.56*
+**2013-05-13 v.0.56**
 
 * fixed serious bug with exclusive states on multiple subjects observations (reported by Laura Ozella).
 
-*2013-04-19*
-*v. 0.55*
+**2013-04-19 v.0.55**
 
 * fixed bug on live observation setup
 
 
-*2013-04-16*
-*v. 0.54*
+**2013-04-16 v.0.54**
 
 
 * new version 0.54
 * merged video and audio toolbox tabs in audio/video tab
 * fixed bug during savind filename for audio observations
 
-*2013-04-09*
-*v. 0.53*
+**2013-04-09 v.0.53**
 
 * add "add event" function
 * add "media info" with "file" utility
 
-*2013-04-08*
-*v. 0.521*
+**2013-04-08 v. 0.521**
 
 * removed mandatory key from subjects configuration (sent to Valentina Matteucci)
 
-*v. 0.53*
+**v. 0.53**
 
 * time budget with many observations and subjects
 * diagram with many subjects
 
 
-*2013-04-04*
-*v. 0.53*
+**2013-04-04 v. 0.53**
 
 * fixed bug on function key
 
 
-*2013-04-03*
-*v. 0.53*
+**2013-04-03 v. 0.53**
 
 * modified project file format (from XML to JSON)
 * add capacity to do many observations in project
 * add time laps to preferences window
 
-*2013-04-02*
-*v. 0.53*
+**2013-04-02 v.0.53**
 
 
 * add preferences window
 
-*2013-03-15*
-*v. 0.52*
+**2013-03-15 v.0.52**
 
 
 * fixed error in time budget and visualization
 * added table view with subjects
 
-*2013-03-14*
+**2013-03-14**
 
 * fixed bug in pausing (replaced audio pauses correctly now)
 * add table widget for subject
 * add save/load subjects function in project
 
 
-*2013-03-11*
-*v 0.51*
+**2013-03-11 v 0.51**
 
 * fixed bug in leAudioFileName component name
 * fixed bug in video file memorizing
 
 
-*2013-03-06*
-*v. 0.5*
+**2013-03-06 v.0.5**
 
 * fixed bug in time budget results export function
 * fixed SVG diagram export
 
 
-*2013-03-04*
-*v. 0.5*
+**2013-03-04 v.0.5**
 
 * add "stop" if key pressed during current behaviour
 * round time to first decimal
@@ -1281,43 +1261,38 @@ do not more return error if the code or subject in the edited event do not more 
 * replace behavior description by behavior code in diagram
 
 
-*2013-02-24*
-*v. 0.5*
+**2013-02-24 v.0.5**
 
 * export/import observations with subjects
 * subject in 2nd column of observations table
 * modified hh:mm:ss format in hh:mm:ss.s
 
 
-*2013-02-18*
+**2013-02-18**
 
 * started version 0.5 with subject
 
 
-*2013-02-12*
-*v. 0.11*
+**2013-02-12 v.0.11**
 
 * add "Data visualization" menu option: observations can be plotted in SVG format
 * add more functions to time budget: behaviours are now excluded when calculating the time budget 
 
 
-*2013-02-11*
-*v. 0.10*
+**2013-02-11 v.0.10**
 
 
 * time offset can now be negative
 * time offset is saved in project file
 
 
-*2013-01-26*
-*v. 0.10*
+**2013-01-26 v.0.10**
 
 * modified video syncro by clicking on observations:
   * Now the time offset is sustracted.
   * The second video/audio is also synchronized
 
-*2013-01-25*
-*v. 0.09*
+**2013-01-25 v.0.09**
 
 * tested observation project made with v7 -> OK
 * tested import of etogram exported with v7 -> OK
@@ -1327,15 +1302,14 @@ do not more return error if the code or subject in the edited event do not more 
 * changed the default time format to hh:mm:ss
 
 
-*2013-01-24*
-*v. 0.08*
+**2013-01-24 v.0.08**
 
 * add control of options "replace audio" and "second video". Now they are exclusive.
 * time offset can be set in hh:mm:ss format
 * added a label in status bar for displaying the time offset
 
 
-*2013-01-23*
+**2013-01-23**
 
 * reorganized the whole directory
 * add obs extension when project saved without extention when *.obs filter is active
