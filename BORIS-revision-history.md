@@ -1,4 +1,4 @@
-__future version__
+**2018-03-14 v.6.1.6**
 
 * fixed bug in **export aggregated events** in certain conditions (behavior with different modifiers that were not exclusive)
 
