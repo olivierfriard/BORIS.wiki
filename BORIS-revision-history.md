@@ -1,3 +1,9 @@
+__future version__
+
+* fixed bug in **export aggregated events** in certain conditions (behavior with different modifiers that were not exclusive)
+
+* fixed regression in **Exclusion matrix**
+
 **2018-03-09 v.6.1.5**
 
 * Fixed regression in plot events 1 (legacy)
