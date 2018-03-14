@@ -495,11 +495,11 @@ See **Observations > Create transitions matrix**
 
 example of normalized transitions matrix:
 
-	jump	walk	drink	groom
-jump	0.3	0.0	0.0	0.1
-walk	0.0	0.0	0.2	0.0
-drink	0.2	0.0	0.0	0.0
-groom	0.0	0.2	0.0	0.0
+	        jump	walk	drink	groom
+    jump	0.3	0.0	0.0	0.1
+    walk	0.0	0.0	0.2	0.0
+    drink	0.2	0.0	0.0	0.0
+    groom	0.0	0.2	0.0	0.0
 
 
 * added function for creating https://en.wikipedia.org/wiki/DOT_(graph_description_language)[DOT scripts] from normalized transitions matrix files.
