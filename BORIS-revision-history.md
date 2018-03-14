@@ -1,3 +1,11 @@
+__future version__
+
+* improved the **View observation** mode
+
+* Added an **Observations list** icon in the toolbar
+
+
+
 **2018-03-14 v.6.1.6**
 
 * fixed bug in **export aggregated events** in certain conditions (behavior with different modifiers that were not exclusive)
@@ -535,12 +543,11 @@ image::https://github.com/olivierfriard/boris_docs/blob/master/flow_diagram_grap
 
 * fixed bug in "Excluded behaviors" column in project window. this bug was introduced with the behaviors categories.
 
-**2016-09-05 v. 2.991**
+**2016-09-05 v.2.991**
 
 * added sorting function for observations in **Observations list**. Observation can be sorted ascending or descending by observation id, observation date, description, subjects or media files.
 
-**2016-09-01**
-**v. 2.99**
+**2016-09-01 v.2.99**
 
 * added behavioral categories: behaviors can now be organized in categories: It is now possible to group behaviors by category for the time budget analysis.
 **See Behavioral categories** button in the **Ethogram** window
@@ -556,14 +563,12 @@ See **Tools -> Coding pad**
 * improved the "Save results" function of Time budget windows: added TSV, CSV, XLS and ODS formats
 * improved the visualization of dialog window: they are now always on top
 
-**2016-06-30**
-*v. 2.981*
+**2016-06-30 v.2.981**
 
 * modified "Export events as strings" function: modifiers can be added to behaviors.
 
 
-**2016-06-03**
-*v. 2.98 EXPERIMENTAL*
+**2016-06-03 v.2.98 EXPERIMENTAL**
 
 * added function for filtering behaviors in ethogram: behaviors not used in observation con be hidden 
 * added new type of independent variable: "set of values" allow the observer to choose a value in a set of predefined values. (for example: the "meteo conditions" variable can be "rainy","sunny", "cloudy" etc)
@@ -572,8 +577,7 @@ See **Tools -> Coding pad**
 * fixed bug in export events function for live observations
 
 
-**2016-05-05**
-*v. 2.97*
+**2016-05-05 v.2.97**
 
 * added inter-events statistics in time budget function when more observations are analyzed
 * improved analysis and export functions: introduced a time interval selection to restrict analysis/export
@@ -584,42 +588,36 @@ See **Tools -> Coding pad**
 * fixed bug in Subject legend in "Plot events" function
 
 
-**2016-04-12**
-*v. 2.96*
+**2016-04-12 v.2.96**
 
 * added HH:MM:SS format for time axis in plot events function*
 * fixed bug when opening old project file.
 
 
-**2016-03-30**
-*v. 2.95*
+**2016-03-30 v.2.95**
 
 * fixed bug in editing observation function when media file were not available
 
 
-**2016-03-22**
-*v. 2.94*
+**2016-03-22 v. 2.94**
 
 * removed limitation on key: a same key can be used for coding a behavior or a subject. BORIS will pause the media file and ask user to choose between behavior or subject.
 * Improved the modifiers editing function: modifiers and set of modifiers can now be manually sorted. Function keys (F1, F2 ... F12) can be used as shortcut keys for modifiers
 * added license in "About..." window
 
-**2016-03-11**
-*v. 2.93*
+**2016-03-11 v. 2.93**
 
 * improved modifiers selection: modifiers are now organized in list(s) and can be selected by using shortcut key
 
 
-**2016-03-02**
-*v. 2.92*
+**2016-03-02 v.2.92**
 
 * Time budget: added standard deviation values for events durations and inter-events durations
 * added media file information (option) in export aggregated/tabular events outputs
 * improved behavioral strings export function
 
 
-**2016-02-25**
-*v. 2.9*
+**2016-02-25 v.2.9**
 
 * added function for extracting sequences corresponding to events from media file. (See **Observations > extract events from media files** menu option.)
 * improved the observation window: an observation in editing mode can now be started.
@@ -633,8 +631,7 @@ See **Tools -> Coding pad**
 * fixed bug: media file name were wrong in status bar in frame-by-frame when more files were enqueued
 
 
-*2016-02-09*
-*v. 2.8*
+**2016-02-09 v.2.8**
 
 * improved checking of media files parameters (ffmpeg is now required and included in BORIS)
 * improved displaying on media file information in observation window
@@ -650,8 +647,7 @@ See **Tools -> Coding pad**
 
 
 
-*2015-12-22*
-*v. 2.72*
+**2015-12-22 v.2.72**
 
 * added function for adding all media from a selected directory (on observation window)
 * improved "live observation": the user can choose to delete or not the current events when live observation is restarted. Events can be added with menu option even if observation is not started.
@@ -662,8 +658,7 @@ See **Tools -> Coding pad**
 
 
 
-*2015-12-02*
-*v. 2.7*
+**2015-12-02 v.2.7**
 
 * added sound spectrogram visualization during observation (FFmpeg framwork required)
 * added multi-editing function for events. Subject, behavior and comment fields can be edited for all the selected events.
@@ -673,8 +668,7 @@ See **Tools -> Coding pad**
 * preferences can no more be changed during observation
 
 
-*2015-11-19*
-*v. 2.67*
+**2015-11-19 v.2.67**
 
 * spaces contained in behavior code are replaced by underscore (_) when exported as behavioral strings (BSA is not able to recognize behaviors containing spaces)
 
@@ -683,8 +677,7 @@ See **Tools -> Coding pad**
 
 
 
-*2015-11-17*
-*v. 2.66*
+**2015-11-17 v.2.66**
 
 * added control of default value for independent variables. Must be of same type
 * added function for checking the state events for each subject and modifier in the current observation. The number of state events must be odd. See **Observations > Check state events** menu option
@@ -696,15 +689,13 @@ See **Tools -> Coding pad**
 with |<< and >>| buttons
 
 
-*2015-11-19*
-*v. 2.65*
+**2015-11-19 v.2.65**
 
 * added buttons to selection window to select/deselect all subjects / all behaviors and to reverse selection
 * fixed problem of media length on old project files.
 
 
-*2015-11-03*
-*v. 2.64*
+**2015-11-03 v.2.64**
 
 * fixed color issue in plot (same behaviors have now same colors)
 * improved the *plot events* function:
@@ -712,13 +703,11 @@ with |<< and >>| buttons
    - Point events are now plotted with symbol
 
 
-*2015-10-29*
-*v. 2.63*
+**2015-10-29 v.2.63**
 
 * fixed bug on accurate video analysis function. Video duration was not correct.
 
-*2015-10-24*
-*v. 2.62*
+**2015-10-24 v.2.62**
 
 * added option for allowing BORIS to check for new version (every 15 days)
 
@@ -727,8 +716,7 @@ with |<< and >>| buttons
 * improved search for ffmpeg executable
 
 
-*2015-10-15*
-*v. 2.61*
+**2015-10-15 v.2.61**
 
 * fixed bug in "add/edit event" function when no behavior are configured
 
@@ -737,8 +725,7 @@ with |<< and >>| buttons
 
 
 
-*2015-10-08*
-*v. 2.6*
+**2015-10-08 v.2.6**
 
 * State events can now be excluded by point events
 
@@ -753,8 +740,7 @@ with |<< and >>| buttons
 
 
 
-*2015-09-29*
-*v. 2.55*
+**2015-09-29 v.2.55**
 
 * added link to user guide in *help menu*
 
@@ -773,8 +759,7 @@ with |<< and >>| buttons
 * fixed bug in plot events function when events are not paired
 
 
-*2015-09-16*
-*v. 2.5*
+**2015-09-16 v.2.5**
 
 Major features introduced:
 
@@ -801,21 +786,18 @@ Bug fixed:
 
 
 
-*2015-09-10:*
-*v. 2.4*
+**2015-09-10 v.2.4**
 
 * bug in observation creation fixed
 
 * Media files are now checked when selected
 
 
-*2015-07-23:*
-*v. 2.31*
+**2015-07-23 v.2.31**
 
 * fixed bug on "observation" window on single media removal
 
-*2015-07-16:*
-*v. 2.3*
+**2015-07-16 v.2.3**
 
 * Plot events with matplolib. Plot can be saved in PNG, JPG, SVG, EPS, PDF, EPS, TIFF formats
 
@@ -828,13 +810,12 @@ Bug fixed:
 * Media are now checked when the user add it in the 'Observation' window.
 
 
-*2015-06-17:*
-*v. 2.2*
+**2015-06-17 v.2.2**
 
 * full bundle for microsoft-windows where Python 3.4, VLC, FFMPEG included
 
 
-2015-06-14:
+**2015-06-14**
 
 * added sorting function for all fields in ethogram, subjects and indepedent variables tab in project window
 * removed possibility to sort items manually
@@ -843,14 +824,13 @@ Bug fixed:
 * fixed bug in accurate video analysis function under windows
 
 
-2015-06-05:
+**2015-06-05**
 
 * separated development version ini file from stable version ini file
 
 
 
-*2015-05-28:*
-*v. 2.1*
+**2015-05-28 v.2.1**
 
 * Video and frame-by-frame tabs in central tool box are no more enabled to user
 
@@ -877,40 +857,34 @@ Only for the frame-by-frame mode:
 
 
 
-*2015-03-30*
-*v. 2.03*
+**2015-03-30 v.2.03**
 
 * added observation information in exported events file (TSV and ODS): observation id, description, date and time offset
 * fixed bug in export events in ODS format function
 
 
-*2015-03-23*
-*v. 2.01*
+**2015-03-23 v.2.01**
 
 * fixed bugs in unicode encoding in *time budget* and *visualize data* functions
 * Mac OS X: fixed bug in reading video
 * Mac OS X: the video can not be detached from main window.
 
-*2015-03-17:*
-*v. 2.0*
+**2015-03-17 v. 2.0**
 
 * release of version 2.0
 
-*2015-03-17:*
-*v. 2.0 RC7*
+**2015-03-17 v.2.0 RC7**
 
 * fixed 2 bugs in time budget function
 
 
-*2015-03-12:*
-*v. 2.0 RC6*
+**2015-03-12 v.2.0 RC6**
 
 * fixed bug in frame-by-frame mode when media path contains space(s)
 * fixed bug in frame-by-frame mode when media frame-by-second value is not integer
 
 
-*2015-02-09:*
-*v. 2.0 RC5*
+**2015-02-09 v.2.0 RC5**
 
 * added time offset for second player
 * time budget: added inter-events intervals mean
@@ -918,16 +892,14 @@ Only for the frame-by-frame mode:
 * fixed bug in plot events function for live observation
 
 
-*2015-01-13:*
-*v. 2.0 RC4*
+**2015-01-13 v.2.0 RC4**
 
 * removed time offset from media time visualization
 * added qdoublespinbox to "jump to specific time" window when time format is "seconds"
 * removed subtitles visualization after selecting "next" or "previous" media
 
 
-*2015-01-09:*
-*v. 2.0 RC3*
+**2015-01-09 v.2.0 RC3**
 
 * fixed problem on visualization (diagram) when STATE events were not paired. 
 * fixed problem when comments in event contain special characters (was not possible to reopen observation)
