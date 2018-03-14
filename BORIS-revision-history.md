@@ -1,3 +1,8 @@
+**2018-03-09 v.6.1.5**
+
+* Fixed regression in plot events 1 (legacy)
+
+
 **2018-03-09 v.6.1.4**
 
 * Added control of format for the **Start time** value for plot of external data files
