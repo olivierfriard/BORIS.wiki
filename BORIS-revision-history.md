@@ -4,6 +4,9 @@ __future version__
 
 * Added an **Observations list** icon in the toolbar
 
+* Improved "extract media sequences corresponding to events" function
+
+
 
 
 **2018-03-14 v.6.1.6**
