@@ -6,7 +6,8 @@
 
 * Improved the **Synthetic time budget** function: added **duration mean**, **duration std dev** and **proportion of time** parameters
 
-* Added an **Observations list** icon in the toolbar
+* Added an **Observations list** icon in the toolbar to open the **Observation list** window.
+Clicking again on this button will not close the window (for now).
 
 * Added **plot events** function to **BORIS Command Line Interface**
 
