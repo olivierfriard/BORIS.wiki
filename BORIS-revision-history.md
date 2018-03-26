@@ -1,6 +1,12 @@
-__future version__
+**2018-03-26 v.6.2**
 
 * improved the **View observation** mode
+
+* Fixed bug in **Plot events** function. In certain conditions behaviors were not plotted.
+
+* removed the old Plot events function (bug when behaviors without events were excluded from plot)
+
+* Improved the **Synthetic time budget** function: added **duration mean**, **duration std dev** and **proportion of time** parameters
 
 * Added an **Observations list** icon in the toolbar
 
