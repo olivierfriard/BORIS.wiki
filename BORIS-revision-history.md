@@ -4,7 +4,7 @@
 
 * Fixed bug in **Plot events** function. In certain conditions behaviors were not plotted.
 
-* removed the old Plot events function (bug when behaviors without events were excluded from plot)
+* removed the old Plot events function (__Plot events for back-compatibility__ for a bug that occurs in certain conditions when behaviors without events were excluded from plot)
 
 * Improved the **Synthetic time budget** function: added **duration mean**, **duration std dev** and **proportion of time** parameters
 
