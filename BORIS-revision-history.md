@@ -1,3 +1,7 @@
+**2018-03-28 v.6.2.1**
+
+* fixed bug in **Transitions matrix** function
+
 **2018-03-26 v.6.2**
 
 * improved the **View observation** mode
