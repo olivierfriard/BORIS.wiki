@@ -1,3 +1,7 @@
+**2018-04-04 v.6.2.2**
+
+* fixed bug when importing the ethogram from another project file.
+
 **2018-03-28 v.6.2.1**
 
 * fixed bug in **Transitions matrix** function
