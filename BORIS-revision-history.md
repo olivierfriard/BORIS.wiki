@@ -1,3 +1,8 @@
+__future version__
+
+* fixed bug in sound spectrogram visualization when the media file path is not stored
+
+
 **2018-04-04 v.6.2.2**
 
 * fixed bug when importing the ethogram from another project file.
