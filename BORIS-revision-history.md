@@ -1,3 +1,7 @@
+**2018-04-25 v.6.2.4**
+
+* fixed bug when "sage" colors (sage, darsage, lightsage) were used in plot. These colors were removed from matplotlib colors list
+
 **2018-04-17 v.6.2.3**
 
 * fixed bug in sound spectrogram visualization when the media file path is not stored
