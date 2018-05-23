@@ -1,6 +1,6 @@
 _future version_
 
-* Frame-by-frame mode improved: the user can select the cache size (in seconds) for frames extraction.
+* Frame-by-frame mode improved: the user can select the cache size (in seconds) for frames extraction. May be useful for large video or video with high FPS value.
 
 * Added main window geometry and state saving/restoring
 
