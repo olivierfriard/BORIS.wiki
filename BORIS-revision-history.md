@@ -1,3 +1,14 @@
+_future version_
+
+* Frame-by-frame mode improved: the user can select the cache size (in seconds) for frames extraction.
+
+* Added main window geometry and state saving/restoring
+
+* Added a "Fix unpaired state events" function
+
+See https://github.com/olivierfriard/BORIS/releases for pre-release to be tested.
+
+
 **2018-04-25 v.6.2.4**
 
 * fixed bug when "sage" colors (sage, darsage, lightsage) were used in plot. These colors were removed from matplotlib colors list
