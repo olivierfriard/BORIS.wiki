@@ -1,4 +1,4 @@
-**2018-05-28 v.6.3**
+**2018-05-28 v.6.3.0**
 
 * Frame-by-frame mode improved: the user can select the cache size (in seconds) for frames extraction. May be useful for large video or video with high FPS value.
 
@@ -6,6 +6,7 @@
 
 * Added a "Fix unpaired state events" function
 
+* VLC updated to v. 3 for executable versions 
 
 **2018-04-25 v.6.2.4**
 
