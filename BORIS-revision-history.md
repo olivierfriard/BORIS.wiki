@@ -1,12 +1,10 @@
-_future version_
+**2018-05-28 v.6.3**
 
 * Frame-by-frame mode improved: the user can select the cache size (in seconds) for frames extraction. May be useful for large video or video with high FPS value.
 
 * Added main window geometry and state saving/restoring
 
 * Added a "Fix unpaired state events" function
-
-See https://github.com/olivierfriard/BORIS/releases for pre-release to be tested.
 
 
 **2018-04-25 v.6.2.4**
