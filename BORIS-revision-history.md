@@ -6,6 +6,8 @@
 
 * Added a "Fix unpaired state events" function
 
+* Added video rotation tool (See **Tools** > **Rotate video**): video can be rotated CW, CCW or 180°
+
 * VLC updated to v. 3 for executable versions 
 
 **2018-04-25 v.6.2.4**
