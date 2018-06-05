@@ -1,3 +1,12 @@
+_Future version_
+
+* Increased the number of media file players to 8
+
+
+**2018-05-30 v.6.3.1**
+
+* fixed a bug in "Next media" function
+
 **2018-05-28 v.6.3.0**
 
 * Frame-by-frame mode improved: the user can select the cache size (in seconds) for frames extraction. May be useful for large video or video with high FPS value.
