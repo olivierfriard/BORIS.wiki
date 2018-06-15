@@ -2,6 +2,10 @@ _Future version_
 
 * Increased the number of media file players to 8
 
+**2018-06-14 v.6.3.2**
+
+* fixed bug in export events/time budget function (for xlsx format). Module openpyxl was downgraded to v. 2.4.9 for compatibility with tablib module v. 0.12.1
+
 
 **2018-05-30 v.6.3.1**
 
