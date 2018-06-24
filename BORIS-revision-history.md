@@ -2,6 +2,10 @@ _Future version_
 
 * Increased the number of media file players to 8
 
+* Added an export format for analysis with [JWatcher](http://www.jwatcher.ucla.edu)
+
+
+
 **2018-06-14 v.6.3.3**
 
 * fixed bug in export aggregated events function for SDIS format
