@@ -5,6 +5,22 @@ _Future version_
 * Added an export format for analysis with [JWatcher](http://www.jwatcher.ucla.edu)
 
 
+**2018-07-13 v.6.3.6**
+
+* fixed bug when media files are stored in a network
+
+
+
+**v.6.3.5**
+
+* fixed a bug in 'Cancel modifier' function.
+
+
+**2018-06-27 v.6.3.4**
+
+* A bug was found in the 'Stop ongoing state events between successive media files' function. Please do not use it for now. This function was disabled from the v. 6.3.4
+
+
 
 **2018-06-14 v.6.3.3**
 
