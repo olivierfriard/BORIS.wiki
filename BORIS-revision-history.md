@@ -1,8 +1,9 @@
-_Future version_
+The revision history for v.7 is available at https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-v.-7
 
-* Increased the number of media file players to 8
+**2018-08-24 v.6.3.7**
 
-* Added an export format for analysis with [JWatcher](http://www.jwatcher.ucla.edu)
+* fixed bug in media file information in certain conditions
+
 
 
 **2018-07-13 v.6.3.6**
