@@ -2,7 +2,14 @@ The version 7 introduces some new features like:
 
 * the possibility to use up to 8 media file players
 
+* possibility to use upper and lower case keys for coding behaviors and subjects
+
 * an export format for analysis with JWatcher
+
+
+**Future version**
+
+* added possibility to delete all selected media files or all selected data files at once
 
 
 **2018-08-24 v. 7.0.5**
