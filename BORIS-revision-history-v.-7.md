@@ -11,6 +11,8 @@ The version 7 introduces some new features like:
 
 * added possibility to delete all selected media files or all selected data files at once
 
+* Removed the "Pause" button. Added the "Pause" command to The "Play" button.
+
 
 **2018-08-24 v. 7.0.5**
 
