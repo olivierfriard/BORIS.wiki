@@ -11,7 +11,13 @@ The version 7 introduces some new features like:
 
 * added possibility to delete all selected media files or all selected data files at once
 
-* Removed the "Pause" button. Added the "Pause" command to The "Play" button.
+* removed the "Pause" button. Added the "Pause" command to The "Play" button.
+
+* improved "Add/Edit event" function: added a button for setting the time with the current media time
+
+* Added "No focal subject" item to the subjects list
+
+
 
 
 **2018-08-24 v. 7.0.5**
