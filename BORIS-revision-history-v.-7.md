@@ -17,7 +17,7 @@ The version 7 introduces some new features like:
 
 * Added "No focal subject" item to the subjects list
 
-
+* added a "Close observation" button in the toolbar
 
 
 **2018-08-24 v. 7.0.5**
