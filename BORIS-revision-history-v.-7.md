@@ -7,7 +7,9 @@ The version 7 introduces some new features like:
 * an export format for analysis with JWatcher
 
 
-**Future version**
+**2018-08-27 v. 7.0.6**
+
+* new logo
 
 * added possibility to delete all selected media files or all selected data files at once
 
@@ -17,8 +19,9 @@ The version 7 introduces some new features like:
 
 * Added "No focal subject" item to the subjects list
 
-* added a "Close observation" button in the toolbar
+* added a "Close observation" button in the toolbar (x)
 
+* bug fix: the position slider is now removed when observation is closed
 
 **2018-08-24 v. 7.0.5**
 
