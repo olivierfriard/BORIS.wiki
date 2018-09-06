@@ -6,6 +6,12 @@ The version 7 introduces some new features like:
 
 * an export format for analysis with JWatcher
 
+**2018-09-05 v. 7.0.7**
+
+* added a **rename behavioral category** option
+
+* fix bug when observation closed and re-opened ("event already exists...")
+
 
 **2018-08-27 v. 7.0.6**
 
@@ -13,13 +19,13 @@ The version 7 introduces some new features like:
 
 * added possibility to delete all selected media files or all selected data files at once
 
-* removed the "Pause" button. Added the "Pause" command to The "Play" button.
+* removed the the **Pause** button. Added the **Pause** command to the **Play** button.
 
-* improved "Add/Edit event" function: added a button for setting the time with the current media time
+* improved the **Add/Edit event** function: added a button for setting the time with the current media time
 
 * Added "No focal subject" item to the subjects list
 
-* added a "Close observation" button in the toolbar (x)
+* added a **Close observation** button in the toolbar (x)
 
 * bug fix: the position slider is now removed when observation is closed
 
