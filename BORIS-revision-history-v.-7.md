@@ -6,7 +6,7 @@ The version 7 introduces some new features like:
 
 * an export format for analysis with JWatcher
 
-**future version** 
+**2018-09-10 v. 7.0.8** 
 
 * improved **exclusion matrix**: checkboxes of an entire row can be checked or unchecked
 
