@@ -8,7 +8,7 @@ The version 7 introduces some new features like:
 
 **future version** 
 
-* improved exclusion matrix: checkboxes of an entire row can be checked or unchecked
+* improved **exclusion matrix**: checkboxes of an entire row can be checked or unchecked
 
 * fixed bug in **Coding pad**
  
