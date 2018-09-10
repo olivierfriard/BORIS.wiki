@@ -6,6 +6,12 @@ The version 7 introduces some new features like:
 
 * an export format for analysis with JWatcher
 
+**future version** 
+
+* improved exclusion matrix: checkboxes of an entire row can be checked or unchecked
+
+ 
+
 **2018-09-05 v. 7.0.7**
 
 * added a **rename behavioral category** option
