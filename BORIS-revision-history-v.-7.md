@@ -6,6 +6,18 @@ The version 7 introduces some new features like:
 
 * an export format for analysis with JWatcher
 
+
+
+**2018-09-13 v. 7.0.9**
+
+* added an events filter based on behaviors and/or subjects. Right-click on the events widget > Filter events 
+
+* removed the 'Detach frame viewer' option from preferences. All widgets can be undocked and redocked.
+
+* Fixed scroll to current event function
+
+
+
 **2018-09-10 v. 7.0.8** 
 
 * improved **exclusion matrix**: checkboxes of an entire row can be checked or unchecked
