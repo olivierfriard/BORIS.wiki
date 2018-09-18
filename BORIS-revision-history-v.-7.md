@@ -6,7 +6,7 @@ The version 7 introduces some new features like:
 
 * an export format for analysis with JWatcher
 
-**next version***
+__next version__
 
 * Added option for adding all defined subjects as modifiers 
 
