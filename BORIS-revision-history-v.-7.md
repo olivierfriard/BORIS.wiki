@@ -6,6 +6,9 @@ The version 7 introduces some new features like:
 
 * an export format for analysis with JWatcher
 
+**next version***
+
+* Added option for adding all defined subjects as modifiers 
 
 
 **2018-09-13 v. 7.0.9**
