@@ -1,5 +1,12 @@
 The revision history for v.7 is available at https://github.com/olivierfriard/BORIS/wiki/BORIS-revision-history-v.-7
 
+**2018-09-18 v.6.3.9**
+
+* Fixed bug in export events as behavioral strings: not selected events were exported
+
+* Fixed bug with VLC libraries in Linux versions
+
+
 **2018-08-24 v.6.3.7**
 
 * fixed bug in media file information in certain conditions
