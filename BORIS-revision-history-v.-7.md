@@ -14,7 +14,9 @@ __next version__
 
 * Fixed bug in **Save project** and **Save project as...** functions when no extension (.boris) were given.
 
-* Fixed bug when verifying project modification.
+* Fixed bug when verifying project modification
+
+* Fixed bug in export events as behavioral strings: not selected events were exported
 
 
 **2018-09-13 v. 7.0.9**
