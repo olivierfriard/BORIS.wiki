@@ -8,7 +8,13 @@ The version 7 introduces some new features like:
 
 __next version__
 
-* Added option for adding all defined subjects as modifiers 
+* Added option for adding all defined **subjects as modifiers**
+
+* Added sorting function to ethogram (without editing the project)
+
+* Fixed bug in **Save project** and **Save project as...** functions when no extension (.boris) were given.
+
+* Fixed bug when verifying project modification.
 
 
 **2018-09-13 v. 7.0.9**
