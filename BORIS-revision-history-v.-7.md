@@ -6,6 +6,12 @@ The version 7 introduces some new features like:
 
 * an export format for analysis with JWatcher
 
+**future version**
+
+* added option for subtracting duration of selected behaviors (like "out-of-view" / "out-of-sight") from time budget analysis
+
+* fixed bug when exporting observation with certain characters in id (\\/) as textgrid 
+
 **2018-09-20 v. 7.0.10**
 
 * Added option for adding all defined **subjects as modifiers**
