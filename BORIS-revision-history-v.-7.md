@@ -6,7 +6,7 @@ The version 7 introduces some new features like:
 
 * an export format for analysis with JWatcher
 
-**future version**
+**2018-10-16 v. 7.0.12**
 
 * added option for subtracting duration of selected behaviors (like "out-of-view" / "out-of-sight") from time budget analysis
 
