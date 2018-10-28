@@ -1,3 +1,6 @@
+**2018-10-28 v. 7.0.13**
+
+* fix bug in frame-by-frame mode: previous frames were not loaded
 
 **2018-10-16 v. 7.0.12**
 
