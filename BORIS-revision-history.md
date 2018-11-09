@@ -1,6 +1,10 @@
+**2018-11-09 v. 7.0.14**
+
+* fixed bug in **check update** function.
+
 **2018-10-28 v. 7.0.13**
 
-* fix bug in frame-by-frame mode: previous frames were not loaded
+* fixed bug in frame-by-frame mode: previous frames were not loaded
 
 **2018-10-16 v. 7.0.12**
 
