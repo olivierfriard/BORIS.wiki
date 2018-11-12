@@ -1,3 +1,12 @@
+**2018-11-12 v. 7.1**
+
+* the aggregated events are now sorted by start time.
+
+* added "Edit time of selected event(s)" function: a time value can be added or subtracted to all selected events
+
+* added "Copy/paste" function for events: events can now be copied/pasted to another observation.
+
+
 **2018-11-09 v. 7.0.14**
 
 * fixed bug in **check update** function.
