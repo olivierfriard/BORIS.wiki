@@ -1,4 +1,8 @@
-**2018-11-12 v. 7.1**
+**2018-11-13 v. 7.1.1**
+
+* fixed regression in export aggregated events in v. 7.1
+
+**2018-11-13 v. 7.1**
 
 * the aggregated events are now sorted by start time.
 
