@@ -2,9 +2,11 @@
 
 * the aggregated events are now sorted by start time.
 
-* added "Edit time of selected event(s)" function: a time value can be added or subtracted to all selected events
+* added "Edit time of selected event(s)" function: a time value can be added or subtracted to all selected events of the current observation.
 
-* added "Copy/paste" function for events: events can now be copied/pasted to another observation.
+* added "Copy/paste" function for events: events can now be copied/pasted to another observation. Events can also be copied from another source if organized in 5 columns separated by TAB character (time, subject, behavior code, modifiers, comment).
+
+* fixed bug in export aggregated events for SDIS format
 
 
 **2018-11-09 v. 7.0.14**
