@@ -1,6 +1,10 @@
-**future version**
+**2018-11-15 v. 7.1.2**
 
 * fixed bug in export events as behavioral strings/sequences when modifiers are included
+
+* fixed bug in **time budget by behavioral category** function when many observations are selected and without grouping.
+
+* fixed number of decimals in **time budget by behavioral category** function
 
 
 **2018-11-13 v. 7.1.1**
