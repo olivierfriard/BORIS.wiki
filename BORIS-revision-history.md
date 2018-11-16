@@ -1,3 +1,7 @@
+**2018-11-15 v. 7.1.3**
+
+* fixed regression in 7.1.2
+
 **2018-11-15 v. 7.1.2**
 
 * fixed bug in export events as behavioral strings/sequences when modifiers are included
