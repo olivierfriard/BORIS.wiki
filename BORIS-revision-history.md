@@ -1,6 +1,10 @@
+**2018-11-20 v. 7.1.4**
+
+* fixed bug in spectrogram generation under MacOS and Linux.
+
 **2018-11-15 v. 7.1.3**
 
-* fixed regression in 7.1.2
+* fixed regression introduced in 7.1.2
 
 **2018-11-15 v. 7.1.2**
 
