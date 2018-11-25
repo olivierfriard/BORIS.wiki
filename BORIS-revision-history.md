@@ -1,3 +1,13 @@
+**v. 7.2 (Not released)**
+
+* improved ffmpeg processes (functions **resize/re-encode video** and **rotate video**)
+
+* improved spectrogram visualization
+
+* fixed bug in ethogram visualization in project window
+
+
+
 **2018-11-20 v. 7.1.4**
 
 * fixed bug in spectrogram generation under MacOS and Linux.
