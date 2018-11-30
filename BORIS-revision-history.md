@@ -1,4 +1,4 @@
-**v. 7.2 (Not released)**
+**v. 7.2 2018-11-30**
 
 * improved ffmpeg processes (functions **resize/re-encode video** and **rotate video**)
 
