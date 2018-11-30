@@ -4,7 +4,12 @@
 
 * improved spectrogram visualization
 
+* Find and Find/Replace functions apply now only on filtered events (if any)
+
 * fixed bug in ethogram visualization in project window
+
+* fixed bug in subtitles creation (when project was not saved)
+
 
 
 
