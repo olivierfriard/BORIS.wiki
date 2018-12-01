@@ -1,3 +1,10 @@
+**v. 7.3 (NOT RELEASED)**
+
+* added focus to zoom funcion
+
+* The positions of dockwidgets are now saved in the config file (.boris in your home directory)
+
+
 **v. 7.2 2018-11-30**
 
 * improved ffmpeg processes (functions **resize/re-encode video** and **rotate video**)
