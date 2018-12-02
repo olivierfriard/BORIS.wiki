@@ -1,6 +1,7 @@
 **v. 7.3 (NOT RELEASED)**
 
-* added focus to zoom funcion
+* added focus to zoom funcion (click on video will center the zoom on the clicked point,
+  another click will restore the full video)
 
 * The positions of dockwidgets are now saved in the config file (.boris in your home directory)
 
