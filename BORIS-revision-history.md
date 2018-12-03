@@ -1,9 +1,8 @@
-**v. 7.3 (NOT RELEASED)**
+**v. 7.3 2018-12-03**
 
-* added focus to zoom funcion (click on video will center the zoom on the clicked point,
-  another click will restore the full video)
+* added a **focus video area** function: click on video will center the video on the clicked point and visualize the video with its native resolution, another click will restore the full video
 
-* The positions of dockwidgets are now saved in the config file (.boris in your home directory)
+* The positions of all docking widgets are now saved in the config file (.boris in your home directory)
 
 
 **v. 7.2 2018-11-30**
