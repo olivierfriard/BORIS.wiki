@@ -1,3 +1,8 @@
+**v. 7.3.1 NOT RELEASED**
+
+* fixed bug when saving position of widgets
+
+
 **v. 7.3 2018-12-03**
 
 * added a **focus video area** function: click on video will center the video on the clicked point and visualize the video with its native resolution, another click will restore the full video
