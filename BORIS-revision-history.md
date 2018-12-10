@@ -1,4 +1,8 @@
-**v. 7.3.1 NOT RELEASED**
+**v. 7.3.2 2018-12-07**
+
+* fixed bug in focus video area function
+
+**v. 7.3.1 2018-12-06**
 
 * fixed bug when saving position of widgets
 
