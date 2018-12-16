@@ -1,3 +1,8 @@
+**v. 7.4 (NOT RELEASED)**
+
+* Added function for importing project from a Noldus Observer template (otx or otb)
+See https://www.noldus.com/coding-scheme-exchange/overview
+
 **v. 7.3.2 2018-12-07**
 
 * fixed bug in focus video area function
