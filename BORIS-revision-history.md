@@ -1,9 +1,13 @@
-**v. 7.4 (NOT RELEASED)**
+**v. 7.4 2018-12-17**
 
-* Added function for importing project from a Noldus Observer template (otx or otb)
+* Added function for importing project from a Noldus The Observer XT template (otx or otb extensions)
 See https://www.noldus.com/coding-scheme-exchange/overview
 
-* Improved Find in events and Find/Replace in events functions: added case insensitive mode
+* Added an **Explore project** function
+
+* Improved Find in events and Find/Replace in events functions: added **case insensitive mode**
+
+* Fixed bug when trying to add media or data file without saving the full path when project was not saved.
 
 **v. 7.3.2 2018-12-07**
 
