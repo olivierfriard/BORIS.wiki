@@ -1,9 +1,11 @@
 **v. 7.4 2018-12-17**
 
 * Added function for importing project from a Noldus The Observer XT template (otx or otb extensions)
-See https://www.noldus.com/coding-scheme-exchange/overview
+See https://boris.readthedocs.io/en/latest/#import-a-project and  https://www.noldus.com/coding-scheme-exchange/overview
+
 
 * Added an **Explore project** function
+See https://boris.readthedocs.io/en/latest/index.html#explore-project for details
 
 * Improved Find in events and Find/Replace in events functions: added **case insensitive mode**
 
