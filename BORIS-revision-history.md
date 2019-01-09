@@ -1,3 +1,13 @@
+**v. 7.4.1 NOT RELEASED**
+
+* Added time and frequency intervals customization  for plotting sound spectrogram.
+See Preferences and widgets in the spectrogram window.
+
+* Fixed player visualization problem when upgrading to v. 7
+
+
+
+
 **v. 7.4 2018-12-17**
 
 * Added function for importing project from a Noldus The Observer XT template (otx or otb extensions)
