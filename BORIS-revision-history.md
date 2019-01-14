@@ -1,9 +1,9 @@
-**v. 7.4.1 NOT RELEASED**
+**v. 7.4.1 2019-01-14**
 
 * Added time and frequency intervals customization  for plotting sound spectrogram.
 See Preferences and widgets in the spectrogram window.
 
-* Fixed player visualization problem when upgrading to v. 7
+* Fixed player visualization problem when upgrading to v. 7 (under certain conditions).
 
 
 
