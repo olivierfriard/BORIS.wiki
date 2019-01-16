@@ -1,4 +1,4 @@
-**v. 7.4.2 2018-01-16**
+**v. 7.4.2 2019-01-16**
 
 * Improved **Play sound on key pressed** and **Beep every...** functions (See **Preferences**)
 
