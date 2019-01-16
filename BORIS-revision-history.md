@@ -1,6 +1,6 @@
 **v. 7.4.2 NOT RELEASED**
 
-* Improved "play sound on key pressed" and "beep every..." functions
+* Improved **Play sound on key pressed** and **Beep every...** functions (See **Preferences**)
 
 * Added behavioral categories in **Export events** and **Export aggregated events** functions output
 
