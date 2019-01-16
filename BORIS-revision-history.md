@@ -1,3 +1,13 @@
+**v. 7.4.2 NOT RELEASED**
+
+* Improved "play sound on key pressed" and "beep every..." functions
+
+* Added behavioral categories in "export events" and "export aggregated events" function output
+
+* Fixed bug in "Delete selected events" and "Delete all events" functions when events are filtered.
+
+
+
 **v. 7.4.1 2019-01-14**
 
 * Added time and frequency intervals customization  for plotting sound spectrogram.
