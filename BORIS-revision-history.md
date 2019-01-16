@@ -4,7 +4,7 @@
 
 * Added behavioral categories in "export events" and "export aggregated events" function output
 
-* Fixed bug in "**Delete selected events**", "**Delete all events**", "**Edit selected event(s)**", "**edit time of selected event(s)**" (now renamed "**Shift time of selected event(s)**") functions when events are filtered.
+* Fixed bug in **Delete selected events**, **Delete all events**, Copy events, **Edit selected event(s)**, **edit time of selected event(s)** (now renamed **Shift time of selected event(s)**) functions when events are filtered.
 
 
 
