@@ -1,3 +1,9 @@
+**v. 7.4.3 NOT RELEASED**
+
+* Fixed bug in time budget when excluding behaviour durations from total time of observation.
+
+* Fixed bug when displaying spectrogram and data when video is paused
+
 **v. 7.4.2 2019-01-16**
 
 * Improved **Play sound on key pressed** and **Beep every...** functions (See **Preferences**)
