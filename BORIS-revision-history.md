@@ -1,4 +1,4 @@
-**v. 7.4.4 NOT RELEASED**
+**v. 7.4.4 2019-01-25**
 
 * Fixed the **invisible player bug**
 
