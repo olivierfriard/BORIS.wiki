@@ -1,3 +1,7 @@
+**v. 7.4.4 NOT RELEASED**
+
+* Fixed the **invisible player bug**
+
 **v. 7.4.3 2019-01-23**
 
 * Fixed bug in time budget when excluding behaviour durations from total time of observation.
