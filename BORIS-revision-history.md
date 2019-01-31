@@ -1,4 +1,14 @@
+**v. 7.4.5 2019-01-31**
+
+* Added option for subtitles visualization (the subtitles file must have the same base name than the video file) (See File > Preferences)
+
+* Fixed bug in the **Synthetic time budget** analysis with arbitrary time interval.
+
+
+
 **v. 7.4.4 2019-01-25**
+
+* Introduced a **Refresh preferences** option. See File > Preferences
 
 * Fixed the **invisible player bug**
 
