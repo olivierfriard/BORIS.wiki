@@ -1,6 +1,6 @@
 **v. 7.4.5 2019-01-31**
 
-* Added option for **subtitles visualization** (the subtitles file must have the same base name than the video file) (See File > Preferences)
+* Added option for **subtitles visualization** (the subtitles file must have the same base name than the video file with a **.srt** extension) (See File > Preferences)
 
 * Fixed bug in the **Synthetic time budget** analysis with arbitrary time interval.
 
