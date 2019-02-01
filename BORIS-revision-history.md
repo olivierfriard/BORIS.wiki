@@ -1,3 +1,8 @@
+**v. 7.4.6 2019-02-01**
+
+* fixed crash on open Preferences (regression in v.7.4.5)
+
+
 **v. 7.4.5 2019-01-31**
 
 * Added option for **subtitles visualization** (the subtitles file must have the same base name than the video file with a **.srt** extension) (See File > Preferences)
