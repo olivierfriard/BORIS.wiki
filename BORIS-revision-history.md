@@ -1,3 +1,10 @@
+**v.7.4.7 NOT RELEASED**
+
+* Added option for selecting a time interval when exporting events as **aggregated events**
+
+* fixed bug in multi rows description when exporting events as behavioral sequences/strings
+
+
 **v. 7.4.6 2019-02-01**
 
 * fixed crash on open Preferences (regression in v.7.4.5)
