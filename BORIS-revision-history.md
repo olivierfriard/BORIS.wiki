@@ -1,4 +1,4 @@
-**v.7.4.7 NOT RELEASED**
+**v.7.4.7 2019-02-05**
 
 * Added option for selecting a time interval when exporting events as **aggregated events**
 
