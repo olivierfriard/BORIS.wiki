@@ -1,3 +1,10 @@
+**v.7.4.8 NOT RELEASED**
+
+* improved presentation of media file in observations list window and edit project window
+
+* improved frame-by-frame mode
+
+
 **v.7.4.7 2019-02-05**
 
 * Added option for selecting a time interval when exporting events as **aggregated events**
