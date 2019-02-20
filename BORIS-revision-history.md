@@ -1,3 +1,10 @@
+**v. 7.4.9 NOT RELEASED**
+
+* improved log for debugging version
+
+* fixed bug in video slider in frame-by-frame mode
+
+
 **v.7.4.8 NOT RELEASED**
 
 * improved presentation of media file in observations list window and edit project window
