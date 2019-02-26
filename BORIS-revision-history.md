@@ -1,3 +1,12 @@
+**v. 7.4.10 NOT RELEASED**
+
+* fixed bug for projects containing modifiers with leading/trailing spaces
+
+* added check for presence of leading/trailing spaces in modifier in the **Edit project window**.
+
+* added check for presence of leading/trailing spaces in the **Check integrity project** function
+
+
 **v. 7.4.9 NOT RELEASED**
 
 * improved log for debugging version
