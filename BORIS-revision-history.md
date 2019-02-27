@@ -1,4 +1,4 @@
-**v. 7.4.10 NOT RELEASED**
+**v. 7.4.10 2019-02-25**
 
 * fixed bug for projects containing modifiers with leading/trailing spaces
 
