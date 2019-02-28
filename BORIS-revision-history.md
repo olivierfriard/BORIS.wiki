@@ -1,3 +1,7 @@
+**v. 7.4.11 2019-02-28**
+
+* fixed bug with log generation on Mac
+
 **v. 7.4.10 2019-02-25**
 
 * fixed bug for projects containing modifiers with leading/trailing spaces
