@@ -1,3 +1,10 @@
+**v. 7.4.12 2019-03-28**
+
+* fixed bug #166 (https://github.com/olivierfriard/BORIS/issues/166)
+
+* fixed extracting WAV file from a WAV media file.
+
+
 **v. 7.4.11 2019-02-28**
 
 * fixed bug with log generation on Mac
