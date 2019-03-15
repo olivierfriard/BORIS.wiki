@@ -1,4 +1,10 @@
-**v. 7.4.12 2019-03-28**
+**v. 7.4.13 2019-03-15**
+
+* added sound waveform visualization
+
+**v. 7.4.12 2019-03-12**
+
+* Added check for media length availability in **Check project integrity** function
 
 * fixed bug #166 (https://github.com/olivierfriard/BORIS/issues/166)
 
