@@ -1,5 +1,7 @@
 **v. 7.4.14 2019-03-18 NOT RELEASED**
 
+* remove current media time from status bar
+
 * fixed bug #177 (Incorrect displaying of current behaviours with modifiers)
 
 **v. 7.4.13 2019-03-15**
