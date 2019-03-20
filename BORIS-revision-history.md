@@ -1,4 +1,4 @@
-**v. 7.4.14 2019-03-18 NOT RELEASED**
+**v. 7.4.14 2019-03-20**
 
 * remove current media time from status bar
 
