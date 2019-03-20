@@ -1503,7 +1503,7 @@ do not more return error if the code or subject in the edited event do not more 
 
 * new version 0.54
 * merged video and audio toolbox tabs in audio/video tab
-* fixed bug during savind filename for audio observations
+* fixed bug during saving filename for audio observations
 
 **2013-04-09 v.0.53**
 
@@ -1596,14 +1596,14 @@ do not more return error if the code or subject in the edited event do not more 
 
 **2013-01-26 v.0.10**
 
-* modified video syncro by clicking on observations:
-  * Now the time offset is sustracted.
+* modified video synchronisation by clicking on observations:
+  * Now the time offset is subtracted.
   * The second video/audio is also synchronized
 
 **2013-01-25 v.0.09**
 
 * tested observation project made with v7 -> OK
-* tested import of etogram exported with v7 -> OK
+* tested import of ethogram exported with v7 -> OK
 * changed program name to BORIS
 * fixed export/import configuration of observations
 * fixed the playing with modified speed at end of video (now the video stops playing)
