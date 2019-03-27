@@ -1249,20 +1249,17 @@ Only for the frame-by-frame mode:
 * improved the observations counter in Observations list window (now the counter indicate the number of filtered observations)
 
 
-*2015-01-08:*
-*v. 1.64*
+**2015-01-08 v. 1.64**
 
 * fixed problem when comments in event contain special characters (was not possible to reopen observation)
 
 
-*2014-12-05:*
-*v. 2.0 RC3*
+**2014-12-05 v. 2.0 RC3**
 
 * added "export aggregated events" function (tab and SQL format)
 * removed automatic subtitles visualization from BORIS
 
-*2014-11-26:*
-*v. 2.0 RC3*
+**2014-11-26 v. 2.0 RC3**
 
 * added subjects to observations filter
 * added event status (START/STOP/POINT) to "export events/tabular format" function
@@ -1271,63 +1268,52 @@ Only for the frame-by-frame mode:
 * added options to include/exclude modifiers from subtitles
 
 
-*2014-11-21:*
-*v. 2.0 RC2*
+**2014-11-21 v. 2.0 RC2**
 
 * fixed bug in deleting subject function when subject empty
 
-*2014-11-18:*
-*v. 2.0 RC1 (replace v. 1.7)*
+**2014-11-18 v. 2.0 RC1 (replace v. 1.7)**
 
 * added frame-by-frame mode (require the ffmpeg multimedia framework https://www.ffmpeg.org )
 
-*2014-09-12:*
-*v. 1.7 RC2*
+**2014-09-12 v. 1.7 RC2**
 
 * fixed a bug after edit event trigger (events are no more editable in events table)
 
-*2014-09-12*
-*v. 1.62*
+**2014-09-12 v. 1.62**
 
 * fixed a bug after edit event trigger (events are no more editable in events table)
 
-*2014-09-04*
-*v. 1.7 RC1*
+**2014-09-04 v. 1.7 RC1**
 
 * added "Normal speed" button to toolbar (set play rate to 1)
 * added a playback speed step value option to customize the play rate changing
 * added "Snapshot" button to toolbar. The snapshot is saved on the media file path in PNG format.
 
-*2014-09-03*
-*v. 1.7 RC1*
+**2014-09-03 v. 1.7 RC1**
 
 * revert migration to python 2.7 due to PyInstaller incompatibility
 
-*2014-07-24*
-*v. 1.7 RC1*
+**2014-07-24 v. 1.7 RC1**
 
 * migration to python3
 * modified subtitles function for creating subtitles for selected observations
 
-*2014-07-18*
-*v. 1.7 RC1*
+**2014-07-18 v. 1.7 RC1**
 
 * add function for creating subtitles for the current observation
 
 
-*2014-07-17*
-*v. 1.61*
+**2014-07-17 v. 1.61**
 
 * map creator: .boris_map extension is added to coding map file (if not present)
 * map creator: added function to edit map name
 * added alert when no focal subject is defined ( if option checked in Preferences window )
 
-*2014-07-11*
-*v. 1.6*
+**2014-07-11 v. 1.6**
 
 
-*2014-06-28*
-*v 1.6 RC7*
+**2014-06-28 v 1.6 RC7**
 
 * fixed bug in state event with coding map
 * added possibility to remove modifier from coding map
@@ -1336,74 +1322,62 @@ Only for the frame-by-frame mode:
 * changed project format version (now 1.6)
 * modified license GPL2->GPL3
 
-*2014-06-26*
-*v 1.6 RC6*
+**2014-06-26 v 1.6 RC6**
 
 * fixed bug in setting modifier function
 * fixed bug in Subject description (Empty description avoid closing project window)
 
-*2014-06-20*
-*v 1.6 RC5*
+**2014-06-20 v 1.6 RC5**
 
 * fixed bug in Map creator close function (BORIS was closed)
 * fixed bug in save map function in Map creator tool
 
-*v. 2014-06-19*
-*v 1.6 RC4*
+**v. 2014-06-19 v 1.6 RC4**
 
 * added dialog box when observation double clicked in observations list (Open or Edit)
 * added function for importing behaviors configuration from JWatcher (Global Definition File)
 * fixed old bug in media_file_information function
 * fixed event interval selection (various time formats allowed)
 
-*2014-06-09*
-*v. 1.6 RC3*
+**2014-06-09 v. 1.6 RC3**
 
 * added modifiers editing window: modifiers are not more manually modifiable and can contain a quick key access
 * fixed bug when key code various event and event with coding map is selected
 
 
-*2014-05-30*
-*v 1.521*
+**2014-05-30 v 1.521**
 
 * fixed bug in exclusion matrix window: the excluded behaviours were manually editable.
 
-*2014-05-27*
-*v 1.6 RC2*
+**2014-05-27 v 1.6 RC2**
 
 * added coding map feature
 * added possibility to have more sets of modifiers for an event
 
-*2014-05-21*
-*v 1.52*
+**2014-05-21 v. 1.52**
 
 * Bug fixed in time budget function (saving results)
 
-*2014-05-16*
-*v 1.6 RC1*
+**2014-05-16 v. 1.6 RC1**
 
 * replaced modifier selection window with dropdown box with a window with radiobuttons
 * added current modifier visualization in the panel above the media player
 * added feature: a current event with modifier is now closed when the same event with different modifier is triggered
 * added feature: more sets of modifiers can be defined ( alone,collaborating|  )
 
-*2014-05-16*
-*v 1.51*
+**2014-05-16 v. 1.51**
 
 * fixed bug when automatically closing an event (wrong time format type)
 
-*2014-05-15*
-*v 1.5*
+**2014-05-15 v. 1.5**
 
-*2014-05-08*
-*v 1.5 RC2*
+**2014-05-08 v. 1.5 RC2**
 
 * fixed bug in function that determine start and stop event (float -> decimal)
 * fixed bug in double-click subjects list function
 * fixed bug with time offset when observation was reopened
 
-*2014-05-05*
-*v 1.5 RC1*
+**2014-05-05 v. 1.5 RC1**
 
 * added independent variables to project
 * added the possibility to filter in the observations list window
@@ -1422,26 +1396,24 @@ Only for the frame-by-frame mode:
 * fixed bug in "jump forward" and "jump backward" functions when more media enqueued
 * fixed bug when time offset was negative
 
-*2014-01-15*
-*v. 1.23*
+**2014-01-15 v. 1.23**
 
 * VLC embedding Mac OS X problem: replaced set_agl by set_nsobject function
 * fixed buttons position in "exclusion matrix" window
 * added function to embed/detach the media player from main window (see preferences) for media player #1 and #2
 * added editing of observation when media is not found
 
-*2013-12-17*
-*v. 1.23*
+**2013-12-17 v. 1.23**
 
 * added "Close project" function
 * added a label over the media player to show focal subject, current media time etc...
 
-**2013-12-16 v.1.23**
+**2013-12-16 v. 1.23**
 
 * added sorting function for subjects and behaviors: sorting order can be arbitrary or alphabetical
 
 
-**2013-11-22 v.1.22**
+**2013-11-22 v. 1.22**
 
 * modified the "Export events" function: 2 formats are now available:
   * Tabular format (events from current observation)
