@@ -568,7 +568,7 @@ Bugs fixed
 * fixed bug when "multiple selection" modifiers are used and no selection is made
 
 
-*2017-09-20 v.4.1.8*
+**2017-09-20 v.4.1.8**
 
 * fixed bug on spectrogram generation from observation window (only Microsoft Windows versions).
 
@@ -576,15 +576,15 @@ Bugs fixed
 
 * fixed bug when an old version of matplotlib is used (crash when generating spectrogram using the **Viridis** color map) 
 
-*2017-09-14 v.4.1.7*
+**2017-09-14 v.4.1.7**
 
 * fixed bug in sound spectrogram visualization
 
-*2017-09-07 v.4.1.6*
+**2017-09-07 v.4.1.6**
 
 * fixed crash when a modifiers coding map was defined
 
-*2017-08-31 v.4.1.5*
+**2017-08-31 v.4.1.5**
 
 * Added check function for length of video
 
@@ -593,22 +593,22 @@ Bugs fixed
 * fixed bug when multiple selection modifiers contain a shortcut
 
 
-*2017-07-18 v.4.1.4*
+**2017-07-18 v.4.1.4**
 
 * Added an "Export ethogram" function (TSV, CSV, XLS, ODS, HTML formats supported).
 
 * Fixed bug when opening old projects without behavioral categories
 
 
-*2017-07-10 v.4.1.3*
+**2017-07-10 v.4.1.3**
 
 * fixed bug in "resize/re-encode" function
 
-*2017-07-07 v. 4.1.2*
+**2017-07-07 v. 4.1.2**
 
 * fixed bug in modifiers setting
 
-*2017-05-24 v. 4.1.1*
+**2017-05-24 v. 4.1.1**
 
 * added the Inter Rater Reliability index (Cohen's Kappa) (available for 2 selected observations)
 
@@ -619,7 +619,7 @@ Bugs fixed
 * Improved the *import observations* function
 
 
-*2017-05-24 v. 4.0.3*
+**2017-05-24 v. 4.0.3**
 
 * modified the independent variable editor: the variables can no more be edited into the table.
 
@@ -649,7 +649,7 @@ Bugs fixed
 
 
 
-*2017-03-24 v. 3.60* 
+**2017-03-24 v. 3.60**
 
 * Added option for stopping current state events independently of modifiers (see File > Preferences > Project).
 
@@ -657,11 +657,11 @@ Bugs fixed
 
 
 
-*2017-03-22 v. 3.52*
+**2017-03-22 v. 3.52**
 
 * Fixed bug in the "edit event" function when an offset was defined.
 
-*2017-03-14 v. 3.50*
+**2017-03-14 v. 3.50**
 
 * Fixed bug when observations with id containing characters \/*[ ]:? were exported in Microsoft Excel format. These characters are forbidden in Excel worksheet name and are now replaced by spaces.
 
@@ -670,7 +670,7 @@ Bugs fixed
 * Fixed bug in observations list when independent variable value not assigned
 
 
-*2017-03-08 v. 3.49*
+**2017-03-08 v. 3.49**
 
 * Added option for selecting the bitmap format for frame in frame-by-frame mode (**JPG** for low quality/low disk space requirements and **PNG** for high quality/high disk space requirements). See **File > Preferences > frame-by-frame mode**
 
@@ -680,7 +680,7 @@ Bugs fixed
 
 
 
-*2017-03-02 v. 3.48*
+**2017-03-02 v. 3.48**
 
 * improved observations list with filter
 
@@ -689,19 +689,19 @@ Bugs fixed
 * fixed behaviors order in time budget, plot events, coding_pad.
 
 
-*2017-02-20 v. 3.47*
+**2017-02-20 v. 3.47**
 
 * fixed another bug in SDS export function when independent variables were set
 
-*2017-02-17 v. 3.46*
+**2017-02-17 v. 3.46**
 
 * fixed bug in SDS export function when independent variables were set
 
-*2017-02-17 v. 3.45*
+**2017-02-17 v. 3.45**
 
 * fixed bug that crashes BORIS when behavioral categories were not set in certain conditions.
 
-*2017-01-16 v. 3.44* 
+**2017-01-16 v. 3.44**
 
 * added check for trailing spaces in subjects names, behavior codes and behavioral categories.
 
@@ -709,19 +709,19 @@ Bugs fixed
 
 * fixed bug in behavioral strings and transition matrices generation when behavior codes contain spaces
 
-*2017-01-09 v. 3.43* 
+**2017-01-09 v. 3.43**
 
 * added behavioral categories when importing ethogram from another project
 
-*2017-01-07 v. 3.42*
+**2017-01-07 v. 3.42**
 
 * fixed bug when ffmpeg path contain spaces
 
-*2017-01-02 v. 3.41*
+**2017-01-02 v. 3.41**
 
 * added compatibility with Python 3.6. Updated the embedded tablib module to v. 0.11.4
 
-*2017-01-27 v. 3.4*
+**2017-01-27 v. 3.4**
 
 * Added 2 parameters for spectrogram visualisation: the *spectrogram height* (in pixel) and the *spectrogram colors map*. See *File > Preferences > Spectrogram*
 
@@ -735,7 +735,7 @@ The available colors map are: viridis, inferno, plasma, magma, gray and YlORd. (
 
 * Fixed bug in "export events as behavioral strings" function.
 
-*2017-01-23 v. 3.3*
+**2017-01-23 v. 3.3**
 
 * added separate zoom functions for the media players. See **Playback > Zoom player**
 
