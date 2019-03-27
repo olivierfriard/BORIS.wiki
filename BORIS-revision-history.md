@@ -1,3 +1,10 @@
+**v. 7.4.15 2019-03-27**
+
+* fixed bug in IRR Cohen Kappa
+
+* fixed bug introduced in v.7.4.14 in the behavior exclusion function.
+
+
 **v. 7.4.14 2019-03-20**
 
 * remove current media time from status bar
