@@ -1,3 +1,14 @@
+**v. 7.5 NOT RELEASED**
+
+* added **Needleman-Wunsch similarity** for 2 observations
+
+* added **extraction of frames** corresponding to coded events.
+
+* Fixed bug #186 (https://github.com/olivierfriard/BORIS/issues/186)
+
+* Fixed bug in sequence extraction function when media file is a wav file.
+
+
 **v. 7.4.15 2019-03-27**
 
 * fixed bug in IRR Cohen Kappa
