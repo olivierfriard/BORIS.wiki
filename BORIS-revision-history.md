@@ -1,3 +1,8 @@
+**v. 7.5.1 2019-03-30**
+
+* fixed bug in frames extraction menu option
+
+
 **v. 7.5 2019-03-30**
 
 * added **Needleman-Wunsch similarity** between observations
