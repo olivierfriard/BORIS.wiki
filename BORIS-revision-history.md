@@ -1,6 +1,6 @@
 **v. 7.5 NOT RELEASED**
 
-* added **Needleman-Wunsch similarity** for 2 observations
+* added **Needleman-Wunsch similarity** between observations
 
 * added **extraction of frames** corresponding to coded events.
 
