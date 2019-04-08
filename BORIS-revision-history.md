@@ -1,8 +1,8 @@
 **v. 7.5.2 2019-04-08**
 
-* fixed observation length when last event is recorded after media file length
+* Fixed observation length when last event is recorded after media file length
 
-* Modifier automatic backup: an automatic backup is done when the project filename is defined
+* Modified the automatic backup function: an automatic backup is done only when the project filename is defined (and an observation is running).
 
 
 **v. 7.5.1 2019-03-30**
