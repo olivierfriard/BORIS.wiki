@@ -4,6 +4,7 @@
 
 * Modified the automatic backup function: an automatic backup is done only when the project filename is defined (and an observation is running).
 
+* fixed bug in frames extraction function when a time offset is set
 
 **v. 7.5.1 2019-03-30**
 
