@@ -1,3 +1,7 @@
+**v. 7.5.2 2019-04-08**
+
+* fixed observation length when last event is recorded after media file length
+
 **v. 7.5.1 2019-03-30**
 
 * fixed bug in frames extraction menu option
