@@ -2,6 +2,9 @@
 
 * fixed observation length when last event is recorded after media file length
 
+* Modifier automatic backup: an automatic backup is done when the project filename is defined
+
+
 **v. 7.5.1 2019-03-30**
 
 * fixed bug in frames extraction menu option
