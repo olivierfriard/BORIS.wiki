@@ -1,3 +1,9 @@
+**v. 7.5.3 2019-04-11**
+
+* Fixed bug in the *Export events for JWatcher analysis* function
+
+* Fix bug in *Remove all behaviors* function.
+
 **v. 7.5.2 2019-04-08**
 
 * Fixed observation length when last event is recorded after media file length
