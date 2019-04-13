@@ -1,8 +1,8 @@
 **v. 7.5.3 2019-04-11**
 
-* Fixed bug in the *Export events for JWatcher analysis* function
+* Fixed bug in the **Export events for JWatcher analysis** function
 
-* Fix bug in *Remove all behaviors* function.
+* Fix bug in **Remove all behaviors** function.
 
 **v. 7.5.2 2019-04-08**
 
