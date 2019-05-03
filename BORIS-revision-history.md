@@ -1,6 +1,6 @@
 **v. 7.6 NOT RELEASED**
 
-* Added record value(s) from external data file as modifier(s)
+* Added the **Record value(s) from external data file** function. The recorded values are stored in modifier(s) defined as **Value from external data file**. The variable name must be the same than the plotted variable.
 
 * Added the **Import behaviors from clipboard** function (in project window)
 
