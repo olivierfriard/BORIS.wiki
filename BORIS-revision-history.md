@@ -1,3 +1,24 @@
+**v. 7.6 NOT RELEASED**
+
+* Added record value(s) from external data file as modifier(s)
+
+* Added the 'Import behaviors from clipboard' function (in project window)
+
+* Added the 'Import subjects from clipboard' function (in project window)
+
+* Added 'Remove all subjects' function (in project window)
+
+* Added warning message before editing the project when observations are already existing.
+
+* Added the 'Load modifiers from file' in project window (plain text file)
+
+* Added the 'Sort modifiers' in project window (plain text file)
+
+* Added function for selecting the modifiers using the first letter (when no code are defined)
+
+* Fixed bug in **Remove all behaviors** function
+
+
 **v. 7.5.3 2019-04-11**
 
 * Fixed bug in the **Export events for JWatcher analysis** function
