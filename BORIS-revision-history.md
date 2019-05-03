@@ -2,17 +2,17 @@
 
 * Added record value(s) from external data file as modifier(s)
 
-* Added the 'Import behaviors from clipboard' function (in project window)
+* Added the **Import behaviors from clipboard** function (in project window)
 
-* Added the 'Import subjects from clipboard' function (in project window)
+* Added the **Import subjects from clipboard** function (in project window)
 
-* Added 'Remove all subjects' function (in project window)
+* Added **Remove all subjects** function (in project window)
 
 * Added warning message before editing the project when observations are already existing.
 
-* Added the 'Load modifiers from file' in project window (plain text file)
+* Added the **Load modifiers from file** in project window (plain text file)
 
-* Added the 'Sort modifiers' in project window (plain text file)
+* Added the **Sort modifiers** in project window (plain text file)
 
 * Added function for selecting the modifiers using the first letter (when no code are defined)
 
