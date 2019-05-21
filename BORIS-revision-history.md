@@ -1,4 +1,8 @@
-**v. 7.6 NOT RELEASED**
+**v. 7.6.1 2019-05-21**
+
+* Fixed bug in **Export observations list** function
+
+**v. 7.6 2019-05-18**
 
 * Added the **Record value(s) from external data file** function. The recorded values are stored in modifier(s) defined as **Value from external data file**. The variable name must be the same than the plotted variable.
 
