@@ -1,3 +1,10 @@
+**v. 7.7 NOT RELEASED FOR NOW**
+
+* Improved the time editing function. Time over 24h or negative time can now be edited.
+
+* Fixed bug in **modifier from external data** function (crash when external value is not present)
+
+
 **v. 7.6.1 2019-05-21**
 
 * Fixed bug in **Export observations list** function
