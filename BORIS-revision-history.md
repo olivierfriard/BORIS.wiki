@@ -1,4 +1,4 @@
-**v. 7.7 NOT RELEASED FOR NOW**
+**v. 7.7 2019-06-04**
 
 * Improved the time editing function. Time over 24h or negative time can now be edited.
 
