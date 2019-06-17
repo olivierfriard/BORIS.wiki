@@ -1,8 +1,8 @@
 **v. 7.7.2 2019-06-14**
 
-* Added option to live observations to start from current time
+* Added option for live observations to **start from current time**
 
-* Fixed bug when importing behaviors from a BOIRS project 
+* Fixed bug when importing behaviors from a BORIS project 
 
 **v. 7.7.1 2019-06-13**
 
