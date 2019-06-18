@@ -1,3 +1,7 @@
+**v. 7.7.3 2019-06-18**
+
+* Fixed severe regression introduce in v.7.7.1 on **time budget**, **plot events** and **export events** functions
+
 **v. 7.7.2 2019-06-14**
 
 * Added option for live observations to **start from current time**
