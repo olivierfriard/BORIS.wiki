@@ -10,7 +10,7 @@
 
 **v. 7.7.1 2019-06-13**
 
-* Improved the warning message before time budget analysis 
+* Improved the warning message before **time budget** , **plot events** and **export events** 
 
 * Bug in **event editing** fixed
 
