@@ -1,3 +1,14 @@
+**v. 7.7.4 2019-08-16**
+
+* fixed bug in **fix unpaired events** function
+
+* fixed bug when exporting many observations in xlsx without grouping them
+
+* fixed issue when **# character** (hash) present in media file path
+
+* fixed issue in **autosave** function
+
+
 **v. 7.7.3 2019-06-18**
 
 * Fixed severe regression introduce in v.7.7.1 on **time budget**, **plot events** and **export events** functions
