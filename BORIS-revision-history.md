@@ -1,3 +1,14 @@
+**v. 7.8 2019-08-23**
+
+* added **Image overlay on video** function
+
+* added a time interval for limiting the observation (from media and live)
+
+
+**v. 7.7.5 2019-08-22**
+
+* fixed bug when observation is closed while playing frame-by-frame mode
+
 **v. 7.7.4 2019-08-16**
 
 * fixed bug in **fix unpaired events** function
