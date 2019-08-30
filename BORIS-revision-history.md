@@ -1,8 +1,8 @@
-**v. 7.8 2019-08-23**
+**v. 7.8 2019-08-30**
 
 * added **Image overlay on video** function
 
-* added a time interval for limiting the observation (from media and live)
+* added a **time interval option** for limiting the observation (for media based and live observations)
 
 
 **v. 7.7.5 2019-08-22**
