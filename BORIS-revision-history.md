@@ -1,6 +1,6 @@
 **v. 7.8 2019-08-30**
 
-* added **Image overlay on video** function
+* added **Image overlay on video** function. See https://boris.readthedocs.io/en/latest/#image-overlay-on-video
 
 * added a **time interval option** for limiting the observation (for media based and live observations)
 
