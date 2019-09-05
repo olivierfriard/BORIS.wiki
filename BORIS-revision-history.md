@@ -1,3 +1,11 @@
+**7.8.2 2019-09-05**
+
+* added **Find events** and **Plot current observation** buttons on the toolbar
+
+* fixed bug in synthetic time budget function when more than one behavior is excluded from the total time
+
+
+
 **v. 7.8 2019-08-30**
 
 * added **Image overlay on video** function. See https://boris.readthedocs.io/en/latest/#image-overlay-on-video
