@@ -1,3 +1,14 @@
+**7.8.4 2019-10-03**
+
+* Added the **Behavior Binary Table** format for exporting the coded events (See Analysis > Behavior Binary Table)
+
+* Added the **Advanced event filtering** function (See Advanced event filtering)
+
+* Added keyboard shortcuts for play rate adjustment ([, ] and backspace) (kdquine contribution)
+
+* Modified the jump back/forward function: the video seeking is now based on the current play rate (kdquine contribution)
+
+
 **7.8.2 2019-09-05**
 
 * added **Find events** and **Plot current observation** buttons on the toolbar
