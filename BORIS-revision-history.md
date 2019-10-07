@@ -1,4 +1,4 @@
-**7.8.4 2019-10-03**
+**7.8.4 2019-10-03** 
 
 * Added the **Behavior Binary Table** format for exporting the coded events (See Analysis > Behavior Binary Table)
 
