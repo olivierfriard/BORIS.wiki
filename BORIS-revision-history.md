@@ -1,3 +1,15 @@
+**7.9 RC1 2019-10-15**
+
+* Added compact format for time budget (See Preferences > Results) 
+
+* Added XLS, ODS, XLSX formats for saving results of **Advanced event filtering** function
+
+* Changed keys for play rate adjustment (Home, End and Backspace).
+
+* Fixed bug when the observation id contain done or many dots (.)
+
+
+
 **7.8.4 2019-10-03** 
 
 * Added the **Behavior Binary Table** format for exporting the coded events (See Analysis > Behavior Binary Table)
