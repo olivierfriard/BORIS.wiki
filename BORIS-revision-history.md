@@ -1,9 +1,9 @@
-**7.9 2019-10-25**
+**v. 7.9 2019-10-25**
 
 * Added an option to lock the dock widgets on the main window (Ethogram, Subjects and Events) (See Tools > Lock dockwidgets)
 
 
-**7.9 RC2 2019-10-24**
+**v. 7.9 RC2 2019-10-24**
 
 * Added time budget bar plot for durations and number of occurences of behaviors
 
@@ -11,7 +11,7 @@
 
 * Fixed bug in **Export events as Praat textgrids** function
 
-**7.9 RC1 2019-10-15**
+**v. 7.9 RC1 2019-10-15**
 
 * Added compact format for time budget (See Preferences > Results) 
 
@@ -23,7 +23,7 @@
 
 
 
-**7.8.4 2019-10-03** 
+**v. 7.8.4 2019-10-03** 
 
 * Added the **Behavior Binary Table** format for exporting the coded events (See Analysis > Behavior Binary Table)
 
@@ -34,7 +34,7 @@
 * Modified the jump back/forward function: the video seeking is now based on the current play rate (kdquine contribution)
 
 
-**7.8.2 2019-09-05**
+**v. 7.8.2 2019-09-05**
 
 * added **Find events** and **Plot current observation** buttons on the toolbar
 
@@ -1516,15 +1516,15 @@ Only for the frame-by-frame mode:
 
 * fixed bug when automatically closing an event (wrong time format type)
 
-**2014-05-15 v. 1.5**
+**v. 1.5 2014-05-15**
 
-**2014-05-08 v. 1.5 RC2**
+**v. 1.5 RC2 2014-05-08**
 
 * fixed bug in function that determine start and stop event (float -> decimal)
 * fixed bug in double-click subjects list function
 * fixed bug with time offset when observation was reopened
 
-**2014-05-05 v. 1.5 RC1**
+**v. 1.5 RC1 2014-05-05**
 
 * added independent variables to project
 * added the possibility to filter in the observations list window
@@ -1543,24 +1543,24 @@ Only for the frame-by-frame mode:
 * fixed bug in "jump forward" and "jump backward" functions when more media enqueued
 * fixed bug when time offset was negative
 
-**2014-01-15 v. 1.23**
+**v. 1.23 2014-01-15**
 
 * VLC embedding Mac OS X problem: replaced set_agl by set_nsobject function
 * fixed buttons position in "exclusion matrix" window
 * added function to embed/detach the media player from main window (see preferences) for media player #1 and #2
 * added editing of observation when media is not found
 
-**2013-12-17 v. 1.23**
+**v. 1.23 2013-12-17**
 
 * added "Close project" function
 * added a label over the media player to show focal subject, current media time etc...
 
-**2013-12-16 v. 1.23**
+**v. 1.23 2013-12-16**
 
 * added sorting function for subjects and behaviors: sorting order can be arbitrary or alphabetical
 
 
-**2013-11-22 v. 1.22**
+**v. 1.22 2013-11-22**
 
 * modified the "Export events" function: 2 formats are now available:
   * Tabular format (events from current observation)
@@ -1568,7 +1568,7 @@ Only for the frame-by-frame mode:
 * fixed bug in Mac OS X version
 
 
-**2013-10-15 v. 1.21**
+**v. 1.21 2013-10-15**
 
 * added control of subject and code in event editing function:
 do not more return error if the code or subject in the edited event do not more exist in the list.
