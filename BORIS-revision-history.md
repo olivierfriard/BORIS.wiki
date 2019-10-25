@@ -1,3 +1,16 @@
+**7.9 2019-10-25**
+
+* Added an option to lock the dock widgets on the main window (Ethogram, Subjects and Events) (See Tools > Lock dockwidgets)
+
+
+**7.9 RC2 2019-10-24**
+
+* Added time budget bar plot for durations and number of occurences of behaviors
+
+* Added behaviors defined as point event to the **Advanced event filtering** function
+
+* Fixed bug in **Export events as Praat textgrids** function
+
 **7.9 RC1 2019-10-15**
 
 * Added compact format for time budget (See Preferences > Results) 
