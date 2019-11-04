@@ -1,6 +1,13 @@
+**v. 7.9.1 2019-11-04**
+
+* Improved the start and end time selection for analysis. Time can now be greater than 24h.
+
+* fixed bug in **Advanced event filtering** function (crash)
+
 **v. 7.9 2019-10-25**
 
-* Added an option to lock the dock widgets on the main window (Ethogram, Subjects and Events) (See Tools > Lock dockwidgets)
+* Added an option to lock the dock widgets on the main window (Ethogram, Subjects and Events)
+(See Tools > Lock dockwidgets)
 
 
 **v. 7.9 RC2 2019-10-24**
