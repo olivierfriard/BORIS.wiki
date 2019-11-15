@@ -1,3 +1,8 @@
+* future version *
+
+* Added point events to behavior binary table output
+
+
 **v. 7.9.3 2019-11-15**
 
 * Fixed bug in Preferences (program crash)
