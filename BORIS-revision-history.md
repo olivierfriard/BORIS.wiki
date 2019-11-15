@@ -1,3 +1,7 @@
+**v. 7.9.3 2019-11-15**
+
+* Fixed bug in Preferences (program crash)
+
 **v. 7.9.1 2019-11-04**
 
 * Improved the start and end time selection for analysis. Time can now be greater than 24h.
