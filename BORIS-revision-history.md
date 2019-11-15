@@ -1,4 +1,4 @@
-* future version *
+_*future version*_
 
 * Added point events to behavior binary table output
 
