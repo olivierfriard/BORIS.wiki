@@ -1,8 +1,11 @@
-_*future version*_
+**v. 7.9.4 2019-11-21**
 
-* Added point events to behavior binary table output
+* Added point events to **behavior binary table** output
 
-* Added new format for behavioral sequences export: unique sequence with subject name
+* Added new format for **behavioral sequences export**: unique sequence with subject name
+
+* Fixed bug #252 
+
 
 **v. 7.9.3 2019-11-15**
 
