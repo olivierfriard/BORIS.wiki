@@ -1,3 +1,11 @@
+**v. 7.9.6 2019-12-05**
+
+* Introduced the possibility to extract frames in memory instead of saving them in a temporary directory
+
+* Fixed the **File not found s_0_??? bug** on MacOS
+
+
+
 **v. 7.9.4 2019-11-21**
 
 * Added point events to **behavior binary table** output
