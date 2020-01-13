@@ -1,3 +1,7 @@
+**future version**
+
+* fixed bug when a video offset is set in frame-by-frame mode
+
 **v. 7.9.6 2019-12-05**
 
 * Introduced the possibility to extract frames in memory instead of saving them in a temporary directory
