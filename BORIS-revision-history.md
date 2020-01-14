@@ -1,6 +1,11 @@
-**future version**
+**v. 7.9.7 2020-01-14**
+
+* Added "No focal subject" in observations list (if necessary)
 
 * fixed bug when a video offset is set in frame-by-frame mode
+
+* fixed regression in geometric measurements function
+
 
 **v. 7.9.6 2019-12-05**
 
