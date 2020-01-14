@@ -2,6 +2,8 @@
 
 * Added "No focal subject" in observations list (if necessary)
 
+* Fixed the 2-frames bug (https://github.com/olivierfriard/BORIS/issues/169)
+
 * fixed bug when a video offset is set in frame-by-frame mode
 
 * fixed regression in geometric measurements function
