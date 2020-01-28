@@ -1,3 +1,9 @@
+**future version**
+
+* Fixed bug during sequence extraction: the file format is maintained in for the output
+
+
+
 **v. 7.9.7 2020-01-14**
 
 * Added "No focal subject" in observations list (if necessary)
