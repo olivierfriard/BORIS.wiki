@@ -1,6 +1,6 @@
 **future version**
 
-* Fixed bug during sequence extraction: the file format is maintained in for the output
+* Fixed bug during sequence extraction: the video file format is maintained in the output
 
 
 
