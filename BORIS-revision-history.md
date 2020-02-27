@@ -1,5 +1,7 @@
 **future version**
 
+* Improved the media file checking when creating a new observation.
+
 * Added a **Point** element on the **Geometric measurements** tool
 
 * Fixed bug during sequence extraction: the video file format is maintained in the output
