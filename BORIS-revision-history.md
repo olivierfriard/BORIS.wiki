@@ -1,5 +1,7 @@
 **future version**
 
+* Added a **Point** element on the **Geometric measurements** tool
+
 * Fixed bug during sequence extraction: the video file format is maintained in the output
 
 * Removed the splashscreen for MacOS: it can cover the first use dialog box
