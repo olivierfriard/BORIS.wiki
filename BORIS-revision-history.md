@@ -2,6 +2,8 @@
 
 * Fixed bug during sequence extraction: the video file format is maintained in the output
 
+* Removed the splashscreen for MacOS: it can cover the first use dialog box
+
 
 
 **v. 7.9.7 2020-01-14**
