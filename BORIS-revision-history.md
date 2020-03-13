@@ -1,4 +1,4 @@
-**future version**
+**v. 7.9.8 2020-03-13**
 
 * Improved the media file checking when creating a new observation.
 
@@ -6,7 +6,7 @@
 
 * Fixed bug during sequence extraction: the video file format is maintained in the output
 
-* Removed the splashscreen for MacOS: it can cover the first use dialog box
+* Removed the splashscreen for MacOS (in certain conditions it can cover the first use dialog box).
 
 
 
