@@ -1,8 +1,13 @@
 **future version**
 
-* fixed bug when an observation is closed after state events reparation (Thanks to Haaken Zhong Bungum)
-
 * added compressed format for project files (.boris.gz). The file dimension can be reduced up to 15 times
+
+* remove the project files that are not accessible from the Recent projects menu.
+
+
+* fixed bug in ffmpeg path
+
+* fixed bug when an observation is closed after state events reparation (Thanks to Haaken Zhong Bungum)
 
 
 
