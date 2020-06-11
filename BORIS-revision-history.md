@@ -1,3 +1,11 @@
+**future version**
+
+* fixed bug when an observation is closed after state events reparation (Thanks to Haaken Zhong Bungum)
+
+* added compressed format for project files (.boris.gz). The file dimension can be reduced up to 15 times
+
+
+
 **v. 7.9.8 2020-03-13**
 
 * Improved the media file checking when creating a new observation.
