@@ -1,4 +1,4 @@
-**future version**
+**v. 7.9.15 2020-07-10**
 
 * added compressed format for project files (.boris.gz). The file dimension can be reduced up to 15 times
 
@@ -9,6 +9,7 @@
 
 * fixed bug when an observation is closed after state events reparation (Thanks to Haaken Zhong Bungum)
 
+* fix bug when ethogram, subjects list or independant variables list are edited after sorting (Thanks to Jana Muschinski)
 
 
 **v. 7.9.8 2020-03-13**
