@@ -1,6 +1,6 @@
 **v. 7.9.16 2020-08-28**
 
-* code clening
+* code cleaning
 
 * improved error message
 
