@@ -1,5 +1,13 @@
 **v. 7.9.15 2020-07-10**
 
+
+* fixed bug #305
+
+* fixed bug #306
+
+
+**v. 7.9.15 2020-07-10**
+
 * added compressed format for project files (.boris.gz). The file dimension can be reduced up to 15 times
 
 * remove the project files that are not accessible from the Recent projects menu.
