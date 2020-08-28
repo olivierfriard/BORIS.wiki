@@ -1,5 +1,8 @@
-**v. 7.9.15 2020-07-10**
+**v. 7.9.16 2020-07-10**
 
+* code clening
+
+* improved error message
 
 * fixed bug #305
 
