@@ -1,3 +1,11 @@
+**v. 7.9.19 2020-09-08**
+
+* migrated python-intervals module to portion module
+
+* fixed missing modules previously imported by tablib: MarkupPy, openpyxl, odfpy, xlrd and xlwt
+
+
+
 **v. 7.9.16 2020-08-28**
 
 * code cleaning
