@@ -1,9 +1,10 @@
-__next version__
+**v. 7.9.21 2020-11-16**
 
 * added seconds to the date and time in Observation window
 
-* added option for using EPOCH time (seconds since 1/1/1970) when using current time
+* added option for using EPOCH time (seconds since 1/1/1970) when using current time (bug #333)
 
+* fixed bug #341
 
 **v. 7.9.19 2020-09-08**
 
