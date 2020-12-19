@@ -1,3 +1,9 @@
+__future version__
+
+* fixed bug #344
+* fixed bug #347 (bug was present only on Windows version)
+* fixed bug when the user tries to save the project on a protected directory
+
 **v. 7.9.21 2020-11-16**
 
 * added seconds to the date and time in Observation window
