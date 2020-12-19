@@ -1,4 +1,6 @@
-__future version__
+**v. 7.9.24 2020-12-18**
+
+* added more info in About... window
 
 * fixed bug #344
 * fixed bug #347 (bug was present only on Windows version)
