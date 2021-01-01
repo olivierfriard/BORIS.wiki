@@ -1,9 +1,10 @@
 **future version**
 
 * added synthetic time budget with time bin
-* The Observations list window remembers its last position and size
-* Added a new column to the Observations list (observation duration) that contains the duration of observation (difference between the last observed event and the first observed event)
-* The observations with unpaired events are displayed with red background in the observations list 
+* The **observations list** window remembers its last position and size
+* Added a new column to the **observations list** (observation duration) that contains the duration of observation (difference between the last observed event and the first observed event)
+* The observations with unpaired events are displayed with a light red background in the **observations list**
+* added exhaustivity percent to the **observations list**
 
 
 **v. 7.9.24 2020-12-18**
