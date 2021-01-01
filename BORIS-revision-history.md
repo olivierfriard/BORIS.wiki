@@ -1,3 +1,10 @@
+**future version**
+
+* added synthetic time budget with time bin
+* Observations list remembers its last position and size
+* The observations with unpaired events are displayed with red background in the observations list 
+
+
 **v. 7.9.24 2020-12-18**
 
 * added more info in About... window
