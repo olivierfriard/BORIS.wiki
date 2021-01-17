@@ -1,4 +1,4 @@
-**future version**
+**pre-release 7.10.2 2021-01-16**
 
 * added synthetic time budget with time bin
 * The **observations list** window remembers its last position and size
