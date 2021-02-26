@@ -1,3 +1,9 @@
+**next version**
+
+* fixed bug #367
+* fixed bug in project conversion function
+
+
 **7.10.2 2021-01-16**
 
 * added synthetic time budget with time bin
