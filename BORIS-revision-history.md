@@ -1,6 +1,7 @@
-**next version**
+**7.10.3 2021-04-28***
 
-* fixed bug #367
+* fixed bug #367 and #386
+
 * fixed bug in project conversion function
 
 
