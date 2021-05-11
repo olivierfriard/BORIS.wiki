@@ -1,3 +1,14 @@
+**7.10.5 2021-05-12**
+
+* increased max play rate to 30 (feature request #395)
+
+* fixed bug when observations list was opened and the project is empty (no observations)
+
+
+**7.10.4 2021-05-10**
+
+* fixed bug in Export behavior binary table function (#393)
+
 **7.10.3 2021-04-28***
 
 * fixed bug #367 and #386
