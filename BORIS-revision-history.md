@@ -1,3 +1,8 @@
+**7.10.7 2021-07-12**
+
+* enhanced the video duration detection
+* code cleaning
+
 **7.10.5 2021-05-12**
 
 * increased max play rate to 30 (feature request #395)
