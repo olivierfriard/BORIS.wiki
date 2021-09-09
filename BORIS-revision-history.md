@@ -1552,29 +1552,29 @@ Only for the frame-by-frame mode:
 * added options to include/exclude modifiers from subtitles
 
 
-**2014-11-21 v. 2.0 RC2**
+**v. 2.0 RC2 2014-11-21**
 
 * fixed bug in deleting subject function when subject empty
 
-**2014-11-18 v. 2.0 RC1 (replace v. 1.7)**
+**v. 2.0 RC1 (replace v. 1.7) 2014-11-18**
 
 * added frame-by-frame mode (require the ffmpeg multimedia framework https://www.ffmpeg.org )
 
-**2014-09-12 v. 1.7 RC2**
+**v. 1.7 RC2 2014-09-12**
 
 * fixed a bug after edit event trigger (events are no more editable in events table)
 
-**2014-09-12 v. 1.62**
+**v. 1.62 2014-09-12**
 
 * fixed a bug after edit event trigger (events are no more editable in events table)
 
-**2014-09-04 v. 1.7 RC1**
+**v. 1.7 RC1 2014-09-04**
 
 * added "Normal speed" button to toolbar (set play rate to 1)
 * added a playback speed step value option to customize the play rate changing
 * added "Snapshot" button to toolbar. The snapshot is saved on the media file path in PNG format.
 
-**2014-09-03 v. 1.7 RC1**
+**v. 1.7 RC1 2014-09-03**
 
 * revert migration to python 2.7 due to PyInstaller incompatibility
 
