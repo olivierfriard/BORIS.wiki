@@ -1,3 +1,8 @@
+**7.11.1 2021-09-09**
+
+* The geometric measurements were improved: all coordinates, distances and area are now referred to the original video resolution.
+
+
 **7.10.7 2021-07-12**
 
 * enhanced the video duration detection
