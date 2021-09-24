@@ -1,3 +1,8 @@
+**7.12.2 2021-09-20*
+
+* Improved the coding pad: color mode (by behaviors or behavioral categories), buttons color and font size can be customized. See Preferences > Plot color
+
+
 **7.11.1 2021-09-09**
 
 * The geometric measurements were improved: all coordinates, distances and area are now referred to the original video resolution.
