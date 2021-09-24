@@ -1,4 +1,4 @@
-**7.12.2 2021-09-20*
+**7.12.2 2021-09-20**
 
 * Improved the coding pad: color mode (by behaviors or behavioral categories), buttons color and font size can be customized. See Preferences > Plot color
 
