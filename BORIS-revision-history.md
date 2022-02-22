@@ -1,6 +1,6 @@
 **7.13 2022-02-22**
 
-* added modifiers to the **export ethogram** function
+* added modifiers to the **export ethogram** function (request #448)
 
 * code cleaning
 
