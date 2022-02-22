@@ -1,3 +1,10 @@
+**7.13 2022-02-22**
+
+* added modifiers to the **export ethogram** function
+
+* code cleaning
+
+
 **7.12.2 2021-09-20**
 
 * Improved the coding pad: color mode (by behaviors or behavioral categories), buttons color and font size can be customized. See Preferences > Plot color
