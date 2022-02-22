@@ -1,4 +1,4 @@
-*7.13 2022-02-22*
+*7.13 2022-02-22 (not released)*
 
 * added modifiers to the **export ethogram** function (request #448)
 
