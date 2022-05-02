@@ -1,4 +1,4 @@
-**7.13.2 2022-05-02 NOT YET RELEASED**
+**7.13.3 2022-05-02**
 
 * improved error reporting system
 
