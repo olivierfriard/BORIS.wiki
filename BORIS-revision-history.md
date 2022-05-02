@@ -1,6 +1,6 @@
 **7.13.3 2022-05-02**
 
-* improved error reporting system
+* improved error reporting system: the boris_error.log is no more cancelled when BORIS is restarted
 
 * fixed bug #483
 
