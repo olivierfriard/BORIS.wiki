@@ -1,3 +1,10 @@
+**7.13.1 2022-05-02 NOT YET RELEASED**
+
+* improved error reporting system
+
+* fixed bug #483
+
+
 **7.13 2022-02-22**
 
 * added modifiers to the **export ethogram** function (request #448)
