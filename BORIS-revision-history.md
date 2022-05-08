@@ -1,3 +1,12 @@
+**7.13.4 2022-05-08**
+
+* fixed regression introduced in v. 7.13.3 (bug #485 and #486)
+
+* some modifications for running with Python 3.10
+
+
+
+
 **7.13.3 2022-05-02**
 
 * improved error reporting system: the boris_error.log is no more cancelled when BORIS is restarted
