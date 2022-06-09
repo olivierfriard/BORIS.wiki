@@ -1,4 +1,8 @@
-**v. 8.5 NOT RELEASED**
+**v. 8.6.1**
+
+* fixed bug #468
+
+**v. 8.5**
 
 * introduced an Undo function for events coding (25 levels)
 
