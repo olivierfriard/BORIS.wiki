@@ -1,3 +1,14 @@
+**v. 8.6.2 NOT RELEASED**
+
+* implemented #502 The 'Delete all events' option is now only in the **Observations** menu.
+
+* Improved the Undo function. A menu option was added in the **Observations** menu.
+
+* Fixed the time for automatically closing an excluded event (again at -0.001 s)
+
+* Fixed bug #503
+
+
 **v. 8.6.1**
 
 * fixed bug #468
