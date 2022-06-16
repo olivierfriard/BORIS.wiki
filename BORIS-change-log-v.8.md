@@ -6,7 +6,9 @@
 
 * Fixed the time for automatically closing an excluded event (again at -0.001 s)
 
-* Fixed bug #503
+* Fixed bugs #500 and #503
+
+* Fixed bug when double-click on the Modifiers cell during editing project
 
 
 **v. 8.6.1**
