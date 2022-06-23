@@ -3,6 +3,12 @@
 * fixed bug #507
 
 
+**7.13.6**
+
+* fixed bug #493
+
+
+
 **7.13.5 2022-05-12**
 
 * minor changes
