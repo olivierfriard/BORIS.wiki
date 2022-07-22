@@ -1,8 +1,10 @@
 **v. 8.6.2 NOT RELEASED**
 
-* implemented #502 The 'Delete all events' option is now only in the **Observations** menu.
+* implemented feature request #502 The 'Delete all events' option is now only in the **Observations** menu.
 
 * Improved the Undo function. A menu option was added in the **Observations** menu.
+
+* Added a star to project name (or project file name) when the project was modified and not saved.
 
 * Fixed the time for automatically closing an excluded event (again at -0.001 s)
 
