@@ -1,6 +1,6 @@
 **v. 8.6.3 NOT RELEASED**
 
-* Added a star to project name (or project file name) when the project was modified and not saved.
+* Added a star to project name (or project file name) in the window title when the project was modified and not saved.
 
 **v. 8.6.2 2022-06-16**
 
