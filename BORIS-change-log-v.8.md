@@ -2,6 +2,8 @@
 
 * Added a star to project name (or project file name) in the window title when the project was modified and not saved.
 
+* Fixed bug #517
+
 **v. 8.6.2 2022-06-16**
 
 * implemented feature request #502 The 'Delete all events' option is now only in the **Observations** menu.
