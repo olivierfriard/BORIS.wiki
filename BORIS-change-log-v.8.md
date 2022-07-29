@@ -1,4 +1,4 @@
-**v. 8.6.3 NOT RELEASED**
+**v. 8.6.3 2022-07-29**
 
 * Added a star to project name (or project file name) in the window title when the project was modified and not saved.
 
