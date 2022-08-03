@@ -1,3 +1,8 @@
+**v. 8.6.6 NOT RELEASED**
+
+* improved the "Export aggregated events" output
+
+
 **v. 8.6.5 2022-08-01**
 
 * fixed bug #519
