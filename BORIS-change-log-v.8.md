@@ -1,6 +1,6 @@
 **v. 8.6.6 NOT RELEASED**
 
-* improved the "Export aggregated events" output
+* improved the "Export aggregated events" output: a column with the observation type was added
 
 
 **v. 8.6.5 2022-08-01**
