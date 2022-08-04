@@ -1,6 +1,13 @@
 **v. 8.6.6 NOT RELEASED**
 
-* improved the "Export aggregated events" output: a column with the observation type was added
+* Added function for coding from a directory containing pictures (See New observation > Observation from pictures)
+
+* modified the "Export aggregated events" output
+    * added an observation type column
+    * added image index and image file path columns
+
+* added check pictures directory to the "Check project integrity" function
+
 
 
 **v. 8.6.5 2022-08-01**
