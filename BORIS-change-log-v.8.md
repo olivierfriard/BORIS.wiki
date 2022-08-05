@@ -10,6 +10,7 @@
 
 * Added option for setting the media file name (without path) as observation id
 
+* Added option for setting the picture directory name (without path) as observation id
 
 
 **v. 8.6.5 2022-08-01**
