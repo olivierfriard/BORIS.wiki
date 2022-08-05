@@ -8,6 +8,8 @@
 
 * added check pictures directory to the "Check project integrity" function
 
+* Added option for setting the media file name (without path) as observation id
+
 
 
 **v. 8.6.5 2022-08-01**
