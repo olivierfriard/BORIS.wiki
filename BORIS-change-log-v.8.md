@@ -2,17 +2,17 @@
 
 * Added function for coding from a directory containing pictures (See New observation > Observation from pictures)
 
-* modified the "Export aggregated events" output
+* modified the **Export aggregated events** output
     * added an observation type column
     * added image index and image file path columns
 
-* added check pictures directory to the "Check project integrity" function
+* added check pictures directory to the **Check project integrity** function
 
 * Added option for setting the media file name (without path) as observation id
 
 * Added option for setting the picture directory name (without path) as observation id
 
-* Added synthetic time budget visualization and option for saving results
+* Added **synthetic time budget** and **synthetic time budget by time bin** visualization and option for saving results
 
 **v. 8.6.5 2022-08-01**
 
