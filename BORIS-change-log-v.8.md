@@ -12,6 +12,7 @@
 
 * Added option for setting the picture directory name (without path) as observation id
 
+* Added synthetic time budget visualization and option for saving results
 
 **v. 8.6.5 2022-08-01**
 
