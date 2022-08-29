@@ -14,6 +14,8 @@
 
 * Added **synthetic time budget** and **synthetic time budget by time bin** visualization and option for saving results
 
+* Fixed bugs in **Geometric measurements** function
+
 **v. 8.6.5 2022-08-01**
 
 * fixed bug #519
