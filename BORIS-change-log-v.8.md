@@ -1,4 +1,4 @@
-**v. 8.6.6 NOT RELEASED**
+**v. 8.6.7 NOT RELEASED**
 
 * Added function for coding from a directory containing pictures (See New observation > Observation from pictures)
 
@@ -14,7 +14,9 @@
 
 * Added **synthetic time budget** and **synthetic time budget by time bin** visualization and option for saving results
 
-* Fixed bugs in **Geometric measurements** function
+* Fixed various bugs in **Geometric measurements** function
+
+* fixed bug #527
 
 **v. 8.6.5 2022-08-01**
 
