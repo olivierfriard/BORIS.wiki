@@ -1,4 +1,11 @@
-**v. 8.6.7 NOT RELEASED**
+**v. 8.7 NOT RELEASED**
+
+* Added point events to the Praat TextGrid output (as TextTier)
+
+
+
+
+**v. 8.6.8 2022-08-29**
 
 * Added function for coding from a directory containing pictures (See New observation > Observation from pictures)
 
