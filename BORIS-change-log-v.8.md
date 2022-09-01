@@ -2,6 +2,8 @@
 
 * Added point events to the Praat TextGrid output (as TextTier)
 
+* Added color selector for the geometric measurement marks
+
 
 
 
