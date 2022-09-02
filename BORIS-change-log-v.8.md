@@ -4,6 +4,7 @@
 
 * Added color selector for the geometric measurement marks
 
+* fix bug #523
 
 
 
