@@ -1,10 +1,14 @@
 **v. 8.7 2022-09-02**
 
-* Added point events to the Praat TextGrid output (as TextTier)
+* Added point events to the Praat TextGrid export format (as TextTier)
 
 * Added color selector for the geometric measurement marks
 
 * Added coded time by subject by observation in the aggregated events export format
+
+* Added Pandas dataframe (pickle) output to aggregated events export function
+
+* Added R dataframe (readRDS) output to aggregated events export function
 
 * fix bug #523
 
