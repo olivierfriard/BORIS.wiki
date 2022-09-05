@@ -4,7 +4,7 @@
 
 * Added color selector for the geometric measurement marks
 
-* Added coded time by subject by observation in the aggregated events export format
+* Added total coded duration by subject by observation in the aggregated events export format
 
 * Added Pandas dataframe (pickle) output to aggregated events export function
 
