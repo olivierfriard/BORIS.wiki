@@ -1,3 +1,8 @@
+**v. 8.7.1 2022-09-06**
+
+* Added "Import ethogram from spreadsheet file (Microsoft-Excel XLSX or Open Document ODS)" function.
+
+
 **v. 8.7 2022-09-02**
 
 * Added point events to the Praat TextGrid export format (as TextTier)
