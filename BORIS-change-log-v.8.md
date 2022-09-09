@@ -1,6 +1,10 @@
-**v. 8.7.1 2022-09-06**
+**v. 8.8 2022-09-09**
 
 * Added "Import ethogram from spreadsheet file (Microsoft-Excel XLSX or Open Document ODS)" function.
+
+* Added BORIS project to the Export ethogram function outputs
+
+* Fixed current observed behaviors after event editing 
 
 
 **v. 8.7 2022-09-02**
