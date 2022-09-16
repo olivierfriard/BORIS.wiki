@@ -1,3 +1,13 @@
+**v. 8.8.1 2022-09-16**
+
+* added 2 checks for independent variables in **Check project integrity** function
+
+* improved the **Import ethogram from spreadsheet** function
+
+* fixed bug #535
+
+
+
 **v. 8.8 2022-09-09**
 
 * Added "Import ethogram from spreadsheet file (Microsoft-Excel XLSX or Open Document ODS)" function.
