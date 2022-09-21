@@ -1,3 +1,13 @@
+**v. 8.9 2022-09-21**
+
+* added a **Set media and images dir paths relative to the project directory** function
+
+* Moved the **Remove media file paths** menu option to **Media files / Images directories**
+
+* fix bug in **Save as function**: the window title is now updated
+
+
+
 **v. 8.8.1 2022-09-16**
 
 * added 2 checks for independent variables in **Check project integrity** function
