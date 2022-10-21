@@ -1,12 +1,12 @@
 **v. 8.9 2022-09-21**
 
-* moved **Remove medial file and images dir path** to **Set media and images dir paths relative to the project directory** function
+* moved **Remove media file and images dir path** to **Set media and images dir paths relative to the project directory** function
 
 * Moved the **Remove media file paths** menu option to **Media files / Images directories**
 
 * Add "Set data path relative to project dir** function
 
-* fix bug in **Save as function**: the window title is now updated
+* fix bug in **Save as** function: the window title is now updated
 
 
 
