@@ -1,10 +1,12 @@
 **v. 8.9 2022-09-21**
 
-* moved **Remove media file and images dir path** to **Set media and images dir paths relative to the project directory** function
+* Renamed **File** menu in **Project** menu
 
-* Moved the **Remove media file paths** menu option to **Media files / Images directories**
+* moved **Remove media file and images dir path** menu option in **Projects / External files** menu option
 
-* Add "Set data path relative to project dir** function
+* moved **Remove data files path** menu option in **Projects / External files** menu option
+
+* Add "Set paths relative to project dir** menu option (for media files, images dir and data files)
 
 * fix bug in **Save as** function: the window title is now updated
 
