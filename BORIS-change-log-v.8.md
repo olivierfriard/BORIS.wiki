@@ -8,10 +8,11 @@
 
 * Add "Set paths relative to project dir** menu option (for media files, images dir and data files)
 
-* fix bug in **Save as** function: the window title is now updated
+* fixed bug in **Save as** function: the window title is now updated
 
-* fix bug #542
+* fixed bug #542
 
+* fixed bug #548
 
 
 **v. 8.8.1 2022-09-16**
