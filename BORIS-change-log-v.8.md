@@ -1,4 +1,14 @@
-**v. 8.9 NOT RELEASED**
+** next version **
+
+* Implemented a parameter for video hardware decoding (see Preferences)
+
+* Improved the **Time budget** and **Synthetic time budget** outputs
+
+* Added the possibility to use the v.2 of libmpv API
+
+
+
+**v. 8.9 2022-10-25**
 
 * Renamed **File** menu in **Project** menu
 
