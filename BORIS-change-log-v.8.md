@@ -1,4 +1,4 @@
-** next version **
+**future version**
 
 * Implemented a parameter for video hardware decoding (see Preferences)
 
@@ -6,6 +6,7 @@
 
 * Added the possibility to use the v.2 of libmpv API
 
+* Added Pandas dataframe and RDS formats for saving the Time budget analysis
 
 
 **v. 8.9 2022-10-25**
