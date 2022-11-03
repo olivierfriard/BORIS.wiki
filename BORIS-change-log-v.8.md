@@ -1,10 +1,10 @@
 **future version**
 
-* Implemented a parameter for video hardware decoding (see Preferences)
+* Implemented a parameter for **video hardware decoding** (see Preferences)
 
 * Improved the **Time budget** and **Synthetic time budget** outputs
 
-* Added the possibility to use the v.2 of libmpv API
+* Added the possibility to use the **v.2 of libmpv API**
 
 * Added Pandas data frame format to **Time budget** analysis output
 
