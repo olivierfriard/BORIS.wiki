@@ -6,7 +6,11 @@
 
 * Added the possibility to use the v.2 of libmpv API
 
-* Added Pandas dataframe and RDS formats for saving the Time budget analysis
+* Added Pandas data frame format to **Time budget** analysis output
+
+* Added RDS format to **Time budget** analysis output (see https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/readRDS)
+
+* Improved the **Media file information** function
 
 
 **v. 8.9 2022-10-25**
