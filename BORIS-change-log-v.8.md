@@ -1,4 +1,4 @@
-**future version**
+**future version 8.9.2 (NOT released only on PyPI for now)**
 
 * Implemented a parameter for **video hardware decoding** (see Preferences)
 
@@ -10,7 +10,9 @@
 
 * Added RDS format to **Time budget** analysis output (see https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/readRDS)
 
-* Improved the **Media file information** function
+* Improved the **Media file information** function: non-ascii characters in metadata are now recognized
+
+* Improved the **Export events / tabular format** output
 
 
 **v. 8.9 2022-10-25**
