@@ -1,3 +1,8 @@
+**future version 8.9.3**
+
+* fixed bug in time budget when independent variables without value
+
+
 **future version 8.9.2 (NOT released only on PyPI for now)**
 
 * Implemented a parameter for **video hardware decoding** (see Preferences)
