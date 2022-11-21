@@ -1,4 +1,8 @@
-**future version 8.9.3**
+**v. 8.9.4 2022-11-21**
+
+* improved the output from export tabular events function.
+
+* improved the time interval selection for analysis (time budget, export events ...). The default time interval corresponds now to the coded events
 
 * fixed bug in time budget when independent variables without value
 
