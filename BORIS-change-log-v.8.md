@@ -1,3 +1,7 @@
+**v. 8.9.5 2022-11-29**
+
+* fixed size of **New observation window** for small screens (height < 800 px)
+
 **v. 8.9.4 2022-11-21**
 
 * improved the output from export tabular events function.
