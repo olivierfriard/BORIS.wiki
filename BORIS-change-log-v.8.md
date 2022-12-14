@@ -1,3 +1,14 @@
+**v. 8.9.9 2022-12-13**
+
+* fixed problem with mpv v.2 on Windows
+
+* fixed bug in export sequences function when time offset was used
+
+* fixed bug in **export events as TextGrid** function when no focal subject was selected
+
+* improved **export events as TextGrid** function
+
+
 **v. 8.9.5 2022-11-29**
 
 * fixed size of **New observation window** for small screens (height < 800 px)
