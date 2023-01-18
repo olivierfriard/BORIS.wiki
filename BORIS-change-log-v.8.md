@@ -1,3 +1,17 @@
+**v. 8.9.12 2023-01-18**
+
+* fixed bug #560
+
+* Added a merge media files function (see Tools > Media file > Merge media files)
+
+* improved creation of new observation: added check for media file enqueued with more than one player
+
+
+**v. 8.9.11 2023-01-13**
+
+* improved the aggregated events export format: added column with the media file and media durations
+
+
 **v. 8.9.9 2022-12-13**
 
 * fixed problem with mpv v.2 on Windows
