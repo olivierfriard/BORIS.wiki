@@ -1,3 +1,9 @@
+**v. 8.9.13 2023-01-19**
+
+* added choice for bitmap format in **Extract frames** function
+
+* fixed bug in file name in **Extract sequences** function
+
 **v. 8.9.12 2023-01-18**
 
 * fixed bug #560
