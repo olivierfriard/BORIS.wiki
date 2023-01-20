@@ -1,6 +1,5 @@
 **future version**
 
-* logo changed
 
 * added function for exporting the project as a pickle file: see https://realpython.com/python-pickle-module/ for details
 
