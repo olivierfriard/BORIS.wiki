@@ -1,4 +1,13 @@
+**future version**
+
+* logo changed
+
+* added function for exporting the project as a pickle file: see https://realpython.com/python-pickle-module/ for details
+
+
 **v. 8.9.13 2023-01-19**
+
+* changed the BORIS logo (v. 3)
 
 * added choice for bitmap format in **Extract frames** function
 
