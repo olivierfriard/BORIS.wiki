@@ -1,5 +1,4 @@
-**future version**
-
+**v. 8.9.14 2023-01-20**
 
 * added function for exporting the project as a pickle file: see https://realpython.com/python-pickle-module/ for details
 
