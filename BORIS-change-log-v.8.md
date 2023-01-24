@@ -2,6 +2,12 @@
 
 * added function for exporting the project as a pickle file: see https://realpython.com/python-pickle-module/ for details
 
+* improved real time events plot: plot is updated after events are edited/deleted/pasted
+
+* improved observations list window for large number of observations
+
+* added exhaustivity for observation from pictures
+
 
 **v. 8.9.13 2023-01-19**
 
