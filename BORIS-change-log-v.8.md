@@ -1,3 +1,23 @@
+**v. 8.9.19 2023-02-08**
+
+* improved media file info
+
+* fixed bug during editing event of a pictures observation in view mode
+
+**v. 8.9.18 2023-02-07**
+
+* fixed bug #566
+
+* fixed bug #567
+
+
+**v. 8.9.16 2023-01-31**
+
+* added an Option for selecting the indentation mode of the BORIS project file (JSON). See Project > Preferences
+
+* fixed bug in Media file name in aggregated events output
+
+
 **v. 8.9.14 2023-01-20**
 
 * added function for exporting the project as a pickle file: see https://realpython.com/python-pickle-module/ for details
