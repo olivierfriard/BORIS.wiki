@@ -1,6 +1,6 @@
 **v. 8.11.1 2023-02-23**
 
-* fixed bug for observations from audio
+* fixed bug in observations from audio
 
 **v. 8.11 2023-02-23**
 
