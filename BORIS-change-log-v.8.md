@@ -1,3 +1,16 @@
+**v. 8.11 2023-02-23**
+
+* added a frame index column in events table for media observation
+
+* added a **Configure column** option for the events table in order to show/hide columns. Right-click on the horizontal header
+
+* fixed bug #578
+
+* fixed bug #577
+
+* some minor improvements
+
+
 **v. 8.9.19 2023-02-08**
 
 * improved media file info
