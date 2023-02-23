@@ -2,6 +2,8 @@
 
 * fixed bug in observations from audio
 
+* embedded ffprobe utility in Windows versions
+
 **v. 8.11 2023-02-23**
 
 * added a frame index column in events table for media observation
@@ -17,7 +19,7 @@
 
 **v. 8.9.19 2023-02-08**
 
-* improved media file info
+* improved media file info (ffprobe utility is used if found in same directory than ffmpeg)
 
 * fixed bug during editing event of a pictures observation in view mode
 
