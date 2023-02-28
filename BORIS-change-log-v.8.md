@@ -1,8 +1,14 @@
+**v. 8.11.2 2023-02-28**
+
+* fixed bug #582
+
+* fixed bug #583
+
 **v. 8.11.1 2023-02-23**
 
 * fixed bug in observations from audio
 
-* embedded ffprobe utility in Windows versions
+* embedded ffprobe utility (from FFmpeg framework) in Windows versions
 
 **v. 8.11 2023-02-23**
 
