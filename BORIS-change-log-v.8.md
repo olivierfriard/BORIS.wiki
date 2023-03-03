@@ -1,3 +1,9 @@
+**v. 8.11.3 2023-03-03**
+
+* fixed bug #589
+
+* fixed end time in needleman-wunsch function (https://github.com/olivierfriard/BORIS/pull/580)
+
 **v. 8.11.2 2023-02-28**
 
 * fixed bug #582
