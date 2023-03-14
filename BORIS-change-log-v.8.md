@@ -1,3 +1,9 @@
+**v. 8.12.2 2023-03-14**
+
+* fixed bug #557
+
+* fixed bug in displayed video rotation function
+
 **v. 8.12 2023-03-10**
 
 * implemented rotation of displayed video (See Playback > Rotation)
