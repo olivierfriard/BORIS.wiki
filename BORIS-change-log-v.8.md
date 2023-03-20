@@ -1,3 +1,11 @@
+**v. 8.14 2023-03-20**
+
+* introduced color choice for behavior. The color will be used for plots
+
+* added geometric measurements for observations from pictures
+
+* fixed bug in geometric measurements (misplaced coordinates when the player was resized)
+
 **v. 8.12.2 2023-03-14**
 
 * fixed bug #557
