@@ -1,3 +1,10 @@
+**v. 8.15 2023-03-21**
+
+* improved the format of geometric measurement results. Results can now be saved in TSV, CSV, XLSX, ODS, HTML, Pandas dataframe (pickle) and R (RDS file).
+
+* Added an option for deinterlacing video (See the Playback menu)
+
+
 **v. 8.14 2023-03-20**
 
 
