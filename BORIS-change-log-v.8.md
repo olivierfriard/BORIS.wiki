@@ -1,3 +1,9 @@
+**v. 8.16 2023-03-23**
+
+* Added behavioral categories custom colors
+
+* fixed bug #599
+
 **v. 8.15 2023-03-21**
 
 * improved the format of geometric measurement results. Results can now be saved in TSV, CSV, XLSX, ODS, HTML, Pandas dataframe (pickle) and R (RDS file).
