@@ -1,3 +1,15 @@
+**v. 8.16.5 2023-04-17**
+
+* Fixed bug in About dialog
+
+**v. 8.16.4 2023-04-17**
+
+* fixed bug #604
+
+**v. 8.16.3 2023-03-30**
+
+* Improved error dialog with system info
+
 **v. 8.16 2023-03-23**
 
 * Added behavioral categories custom colors
