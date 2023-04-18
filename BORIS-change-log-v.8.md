@@ -1,3 +1,7 @@
+**v. 8.16.6 2023-04-18**
+
+* 2 issues fixed in synthetic time budget (CSV and XLSX format)
+
 **v. 8.16.5 2023-04-17**
 
 * Fixed bug in About dialog
