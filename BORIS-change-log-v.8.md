@@ -1,3 +1,20 @@
+v. 8.17 2023-04-19
+
+* improved the Zoom function
+
+Now it is possible to:
+zoom in with `CTRL` + `+`
+zoom out with `CTRL` + `-`
+set no zoom with `CTRL` + `0` or by clicking the mouse right button on the video
+
+and move (pan) the picture in video using:
+`CTRL` + `LEFT ARROW`, `CTRL` + `RIGHT ARROW`, `CTRL` + `UP ARROW` and `CTRL` + `DOWN ARROW`, 
+
+If you have an observation with many video player you will have to select the player with a left-click before.
+
+
+
+
 **v. 8.16.6 2023-04-18**
 
 * 2 issues fixed in synthetic time budget (CSV and XLSX format)
