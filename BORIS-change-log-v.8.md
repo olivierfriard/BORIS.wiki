@@ -3,14 +3,17 @@ v. 8.17 2023-04-19
 * improved the Zoom function
 
 Now it is possible to:
-zoom in with `CTRL` + `+`
-zoom out with `CTRL` + `-`
-set no zoom with `CTRL` + `0` or by clicking the mouse right button on the video
+* zoom in with `CTRL` + `+`
+* zoom out with `CTRL` + `-`
+* set no zoom with `CTRL` + `0` (or by clicking the mouse right button on the video)
 
-and move (pan) the picture in video using:
-`CTRL` + `LEFT ARROW`, `CTRL` + `RIGHT ARROW`, `CTRL` + `UP ARROW` and `CTRL` + `DOWN ARROW`, 
+and move (pan) the picture in the video using the following key combinations:
+* `CTRL` + `LEFT ARROW`
+* `CTRL` + `RIGHT ARROW`
+* `CTRL` + `UP ARROW`
+* `CTRL` + `DOWN ARROW`, 
 
-If you have an observation with many video player you will have to select the player with a left-click before.
+If you have an observation with many video players you must select the player you want to zoom/pan with a left-click before.
 
 
 
