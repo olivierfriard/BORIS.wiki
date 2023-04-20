@@ -2,6 +2,7 @@ _Future version_
 
 * media added from a directory are now sorted
 
+* re-encode/resize tool expresses the bitrate in Mb
 
 v. 8.17 2023-04-19
 
