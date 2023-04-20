@@ -1,3 +1,8 @@
+_Future version_
+
+* media added from a directory are now sorted
+
+
 v. 8.17 2023-04-19
 
 * improved the Zoom function
