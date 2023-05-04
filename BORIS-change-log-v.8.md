@@ -1,10 +1,18 @@
-_Future version_
+**v 8.18.1 2023-05-04**
 
 * media added from a directory are now sorted
 
 * re-encode/resize tool expresses the bitrate in Mb
 
-v. 8.17 2023-04-19
+* Implemented scan-sampling for observation from media
+
+* Implemented check of timestamps in the check project integrity function (must be between -2**31-1 and 2**31-1)
+
+* fixed bug #616
+
+
+
+**v. 8.17 2023-04-19**
 
 * improved the Zoom function
 
