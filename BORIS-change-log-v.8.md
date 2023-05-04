@@ -6,7 +6,7 @@
 
 * Implemented scan-sampling for observation from media
 
-* Implemented check of timestamps in the check project integrity function (must be between -2**31-1 and 2**31-1)
+* Implemented check of timestamps in the check project integrity function (must be between -2^31-1 and 2^31-1)
 
 * fixed bug #616
 
