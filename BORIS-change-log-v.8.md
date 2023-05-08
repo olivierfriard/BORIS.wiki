@@ -1,4 +1,9 @@
-**v 8.18.1 2023-05-04**
+**v. 8.19 NOT YET RELEASED**
+
+* fixed bug #614 
+
+
+**v 8.18.1 NOT RELEASED**
 
 * media added from a directory are now sorted
 
