@@ -1,3 +1,13 @@
+**v. 8.19.1 2023-05-10**
+
+* Re-introduced the option for stopping the ongoing state events between media and at the end of observation
+
+* Edit selected events function: added possibility to set all subjects to **No focal subject**
+
+* Fixed bug in media navigation after double-clicking in the Events table
+
+
+
 **v. 8.19 NOT YET RELEASED**
 
 * fixed bug #614 
