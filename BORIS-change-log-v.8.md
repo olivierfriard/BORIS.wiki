@@ -1,3 +1,13 @@
+**v. 8.20 2023-06-01**
+
+* The geometric measurements function was improved: the frames with measurements can be saved as JPG images and the Polyline object has replaced the Distance object.
+
+
+**v. 8.19.4 2023-05-29**
+
+* bug #623 fixed
+
+
 **v. 8.19.1 2023-05-10**
 
 * Re-introduced the option for stopping the ongoing state events between media and at the end of observation
