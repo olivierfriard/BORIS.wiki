@@ -1,3 +1,7 @@
+**v. 8.20.2 2023-06-02**
+
+* Added geometric improvements to observation from pictures
+
 **v. 8.20 2023-06-01**
 
 * The geometric measurements function was improved: the frames with measurements can be saved as JPG images and the Polyline object has replaced the Distance object.
