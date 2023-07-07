@@ -1,3 +1,7 @@
+**v. 8.20.4 2023-07-02*
+
+* Fixed crash during saving project when no space left on device
+
 **v. 8.20.2 2023-06-02**
 
 * Added geometric improvements to observation from pictures
