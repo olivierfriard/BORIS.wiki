@@ -1,4 +1,16 @@
-**v. 8.20.4 2023-07-02*
+**v. 8.20.7 2023-09-05**
+
+* fixed bug #647
+
+**v. 8.20.6 2023-09-01**
+
+* fixed bug #640
+
+
+**v. 8.20.5 2023-09-01**
+
+
+**v. 8.20.4 2023-07-02**
 
 * Fixed crash during saving project when no space left on device
 
