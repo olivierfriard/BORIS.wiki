@@ -1,3 +1,13 @@
+**v. 8.21.4 2023-09-12**
+
+* fixed #650 and #621
+
+
+**v. 8.21.3 2023-09-07**
+
+* Added option for creating media observations from a directory of media files
+
+
 **v. 8.20.7 2023-09-05**
 
 * fixed bug #647
