@@ -1,3 +1,7 @@
+**v. 8.21.10 2023-11-04**
+
+* fix bugs #675 and #676
+
 **v. 8.21.9 2023-11-03**
 
 * fixed error importing ethogram from CSV/TSV (bug #678)
