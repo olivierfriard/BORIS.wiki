@@ -1,3 +1,11 @@
+**v.8.22.4 only on https://github.com/olivierfriard/BORIS/releases/tag/v8.22.4**
+
+* in geometric measurements the media or image directory path is absolute or relative 
+
+* fixed bug on copy/paste events
+
+* frame index can not be longer edited with **Add event** and **Edit event** functions. The new frame index is extracted from the video.
+
 **v. 8.21.10 2023-11-04**
 
 * fix bugs #675 and #676
