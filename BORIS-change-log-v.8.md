@@ -1,3 +1,16 @@
+**v.8.22.6 2023-11-26**
+
+* added check for behaviors and subjects in the find/replace dialog
+
+* Frame indexes are now set automatically after **edit event**, **shift time** and **Add new event** functions.
+
+* Events table was optimized
+
+Regression:
+
+* it is not possible for now to customize the columns in the events table
+
+
 **v.8.22.4 only on https://github.com/olivierfriard/BORIS/releases/tag/v8.22.4**
 
 * in geometric measurements the media or image directory path is absolute or relative 
