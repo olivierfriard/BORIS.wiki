@@ -1,3 +1,11 @@
+**v.8.22.15 2024-01-08**
+
+* Improved the time widget: time can now be a date-time (yyyy-mm-dd hh:mm:ss.zzz). For observation longer than 1 week the time will be stored as Unix epoch.
+
+* Fixed issue on time budget by behavioral category when category contains a point event behavior.
+
+* Fixed issues #693 and #698
+
 **v.8.22.6 2023-11-26**
 
 * added check for behaviors and subjects in the find/replace dialog
