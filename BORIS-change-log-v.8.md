@@ -1,3 +1,14 @@
+** future version **
+
+* Added option for resizing the toolbar (See Preferences > Interface)
+
+* Added new column "Time offset" to tabular events and aggregated events output (Observations > Export events ...)
+
+
+**v.8.22.16 2024-01-12**
+
+* Improved the zoom function (thanks to zemogoravla (https://github.com/olivierfriard/BORIS/pull/697):
+
 **v.8.22.15 2024-01-08**
 
 * Improved the time widget: time can now be a date-time (yyyy-mm-dd hh:mm:ss.zzz). For observation longer than 1 week the time will be stored as Unix epoch.
