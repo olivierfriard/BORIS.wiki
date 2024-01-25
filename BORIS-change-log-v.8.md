@@ -1,8 +1,14 @@
-** future version **
+**v.8.22.20 2024-01-25**
+
+* Fixed bug #707
 
 * Added option for resizing the toolbar (See Preferences > Interface)
 
 * Added new column "Time offset" to tabular events and aggregated events output (Observations > Export events ...)
+
+* Improved import of behaviors and subjects from spreadsheet files: ODS format was added.
+
+
 
 
 **v.8.22.16 2024-01-12**
