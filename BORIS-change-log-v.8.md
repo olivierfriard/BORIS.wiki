@@ -1,3 +1,7 @@
+**v.8.23 2024-01-29**
+
+* Added possibility to have many subjects with the same key
+
 **v.8.22.20 2024-01-25**
 
 * Fixed bug #707
