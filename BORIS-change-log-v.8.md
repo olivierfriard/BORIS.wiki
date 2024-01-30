@@ -1,3 +1,12 @@
+**v.8.24 not released**
+
+* added import observation events from a spreadsheet file
+
+* improved events table scroll after editing event: the edited event should be visible
+
+* Add option to add frame indexes to all events (for media observation)
+
+
 **v.8.23 2024-01-29**
 
 * Added possibility to have many subjects with the same key
