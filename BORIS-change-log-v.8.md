@@ -1,4 +1,11 @@
-**v.8.24 not released**
+**v. 8.24.1 not released**
+
+* fixed bug #716
+
+
+
+
+**v.8.24**
 
 * added import observation events from a spreadsheet file
 
