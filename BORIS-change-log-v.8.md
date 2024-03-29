@@ -1,3 +1,16 @@
+__future version__
+
+* added a mute button to the media player
+
+
+**v. 8.24.3 2024-03-29**
+
+* fixed bug in video - audio synchronization
+
+**v. 8.24.2 2024-03-28**
+
+* fixed bug when exporting events from many observations in aggregated format
+
 **v. 8.24.1 2024-02-13**
 
 * fixed bug #716
