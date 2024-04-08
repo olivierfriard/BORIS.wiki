@@ -1,6 +1,8 @@
-__future version__
+**v. 8.25 2024-04-07**
 
-* added a mute button to the media player
+* added a mute/unmute button to each media player
+
+* Added **dark mode** to interface (See Preferences > Interface)
 
 
 **v. 8.24.3 2024-03-29**
