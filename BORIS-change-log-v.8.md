@@ -1,3 +1,7 @@
+**v. 8.25.1 2024-04-17**
+
+* Fixed bug when importing a Noldus Observer project without modifiers
+
 **v. 8.25 2024-04-07**
 
 * added a mute/unmute button to each media player
