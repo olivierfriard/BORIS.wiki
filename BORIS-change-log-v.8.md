@@ -1,3 +1,7 @@
+**v. 8.26 2024-06-04**
+
+* Implemented an option for setting the modifier(s) when the state event stops.
+
 **v. 8.25.1 2024-04-17**
 
 * Fixed bug when importing a Noldus Observer project without modifiers
