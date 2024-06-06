@@ -1,3 +1,7 @@
+**v. 8.26.1 2024-06-06**
+
+* Improved the modifier(s) selection with keyboard (thanks to jonaskn)
+
 **v. 8.26 2024-06-04**
 
 * Implemented an option for setting the modifier(s) when the state event stops.
