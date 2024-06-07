@@ -1,3 +1,8 @@
+** v. 8.27 2024-06-06 **
+
+* Add option for automatically update BORIS (See Help > Check for updates and news)
+If a new version is found, BORIS will ask the user for updating
+
 **v. 8.26.1 2024-06-06**
 
 * Improved the modifier(s) selection with keyboard (thanks to jonaskn)
