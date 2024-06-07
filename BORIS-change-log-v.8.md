@@ -1,4 +1,4 @@
-** v. 8.27 2024-06-06 **
+**v. 8.27 2024-06-06**
 
 * Add option for automatically update BORIS (See Help > Check for updates and news)
 If a new version is found, BORIS will ask the user for updating
