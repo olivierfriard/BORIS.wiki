@@ -2424,7 +2424,7 @@ do not more return error if the code or subject in the edited event do not more 
 
 * tested observation project made with v7 -> OK
 * tested import of ethogram exported with v7 -> OK
-* changed program name to BORIS
+* changed program name to **BORIS**
 * fixed export/import configuration of observations
 * fixed the playing with modified speed at end of video (now the video stops playing)
 * changed the default time format to hh:mm:ss
