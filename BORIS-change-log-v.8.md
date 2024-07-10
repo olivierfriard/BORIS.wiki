@@ -1,3 +1,12 @@
+**v. 8.27.2 NOT RELEASED**
+
+* Fixed color of not editable column in ethogram for dark mode
+
+**v. 8.27.1 2024-06-11**
+
+* Fixed bug #754
+
+
 **v. 8.27 2024-06-06**
 
 * Add option for automatically update BORIS (See Help > Check for updates and news)
