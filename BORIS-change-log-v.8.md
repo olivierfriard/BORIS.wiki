@@ -1,3 +1,7 @@
+**v. 8.27.3 NOT RELEASED**
+
+* Fixed bug #781
+
 **v. 8.27.2 NOT RELEASED**
 
 * Fixed color of not editable column in ethogram for dark mode
