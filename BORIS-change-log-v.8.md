@@ -1,3 +1,8 @@
+__future version__
+
+* Fixed bug #782
+
+
 **v. 8.27.3 NOT RELEASED**
 
 * Fixed bug #781
