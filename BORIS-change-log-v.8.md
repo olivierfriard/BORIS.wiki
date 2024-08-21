@@ -1,4 +1,4 @@
-__future version__
+**v. 8.27.4 2024-08-20**
 
 * Fixed bug #782
 
