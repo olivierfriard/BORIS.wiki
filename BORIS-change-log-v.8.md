@@ -1,3 +1,11 @@
+**v. 8.27.9 2024-10-07**
+
+* Implemented the inclusion of non coded modifiers in time budget results (time budget, synthetic time budget and synthetic time budget with time bin)
+
+* Fixed bug #564
+
+
+
 **v. 8.27.4 2024-08-20**
 
 * Fixed bug #782
