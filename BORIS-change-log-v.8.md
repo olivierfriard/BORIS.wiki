@@ -2,6 +2,8 @@
 
 * Switched UI from PyQt5 to PySide6
 
+* Added Analysis plugins function (see https://www.boris.unito.it/user_guide/analysis/#plugins)
+
 * Added Project integrity check when project is loaded and saved (can be disabled in Preferences)
 
 
