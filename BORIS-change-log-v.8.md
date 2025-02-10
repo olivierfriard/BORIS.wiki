@@ -1,3 +1,10 @@
+**v. 9.0.5 2025-02-10**
+
+* Switched UI from PyQt5 to PySide6
+
+* Added Project integrity check when project is loaded and saved (can be disabled in Preferences)
+
+
 **v. 8.27.9 2024-10-07**
 
 * Implemented the inclusion of non coded modifiers in time budget results (time budget, synthetic time budget and synthetic time budget with time bin)
