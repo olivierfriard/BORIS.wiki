@@ -1,3 +1,7 @@
+**v. 9.0.6 2025-02-10**
+
+* fixed bug #825
+
 **v. 9.0.5 2025-02-10**
 
 * Switched UI from PyQt5 to PySide6
