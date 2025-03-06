@@ -1,3 +1,7 @@
+**v. 9.0.7 2025-02-27**
+
+* fixed bug with START and STOP labels for state events when a modifiers coding map was used
+
 **v. 9.0.6 2025-02-17**
 
 * fixed bug #825
