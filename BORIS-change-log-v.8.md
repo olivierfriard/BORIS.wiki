@@ -1,3 +1,7 @@
+**v. 9.1.1 NOT RELEASED**
+
+* fixed bug #812
+
 **v. 9.1 2025-03-11**
 
 * Introduced the 'Observation interval' option for analysis: the value will be the Observation interval defined during the creation of the observation (if any)
