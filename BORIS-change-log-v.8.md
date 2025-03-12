@@ -1,5 +1,7 @@
 **v. 9.1.1 NOT RELEASED**
 
+https://github.com/olivierfriard/BORIS/releases/tag/v9.1.1
+
 * fixed bug #812
 
 * fixed bug #809
