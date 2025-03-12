@@ -1,3 +1,10 @@
+**v. 9.1 2025-03-11**
+
+* Introduced the 'Observation interval' option for analysis: the value will be the Observation interval defined during the creation of the observation (if any)
+
+* Fixed bug #833
+
+
 **v. 9.0.7 2025-02-27**
 
 * fixed bug with START and STOP labels for state events when a modifiers coding map was used
