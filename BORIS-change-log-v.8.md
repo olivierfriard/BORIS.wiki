@@ -1,3 +1,11 @@
+**v. 9.2.2 NOT RELEASED**
+
+* Fixed volume button icon
+
+**v. 9.2.1 2025-03-18**
+
+* Fixed default windows size on small monitors
+
 **v. 9.1.1 NOT RELEASED**
 
 https://github.com/olivierfriard/BORIS/releases/tag/v9.1.1
