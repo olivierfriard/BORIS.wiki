@@ -7,6 +7,8 @@
 
 * Fixed volume button icon
 
+* Implemented a function to check if plugins have the same name
+
 **v. 9.2.1 2025-03-18**
 
 * Fixed default windows size on small monitors
