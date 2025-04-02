@@ -1,4 +1,9 @@
-**v. 9.2.2 NOT RELEASED**
+**v. 9.2.3 NOT RELEASED**
+
+* fix bug in filtering behaviors function
+
+
+**v. 9.2.2 2025-03-28**
 
 * Fixed volume button icon
 
