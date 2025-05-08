@@ -1,9 +1,13 @@
 **v. 9.3.3**
 
-* fix bug #854
+* fixed bug #854
 
 * improved behavioral categories management
 
+
+**v. 9.3.2 2025-04-14**
+
+* fixed bug #851
 
 **v. 9.2.3 NOT RELEASED**
 
