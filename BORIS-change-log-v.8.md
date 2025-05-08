@@ -2,7 +2,12 @@
 
 * fixed #849
 
-* improved the 'Check integrity' function: added check for media info.
+* improved the **Check integrity** function: added check for media info.
+
+* introduced an option for returning to observation in case of unpaired state events
+
+* removed possibility to automatically fix unpaired state events for observations from pictures
+
 
 **v. 9.3.3**
 
