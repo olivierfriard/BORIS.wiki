@@ -1,3 +1,9 @@
+** v. 9.3.4 2025-05-08 **
+
+* fixed #849
+
+* improved the 'Check integrity' function: added check for media info.
+
 **v. 9.3.3**
 
 * fixed bug #854
