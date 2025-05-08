@@ -1,3 +1,10 @@
+**v. 9.3.3**
+
+* fix bug #854
+
+* improved behavioral categories management
+
+
 **v. 9.2.3 NOT RELEASED**
 
 * fix bug in filtering behaviors function
