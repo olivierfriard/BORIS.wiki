@@ -8,7 +8,7 @@ See https://github.com/olivierfriard/BORIS/tree/master/boris/analysis_plugins
 
 **v. 9.6 2025-07-15**
 
-* Offsets between multiple videos within an observation can be changed during coding (See Playback menu)
+* Offsets between multiple videos within an observation can be changed during coding (See Playback menu). Feature request #863
 
 
 
