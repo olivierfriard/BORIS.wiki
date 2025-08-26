@@ -10,9 +10,24 @@ See https://github.com/olivierfriard/BORIS/tree/master/boris/analysis_plugins
 
 * Offsets between multiple videos within an observation can be changed during coding (See Playback menu)
 
+
+
 **v. 9.5.2 2025-07-15**
 
 * Improved the media file name value in exported events
+
+
+
+**v. 9.5 2025-06-12**
+
+* Introduced the possibility to use R plugins
+
+
+
+**v. 9.4.1 2025-05-28**
+
+* fixed bug #864
+
 
 **v. 9.3.4 2025-05-08**
 
