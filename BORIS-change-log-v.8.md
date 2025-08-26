@@ -1,6 +1,14 @@
 **v. 9.6.2 2025-08-17**
 
+* fixed issues #883 and #885
 
+* Added 4 plugins with new implementations of the IRR Cohen's kappa (weighted and unweighted, with or without modifiers)
+See https://github.com/olivierfriard/BORIS/tree/master/boris/analysis_plugins
+
+
+**v. 9.6 2025-07-15**
+
+* Offsets between multiple videos within an observation can be changed during coding (See Playback menu)
 
 **v. 9.5.2 2025-07-15**
 
