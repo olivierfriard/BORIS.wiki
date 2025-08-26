@@ -1,3 +1,11 @@
+**v. 9.6.2 2025-08-17**
+
+
+
+**v. 9.5.2 2025-07-15**
+
+* Improved the media file name value in exported events
+
 **v. 9.3.4 2025-05-08**
 
 * fixed #849
