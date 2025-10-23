@@ -3,19 +3,19 @@
 * Added macOS support (with mpv IPC mode)
 
 
-**v. 9.6.6**
+**v. 9.6.6 2025-10-21**
 
 * Fixed bug #899
 
 * Improved download of ffmpeg/ffprobe and libmpv.dll for Windows
 
-**v. 9.6.5**
+**v. 9.6.5 2025-09**
 
 * Added a rounding option to Cohen's kappa plugins. The number of decimals for rounding can be negative (with a value of -1, 123.456 will round to 120.0)
 
 
 
-**v. 9.6.4 202-08-29**
+**v. 9.6.4 2025-08-29**
 
 * changed extension of texgrid files from .textgrid to .Textgrid
 
