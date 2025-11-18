@@ -1,5 +1,8 @@
 **v. 9.7.7 2025-11-17**
 
+* Fixed bug #910
+
+* Improved macOS version
 
 
 **v. 9.7.1 2025-10-22**
