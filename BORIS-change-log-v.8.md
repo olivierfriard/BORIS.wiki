@@ -4,6 +4,10 @@
 
 * Improved macOS version
 
+**v. 9.7.6 2025-11-13**
+
+* fixed issue #907
+
 
 **v. 9.7.1 2025-10-22**
 
