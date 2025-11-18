@@ -1,3 +1,7 @@
+**v. 9.7.7 2025-11-17**
+
+
+
 **v. 9.7.1 2025-10-22**
 
 * Added macOS support (with mpv IPC mode)
