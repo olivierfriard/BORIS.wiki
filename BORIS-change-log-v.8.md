@@ -1,4 +1,9 @@
-*v. 9.7.15 2025-12-19**
+**v. 9.8.5 2026-02-04**
+
+* fixed bug in plot events function: time interval defined by user was not applied when time is displayed in seconds
+
+
+**v. 9.7.15 2025-12-19**
 
 * added plugin to export events for FERAL (https://www.getferal.ai/)
 
