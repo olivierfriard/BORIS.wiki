@@ -1,3 +1,10 @@
+**v. 9.8.6 2026-03-09**
+
+* added possibility to display sound spectrogram and/or sound waveform for each player
+
+* improved display of sound spectrogram and waveform
+
+
 **v. 9.8.5 2026-02-04**
 
 * fixed bug in plot events function: time interval defined by user was not applied when time is displayed in seconds
