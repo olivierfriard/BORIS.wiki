@@ -1,3 +1,12 @@
+**9.12.4 2026-07-10**
+
+* fixed bug on plugins when time interval was set on 'User defined'
+
+**9.12.1 2026-06-30**
+
+* Plugins are now in a different repository: https://github.com/olivierfriard/BORIS_plugins
+
+
 **v. 9.8.6 2026-03-09**
 
 * added possibility to display sound spectrogram and/or sound waveform for each player
