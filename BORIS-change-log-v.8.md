@@ -1,3 +1,7 @@
+**9.12.5 2026-07-13**
+
+* fixed bug during Zoom / Pan operations with mouse
+
 **9.12.4 2026-07-10**
 
 * fixed bug on plugins when time interval was set on 'User defined'
