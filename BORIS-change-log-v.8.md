@@ -1,3 +1,13 @@
+**9.13.0 not released**
+
+* removed the analysis_plugins from BORIS repository.
+Plugins are now managed from a different repository: https://github.com/olivierfriard/BORIS_plugins
+
+
+**9.12.7 2026-07-14**
+
+* fixed bugs #965, #950, #959, #940 and #922
+
 **9.12.5 2026-07-13**
 
 * fixed bug during Zoom / Pan operations with mouse
