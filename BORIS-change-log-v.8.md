@@ -1,8 +1,9 @@
-**9.13.0 not released**
+**9.13.0 2026-07-21**
 
 * removed the analysis_plugins from BORIS repository.
 Plugins are now managed from a different repository: https://github.com/olivierfriard/BORIS_plugins
 
+* Fixed bug #983: Export events as textgrid files create empty files
 
 **9.12.7 2026-07-14**
 
