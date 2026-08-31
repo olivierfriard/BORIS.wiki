@@ -1,23 +1,33 @@
-**9.13.0 2026-07-21**
+**v. 9.14.0 2026-08-28**
+
+* implemented check if textgrid files already exist
+
+* implemented subjects arbitrary order
+
+* implemented behavior arbitrary order
+
+* implemented setting of current player by left click
+
+**v. 9.13.0 2026-07-21**
 
 * removed the analysis_plugins from BORIS repository.
 Plugins are now managed from a different repository: https://github.com/olivierfriard/BORIS_plugins
 
 * Fixed bug #983: Export events as textgrid files create empty files
 
-**9.12.7 2026-07-14**
+**v. 9.12.7 2026-07-14**
 
 * fixed bugs #965, #950, #959, #940 and #922
 
-**9.12.5 2026-07-13**
+**v. 9.12.5 2026-07-13**
 
 * fixed bug during Zoom / Pan operations with mouse
 
-**9.12.4 2026-07-10**
+**v. 9.12.4 2026-07-10**
 
 * fixed bug on plugins when time interval was set on 'User defined'
 
-**9.12.1 2026-06-30**
+**v. 9.12.1 2026-06-30**
 
 * Plugins are now in a different repository: https://github.com/olivierfriard/BORIS_plugins
 
