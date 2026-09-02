@@ -1,6 +1,12 @@
+**v. 9.15.0 2026-09-01**
+
+* migrated observation information and video slider to a dock widget
+
+* fixed issue #988
+
 **v. 9.14.0 2026-08-28**
 
-* implemented check if textgrid files already exist
+* implemented check if Praat textgrid files already exist
 
 * implemented subjects arbitrary order
 
